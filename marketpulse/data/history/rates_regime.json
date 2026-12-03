@@ -6511,6 +6511,111 @@
     }
    },
    "corrections": []
+  },
+  {
+   "snapshot_date": "2026-12-02",
+   "tab_id": "rates_regime",
+   "state": "risk_liquidity",
+   "state_label": "RISK-OFF FLIGHT TO QUALITY — Inflation Repricing Confirmed",
+   "state_label_ko": "",
+   "state_score": 72.4,
+   "confidence": 72.4,
+   "component_scores": {
+    "driver:inflation_repricing": 58.4,
+    "driver:fed_policy": 38.9,
+    "driver:growth": 41.7,
+    "driver:term_premium": 48.2,
+    "driver:risk_liquidity": 72.4,
+    "rate_move_z": 2.22,
+    "rate_change_5d_bp": 14.0,
+    "inflation:realized": 32.2,
+    "inflation:implied": 67.3,
+    "inflation:energy": 44.6,
+    "inflation:wages": 41.0,
+    "inflation:fx": -47.4
+   },
+   "key_drivers": [
+    "Risk / Liquidity +72 CONFIRMED",
+    "Inflation Repricing +58 CONFIRMED",
+    "Term Premium / Supply +48 CONFIRMED"
+   ],
+   "data_coverage": 0.985,
+   "data_asof": "2026-12-02T22:30:00Z",
+   "missing_components": [],
+   "history_source": "RECORDED",
+   "calculated_at": "2026-12-03T10:49:22.380816Z",
+   "model_version": "rates_regime_v0.1.0",
+   "logic_version": "rules_bfef6686",
+   "is_final": true,
+   "is_locked": true,
+   "is_backfilled": false,
+   "finalization": "daily_close",
+   "summary": "금리를 움직이는 증거는 위험·유동성 쪽이 가장 크다(+72, STRONG) — 물가 리프라이싱 +58 보다 14 앞선다. 물가 리프라이싱은 확인됨(+58). 상태: driver 방향(상승)과 10년 금리(+2.2σ)가 같다.",
+   "payload": {
+    "regime_label": "RISK-OFF FLIGHT TO QUALITY — Inflation Repricing Confirmed",
+    "dominant": "risk_liquidity",
+    "runner_up": "inflation_repricing",
+    "margin": 14.0,
+    "signal_strength_label": "STRONG",
+    "drivers": {
+     "inflation_repricing": {
+      "label": "Inflation Repricing",
+      "score": 58.4,
+      "status": "CONFIRMED",
+      "coverage": 0.925
+     },
+     "fed_policy": {
+      "label": "Fed Policy",
+      "score": 38.9,
+      "status": "CONFIRMED",
+      "coverage": 1.0
+     },
+     "growth": {
+      "label": "Growth",
+      "score": 41.7,
+      "status": "CONFIRMED",
+      "coverage": 1.0
+     },
+     "term_premium": {
+      "label": "Term Premium / Supply",
+      "score": 48.2,
+      "status": "CONFIRMED",
+      "coverage": 1.0
+     },
+     "risk_liquidity": {
+      "label": "Risk / Liquidity",
+      "score": 72.4,
+      "status": "CONFIRMED",
+      "coverage": 1.0
+     }
+    },
+    "confirmations": {
+     "Breakeven (기대인플레)": "NOT_CONFIRMED",
+     "Oil": "NOT_CONFIRMED",
+     "Commodities (구리)": "NOT_CONFIRMED",
+     "USD": "CONFIRMED",
+     "Rates — 2Y": "NOT_CONFIRMED",
+     "Rates — 10Y / 30Y": "NOT_CONFIRMED",
+     "Equities (S&P)": "NOT_CONFIRMED",
+     "Growth / Tech (Nasdaq)": "NOT_CONFIRMED",
+     "Banks (XLF)": "NOT_CONFIRMED",
+     "HY OAS": "NOT_CONFIRMED",
+     "VIX": "NOT_CONFIRMED",
+     "Gold": "CONFIRMED"
+    },
+    "implication": "위험회피가 금리를 누르는 국면(안전자산 매수) — 스프레드·VIX 가 오르면서 금리가 내려야 확인된다.",
+    "inflation_status": "CONFIRMED",
+    "rate_direction": "up",
+    "curve": "bear_steepening",
+    "inflation_components": {
+     "realized": "up",
+     "implied": "up",
+     "energy": "up",
+     "wages": "up",
+     "fx": "down"
+    }
+   },
+   "corrections": []
   }
  ]
 }

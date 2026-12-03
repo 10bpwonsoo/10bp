@@ -5517,6 +5517,97 @@
     "merged": []
    },
    "corrections": []
+  },
+  {
+   "snapshot_date": "2026-12-02",
+   "tab_id": "market_regime",
+   "state": "POLICY_DRIVEN",
+   "state_label": "Policy Driven",
+   "state_label_ko": "",
+   "state_score": 12.369014426131361,
+   "confidence": 42.0,
+   "component_scores": {
+    "RiskAppetite": 4.895073092468948,
+    "Volatility": 23.63263569690996,
+    "Growth": 23.62842568557707,
+    "Credit": 57.65028685788087,
+    "KoreaFlow": null,
+    "news": -3.7829778928990616,
+    "factor:Growth": 0.482,
+    "factor:Inflation": 0.659,
+    "factor:Rates": 1.902,
+    "factor:USD": -0.308,
+    "factor:Liquidity": 0.926,
+    "factor:RiskAppetite": 0.098,
+    "factor:Credit": -1.314,
+    "factor:Volatility": -0.482,
+    "factor:China": -0.039
+   },
+   "key_drivers": [
+    "US 10Y Yield +2.2σ",
+    "US 30Y Yield +2.0σ",
+    "US 5Y Yield +2.0σ"
+   ],
+   "data_coverage": 0.7833333333333333,
+   "data_asof": "2026-12-02T22:30:00Z",
+   "missing_components": [
+    "KoreaFlow"
+   ],
+   "history_source": "RECORDED",
+   "calculated_at": "2026-12-03T10:49:22.749230Z",
+   "model_version": "market_regime_v0.1.0",
+   "logic_version": "rules_f647efd0",
+   "is_final": true,
+   "is_locked": true,
+   "is_backfilled": false,
+   "finalization": "daily_close",
+   "summary": "POLICY_DRIVEN 42% · 온도 +12",
+   "payload": {
+    "date": "2026-12-02",
+    "as_of": "2026-12-02T22:30:00Z",
+    "label": "POLICY_DRIVEN",
+    "secondary_label": null,
+    "confidence": 42.0,
+    "price_temperature": 23.137009305484977,
+    "news_temperature": -3.7829778928990616,
+    "composite": 12.369014426131361,
+    "news_events": 9,
+    "thermo_confidence": 92.3080012801616,
+    "components": {
+     "RiskAppetite": 4.895073092468948,
+     "Volatility": 23.63263569690996,
+     "Growth": 23.62842568557707,
+     "Credit": 57.65028685788087,
+     "KoreaFlow": null,
+     "news": -3.7829778928990616
+    },
+    "band": "neutral",
+    "band_label": "중립",
+    "coverage": 0.7833333333333333,
+    "factors": {
+     "Growth": 0.482,
+     "Inflation": 0.659,
+     "Rates": 1.902,
+     "USD": -0.308,
+     "Liquidity": 0.926,
+     "RiskAppetite": 0.098,
+     "Credit": -1.314,
+     "Volatility": -0.482,
+     "China": -0.039
+    },
+    "hypotheses": {
+     "POLICY_DRIVEN": 0.65
+    },
+    "drivers": [
+     "US 10Y Yield +2.2σ",
+     "US 30Y Yield +2.0σ",
+     "US 5Y Yield +2.0σ"
+    ],
+    "market_date": null,
+    "storage_date": null,
+    "merged": []
+   },
+   "corrections": []
   }
  ]
 }
