@@ -1,0 +1,56 @@
+{
+ "note": "수기 태깅(extractor=manual) — 이 세션의 Claude 가 cutoff(2026-12-03 07:30 KST) 이전 발행 기사만 태깅했다. API 호출 아님. 12/1~12/3 은 예약 실행이 멈춰 당일 RSS 를 받지 못했다 — RSS 는 11/28 · 12/3 에 받은 것을 id 로 합쳐 창에 드는 것만 쓰고, 나머지는 발행 시각(또는 발행일)이 확인된 웹 기사를 extra_news.json 에 넣었다. 날짜만 확인된 기사는 그날 23:59 KST 로 두어 기준 시각 전이 확실한 것만 넣었다.",
+ "tags": {
+  "3c9b96fb87130f0f": {
+   "themes": [
+    "korea_governance"
+   ],
+   "theme_sentiment": {
+    "korea_governance": 10
+   },
+   "theme_direction": {
+    "korea_governance": "up"
+   },
+   "sentiment": 10,
+   "impact": 40,
+   "novelty": 45,
+   "horizon": "medium",
+   "event_type": "policy",
+   "reason": "증시안정펀드 투자관리위원장에 강면욱 전 국민연금 기금운용본부장이 선임됐다."
+  },
+  "fa76720aca1aadc9": {
+   "themes": [
+    "korea_governance"
+   ],
+   "theme_sentiment": {
+    "korea_governance": -15
+   },
+   "theme_direction": {
+    "korea_governance": "down"
+   },
+   "sentiment": -15,
+   "impact": 35,
+   "novelty": 45,
+   "horizon": "medium",
+   "event_type": "regulation",
+   "reason": "저PBR 기업 명단 공표 한 달 — 개선계획을 공시한 곳이 한 곳도 없었다."
+  },
+  "1fe3eede81d92bfa": {
+   "themes": [
+    "korea_governance"
+   ],
+   "theme_sentiment": {
+    "korea_governance": -10
+   },
+   "theme_direction": {
+    "korea_governance": "down"
+   },
+   "sentiment": -10,
+   "impact": 30,
+   "novelty": 45,
+   "horizon": "long",
+   "event_type": "regulation",
+   "reason": "상속·증여세법 개정안이 지주회사 산하 상장 자회사 주가를 낮게 묶어 둘 유인이 될 수 있다는 분석."
+  }
+ }
+}
