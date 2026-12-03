@@ -5426,6 +5426,97 @@
     "merged": []
    },
    "corrections": []
+  },
+  {
+   "snapshot_date": "2026-12-01",
+   "tab_id": "market_regime",
+   "state": "RISK_ON",
+   "state_label": "Risk-On",
+   "state_label_ko": "",
+   "state_score": 29.096010554212107,
+   "confidence": 55.0,
+   "component_scores": {
+    "RiskAppetite": 39.992899905230345,
+    "Volatility": 43.37085947256804,
+    "Growth": 7.953851580131004,
+    "Credit": 54.440514213867495,
+    "KoreaFlow": null,
+    "news": 14.628163437144632,
+    "factor:Growth": 0.159,
+    "factor:Inflation": 0.464,
+    "factor:Rates": 0.165,
+    "factor:USD": -0.136,
+    "factor:Liquidity": 1.085,
+    "factor:RiskAppetite": 0.847,
+    "factor:Credit": -1.221,
+    "factor:Volatility": -0.929,
+    "factor:China": 0.035
+   },
+   "key_drivers": [
+    "US HY OAS -1.2σ",
+    "VIX -1.2σ",
+    "Nasdaq 100 +0.9σ"
+   ],
+   "data_coverage": 0.7833333333333333,
+   "data_asof": "2026-12-01T22:30:00Z",
+   "missing_components": [
+    "KoreaFlow"
+   ],
+   "history_source": "RECORDED",
+   "calculated_at": "2026-12-03T10:47:22.226633Z",
+   "model_version": "market_regime_v0.1.0",
+   "logic_version": "rules_f647efd0",
+   "is_final": true,
+   "is_locked": true,
+   "is_backfilled": false,
+   "finalization": "daily_close",
+   "summary": "RISK_ON 55% · 온도 +29",
+   "payload": {
+    "date": "2026-12-01",
+    "as_of": "2026-12-01T22:30:00Z",
+    "label": "RISK_ON",
+    "secondary_label": null,
+    "confidence": 55.0,
+    "price_temperature": 38.741241965590426,
+    "news_temperature": 14.628163437144632,
+    "composite": 29.096010554212107,
+    "news_events": 6,
+    "thermo_confidence": 85.08869214715543,
+    "components": {
+     "RiskAppetite": 39.992899905230345,
+     "Volatility": 43.37085947256804,
+     "Growth": 7.953851580131004,
+     "Credit": 54.440514213867495,
+     "KoreaFlow": null,
+     "news": 14.628163437144632
+    },
+    "band": "warm",
+    "band_label": "온기",
+    "coverage": 0.7833333333333333,
+    "factors": {
+     "Growth": 0.159,
+     "Inflation": 0.464,
+     "Rates": 0.165,
+     "USD": -0.136,
+     "Liquidity": 1.085,
+     "RiskAppetite": 0.847,
+     "Credit": -1.221,
+     "Volatility": -0.929,
+     "China": 0.035
+    },
+    "hypotheses": {
+     "RISK_ON": 0.833
+    },
+    "drivers": [
+     "US HY OAS -1.2σ",
+     "VIX -1.2σ",
+     "Nasdaq 100 +0.9σ"
+    ],
+    "market_date": null,
+    "storage_date": null,
+    "merged": []
+   },
+   "corrections": []
   }
  ]
 }

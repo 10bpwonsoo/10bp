@@ -5306,6 +5306,112 @@
     ]
    },
    "corrections": []
+  },
+  {
+   "snapshot_date": "2026-12-01",
+   "tab_id": "ai_sentiment",
+   "state": "GREED",
+   "state_label": "GREED",
+   "state_label_ko": "낙관적인 투자심리",
+   "state_score": 73.5,
+   "confidence": 100.0,
+   "component_scores": {
+    "narrative": 79.6,
+    "price": 69.8,
+    "breadth": 78.2,
+    "fundamentals": 72.3,
+    "macro": 68.3
+   },
+   "key_drivers": [
+    "Volatility (VIX)",
+    "Breadth >5DMA",
+    "Advancing",
+    "−AI Basket 1M",
+    "−USD"
+   ],
+   "data_coverage": 1.0,
+   "data_asof": "2026-12-01T22:30:00Z",
+   "missing_components": [],
+   "history_source": "RECORDED",
+   "calculated_at": "2026-12-03T10:47:21.833677Z",
+   "model_version": "ai_sentiment_v0.1.0",
+   "logic_version": "rules_db9f30c3",
+   "is_final": true,
+   "is_locked": true,
+   "is_backfilled": false,
+   "finalization": "daily_close",
+   "summary": "GREED 74",
+   "payload": {
+    "components": {
+     "narrative": 79.6,
+     "price": 69.8,
+     "breadth": 78.2,
+     "fundamentals": 72.3,
+     "macro": 68.3
+    },
+    "component_states": {
+     "narrative": "GREED",
+     "price": "GREED",
+     "breadth": "GREED",
+     "fundamentals": "GREED",
+     "macro": "GREED"
+    },
+    "key_tension": "내러티브 · 가격 · 확산도 · 펀더멘털 · 매크로가 투자심리를 지지하고 있고 뚜렷한 부담 요인은 없습니다.",
+    "read": "Volatility (VIX) · Breadth >5DMA는 여전히 지지적입니다. 그러나 AI Basket 1M · USD가 sentiment 를 압박하고 있습니다.",
+    "secondary": "BALANCED",
+    "support": [
+     {
+      "id": "vix",
+      "label": "Volatility (VIX)",
+      "label_ko": "변동성",
+      "component": "macro",
+      "score": 98.8,
+      "display": "-1.9σ (5일)"
+     },
+     {
+      "id": "above_ma5",
+      "label": "Breadth >5DMA",
+      "label_ko": "5일선 상회 비율",
+      "component": "breadth",
+      "score": 90.0,
+      "display": "90%"
+     },
+     {
+      "id": "advancing",
+      "label": "Advancing",
+      "label_ko": "상승 종목 비율",
+      "component": "breadth",
+      "score": 87.0,
+      "display": "87%"
+     }
+    ],
+    "pressure": [
+     {
+      "id": "basket_1m",
+      "label": "AI Basket 1M",
+      "label_ko": "AI 바스켓 1개월 수익",
+      "component": "price",
+      "score": 25.4,
+      "display": "-4.9%"
+     },
+     {
+      "id": "usd",
+      "label": "USD",
+      "label_ko": "달러",
+      "component": "macro",
+      "score": 31.8,
+      "display": "+0.7σ"
+     }
+    ],
+    "basis": [
+     "narrative",
+     "price",
+     "breadth",
+     "fundamentals",
+     "macro"
+    ]
+   },
+   "corrections": []
   }
  ]
 }
