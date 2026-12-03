@@ -5190,6 +5190,122 @@
     ]
    },
    "corrections": []
+  },
+  {
+   "snapshot_date": "2026-11-30",
+   "tab_id": "ai_sentiment",
+   "state": "GREED",
+   "state_label": "GREED",
+   "state_label_ko": "낙관적인 투자심리",
+   "state_score": 64.5,
+   "confidence": 80.0,
+   "component_scores": {
+    "narrative": null,
+    "price": 73.4,
+    "breadth": 60.2,
+    "fundamentals": 72.0,
+    "macro": 52.2
+   },
+   "key_drivers": [
+    "AI Basket Price",
+    "S&P 500",
+    "Breadth >5DMA",
+    "−AI Basket 1M",
+    "−Long-End Rates",
+    "−Real Yield"
+   ],
+   "data_coverage": 0.8,
+   "data_asof": "2026-11-30T22:30:00Z",
+   "missing_components": [
+    "narrative"
+   ],
+   "history_source": "RECORDED",
+   "calculated_at": "2026-12-03T10:45:16.818440Z",
+   "model_version": "ai_sentiment_v0.1.0",
+   "logic_version": "rules_db9f30c3",
+   "is_final": true,
+   "is_locked": true,
+   "is_backfilled": false,
+   "finalization": "daily_close",
+   "summary": "GREED 64",
+   "payload": {
+    "components": {
+     "narrative": null,
+     "price": 73.4,
+     "breadth": 60.2,
+     "fundamentals": 72.0,
+     "macro": 52.2
+    },
+    "component_states": {
+     "narrative": "UNKNOWN",
+     "price": "GREED",
+     "breadth": "GREED",
+     "fundamentals": "GREED",
+     "macro": "NEUTRAL"
+    },
+    "key_tension": "가격 · 확산도 · 펀더멘털이 투자심리를 지지하고 있고 뚜렷한 부담 요인은 없습니다.",
+    "read": "AI Basket Price · S&P 500은 여전히 지지적입니다. 그러나 AI Basket 1M · Long-End Rates가 sentiment 를 압박하고 있습니다.",
+    "secondary": "BALANCED",
+    "support": [
+     {
+      "id": "basket_price",
+      "label": "AI Basket Price",
+      "label_ko": "AI 바스켓 가격(z)",
+      "component": "price",
+      "score": 100.0,
+      "display": "+2.1σ (5일)"
+     },
+     {
+      "id": "spx",
+      "label": "S&P 500",
+      "label_ko": "S&P 500",
+      "component": "macro",
+      "score": 100.0,
+      "display": "+3.3σ (5일)"
+     },
+     {
+      "id": "above_ma5",
+      "label": "Breadth >5DMA",
+      "label_ko": "5일선 상회 비율",
+      "component": "breadth",
+      "score": 87.0,
+      "display": "87%"
+     }
+    ],
+    "pressure": [
+     {
+      "id": "basket_1m",
+      "label": "AI Basket 1M",
+      "label_ko": "AI 바스켓 1개월 수익",
+      "component": "price",
+      "score": 0.0,
+      "display": "-13.7%"
+     },
+     {
+      "id": "rates",
+      "label": "Long-End Rates",
+      "label_ko": "장기금리",
+      "component": "macro",
+      "score": 11.0,
+      "display": "+1.6σ"
+     },
+     {
+      "id": "real_yield",
+      "label": "Real Yield",
+      "label_ko": "실질금리",
+      "component": "macro",
+      "score": 22.5,
+      "display": "+1.1σ"
+     }
+    ],
+    "basis": [
+     "price",
+     "breadth",
+     "fundamentals",
+     "macro"
+    ]
+   },
+   "corrections": []
   }
  ]
 }

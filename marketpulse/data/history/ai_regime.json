@@ -4480,6 +4480,78 @@
     "stress": "MODERATE"
    },
    "corrections": []
+  },
+  {
+   "snapshot_date": "2026-11-30",
+   "tab_id": "ai_regime",
+   "state": "leadership_narrowing",
+   "state_label": "LEADERSHIP NARROWING",
+   "state_label_ko": "리더십 축소",
+   "state_score": 84.1,
+   "confidence": 84.1,
+   "component_scores": {
+    "basket_z_5d": 2.12,
+    "rel_ndx_5d": 3.01,
+    "rel_ndx_z_5d": 1.34,
+    "breadth_ma20": 35.0,
+    "news_tone": 10.0,
+    "driver:macro_rates": -36.8,
+    "driver:broad_risk_off": 84.1,
+    "driver:semi_cycle": 56.8,
+    "driver:ai_narrative": 25.0,
+    "driver:ai_fundamental_stress": 54.3
+   },
+   "key_drivers": [
+    "Broad Risk-Off +84 CONFIRMED",
+    "Semiconductor Cycle +57 CONFIRMED",
+    "AI-specific Fundamental Stress +54 CONFIRMED"
+   ],
+   "data_coverage": 0.96875,
+   "data_asof": "2026-11-30T22:30:00Z",
+   "missing_components": [
+    "구성원 계열 없음: SNDK"
+   ],
+   "history_source": "RECORDED",
+   "calculated_at": "2026-12-03T10:45:16.830931Z",
+   "model_version": "ai_regime_v0.1.0",
+   "logic_version": "rules_5be636bd",
+   "is_final": true,
+   "is_locked": true,
+   "is_backfilled": false,
+   "finalization": "daily_close",
+   "summary": "리더십 축소. AI 바스켓 절대 상승(+2.1σ·5일, 5일 +11.4%) · Nasdaq 100 대비 outperform(5일 +3.0%p, 상대 z +1.3σ) 가장 큰 driver 는 시장 전반 위험회피(+84, driver 방향(상승)과 AI 바스켓(+2.1σ)이 같다.) breadth 35%(widening). 뉴스×가격 UNCLEAR. AI 고유 스트레스 LOW.",
+   "payload": {
+    "leadership": [
+     "networking",
+     "software",
+     "power",
+     "memory_hbm"
+    ],
+    "lagging": [],
+    "leader_1w": "networking_infra",
+    "breadth_trend": "widening",
+    "breadth_ma20": 35.0,
+    "price_confirmation": "STRONG",
+    "fundamental_confirmation": "PARTIAL",
+    "narrative": "unclear",
+    "ai_vs_market": "outperform",
+    "abs_direction": "up",
+    "dominant": "broad_risk_off",
+    "status_strip": {
+     "narrative": "NEUTRAL+",
+     "relative": "STRONG",
+     "price": "STRONG",
+     "semi": "PARTIAL",
+     "infra": "STRONG",
+     "software": "STRONG",
+     "breadth": "WIDENING",
+     "macro": "TAILWIND",
+     "fundamental": "PARTIAL"
+    },
+    "subtitle": "LEADERSHIP NARROWING / FUNDAMENTALS RESILIENT",
+    "stress": "LOW"
+   },
+   "corrections": []
   }
  ]
 }
