@@ -7133,6 +7133,125 @@
     "interpretation": "글로벌 peer 하락 합의 · 국내 반도체 상승 합의 · 메모리 현물 방향 미정(봉 부족) · 컨센서스 데이터 없음. 신호가 엇갈린다 — 가격·peer·실적이 같은 방향이 아니다. DRAM 현물·DDR5 현물·NAND 현물·DXI 메모리 지수은 값은 있으나 봉이 4/20 이라 z 가 없다 — 방향 계산은 봉이 차면 들어간다. HBM3E 계약가 추정·HBM4 계약가 추정은 분기 추정치라 방향 계산에 넣지 않는다."
    },
    "corrections": []
+  },
+  {
+   "snapshot_date": "2026-12-03",
+   "tab_id": "memory_cycle",
+   "state": "UPCYCLE",
+   "state_label": "Upcycle signals",
+   "state_label_ko": "",
+   "state_score": 100.0,
+   "confidence": 50.0,
+   "component_scores": {
+    "memory": null,
+    "peers": 1.0,
+    "korea": 1.0,
+    "eps": null,
+    "memory:DRAM_SPOT": null,
+    "memory:DDR5_SPOT": null,
+    "memory:NAND_SPOT": null,
+    "memory:DXI": null,
+    "memory:HBM3E_CONTRACT": null,
+    "memory:HBM4_CONTRACT": null,
+    "peer:NVDA": -0.021253983269063335,
+    "peer:MU": 1.0630200993625671,
+    "peer:TSM": 0.4737925773861798,
+    "peer:AMD": 1.2078420985704397,
+    "peer:AVGO": 0.3275863748693623,
+    "peer:ASML": 1.4297215604811186,
+    "peer:AMAT": 0.9145760916114676,
+    "peer:LRCX": 1.2577751352923643,
+    "peer:TEL": 1.0883572125443695,
+    "peer:SOX": 0.9895548211242371,
+    "peer:SMH": 0.8529735606896344,
+    "korea:SAMSUNG": 0.7629965247190454,
+    "korea:SKHYNIX": 0.7182643559078159,
+    "korea:HANMI_SEMI": 0.751008008936901,
+    "korea:SAMSUNG_EM": 1.1332440386710254
+   },
+   "key_drivers": [],
+   "data_coverage": 0.5,
+   "data_asof": "2026-12-03T22:30:00Z",
+   "missing_components": [
+    "memory",
+    "eps"
+   ],
+   "history_source": "RECORDED",
+   "calculated_at": "2026-12-04T02:09:54.551764Z",
+   "model_version": "memory_cycle_v0.1.0",
+   "logic_version": "rules_9de0ac3d",
+   "is_final": true,
+   "is_locked": true,
+   "is_backfilled": false,
+   "finalization": "daily_close",
+   "summary": "글로벌 peer 상승 합의 · 국내 반도체 상승 합의 · 메모리 현물 방향 미정(봉 부족) · 컨센서스 데이터 없음. 확보된 신호가 전부 상승 방향이다. DRAM 현물·DDR5 현물·NAND 현물·DXI 메모리 지수은 값은 있으나 봉이 4/20 이라 z 가 없다 — 방향 계산은 봉이 차",
+   "payload": {
+    "directions": {
+     "memory": null,
+     "peers": 1.0,
+     "korea": 1.0,
+     "eps": null
+    },
+    "memory": {
+     "DRAM_SPOT": {
+      "label": "DRAM 현물 (DDR4 8Gb)",
+      "z": null,
+      "quality": "STALE",
+      "change_1w": null
+     },
+     "DDR5_SPOT": {
+      "label": "DDR5 현물 (16Gb)",
+      "z": null,
+      "quality": "STALE",
+      "change_1w": null
+     },
+     "NAND_SPOT": {
+      "label": "NAND 현물 (512Gb TLC)",
+      "z": null,
+      "quality": "STALE",
+      "change_1w": null
+     },
+     "DXI": {
+      "label": "DXI 메모리 지수",
+      "z": null,
+      "quality": "STALE",
+      "change_1w": null
+     },
+     "HBM3E_CONTRACT": {
+      "label": "HBM3E 계약가 추정 ($/GB)",
+      "z": null,
+      "quality": "STALE",
+      "change_1w": null
+     },
+     "HBM4_CONTRACT": {
+      "label": "HBM4 계약가 추정 ($/GB)",
+      "z": null,
+      "quality": "PARTIAL",
+      "change_1w": null
+     }
+    },
+    "peers": {
+     "NVDA": -0.021253983269063335,
+     "MU": 1.0630200993625671,
+     "TSM": 0.4737925773861798,
+     "AMD": 1.2078420985704397,
+     "AVGO": 0.3275863748693623,
+     "ASML": 1.4297215604811186,
+     "AMAT": 0.9145760916114676,
+     "LRCX": 1.2577751352923643,
+     "TEL": 1.0883572125443695,
+     "SOX": 0.9895548211242371,
+     "SMH": 0.8529735606896344
+    },
+    "korea": {
+     "SAMSUNG": 0.7629965247190454,
+     "SKHYNIX": 0.7182643559078159,
+     "HANMI_SEMI": 0.751008008936901,
+     "SAMSUNG_EM": 1.1332440386710254
+    },
+    "interpretation": "글로벌 peer 상승 합의 · 국내 반도체 상승 합의 · 메모리 현물 방향 미정(봉 부족) · 컨센서스 데이터 없음. 확보된 신호가 전부 상승 방향이다. DRAM 현물·DDR5 현물·NAND 현물·DXI 메모리 지수은 값은 있으나 봉이 4/20 이라 z 가 없다 — 방향 계산은 봉이 차면 들어간다. HBM3E 계약가 추정·HBM4 계약가 추정은 분기 추정치라 방향 계산에 넣지 않는다."
+   },
+   "corrections": []
   }
  ]
 }
