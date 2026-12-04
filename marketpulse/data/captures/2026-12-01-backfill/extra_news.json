@@ -1,0 +1,51 @@
+[
+ {
+  "title": "코스피, 305.49P 오른 5221.17 마감(6.21%↑)",
+  "url": "https://view.asiae.co.kr/article/2026113015335107122",
+  "published_at": "2026-11-30T15:33:51+09:00",
+  "publisher": "아시아경제",
+  "language": "ko",
+  "timestamp_quality": "EXACT",
+  "themes": [
+   "semiconductor",
+   "korea_governance"
+  ],
+  "theme_sentiment": {
+   "semiconductor": 30,
+   "korea_governance": 25
+  },
+  "theme_direction": {
+   "semiconductor": "up",
+   "korea_governance": "up"
+  },
+  "sentiment": 50,
+  "impact": 80,
+  "novelty": 65,
+  "horizon": "short",
+  "event_type": "flow",
+  "reason": "코스피가 하루 6.21% 올라 5221.17 로 마감(아시아경제 · 11/30 15:33)."
+ },
+ {
+  "title": "23개월 만에 꺾인 낸드값…D램 상승폭도 둔화",
+  "url": "https://m.news.nate.com/view/20261130n34539",
+  "published_at": "2026-11-30T23:59:00+09:00",
+  "publisher": "네이트 뉴스",
+  "language": "ko",
+  "timestamp_quality": "DATE",
+  "themes": [
+   "semiconductor"
+  ],
+  "theme_sentiment": {
+   "semiconductor": -30
+  },
+  "theme_direction": {
+   "semiconductor": "down"
+  },
+  "sentiment": -30,
+  "impact": 65,
+  "novelty": 70,
+  "horizon": "medium",
+  "event_type": "supply",
+  "reason": "11월 PC용 D램 고정거래가격 오름폭이 크게 줄었고 낸드 고정거래가격은 23개월 만에 내렸다(D램익스체인지 집계, 11/30 보도)."
+ }
+]
