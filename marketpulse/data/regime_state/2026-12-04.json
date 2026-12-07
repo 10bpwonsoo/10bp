@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-04",
+ "snapshot_date": "2026-12-05",
+ "logic_version": "same_day_v1",
+ "observation": {
+  "candidate": "liquidity_stress",
+  "candidate_state": "RISK_OFF",
+  "raw_signal": "RISK_OFF",
+  "factors": {
+   "Growth": -0.359,
+   "Inflation": -0.55,
+   "Rates": -0.01,
+   "USD": -0.546,
+   "Liquidity": 0.31,
+   "RiskAppetite": -0.863,
+   "Credit": -0.158,
+   "Volatility": 0.634,
+   "China": -0.348
+  },
+  "equity_broad": {
+   "us": -0.202,
+   "kr": -0.464
+  }
+ },
+ "state": {
+  "logic_version": "same_day_v1",
+  "snapshot_date": "2026-12-05",
+  "date": "2026-12-04",
+  "official": "liquidity_stress",
+  "previous_official": "neutral",
+  "candidate": "liquidity_stress",
+  "candidate_state": "RISK_OFF",
+  "raw_signal": "RISK_OFF",
+  "support": "NA",
+  "support_reasons": [
+   "그날 선택이 곧 공식 regime 이다 — 이탈 · 진입 확인 일수를 두지 않는다(2026-11-20 Daily Snapshot~)"
+  ],
+  "equity": null,
+  "exit_streak": 0,
+  "exit_required": 1,
+  "exit_confirmed": false,
+  "exited_regime": null,
+  "entry_regime": "liquidity_stress",
+  "entry_streak": 1,
+  "entry_required": 1,
+  "entry_confirmed": true,
+  "changed": true,
+  "change_kind": "entry",
+  "counted": true
+ },
+ "transition_comment": {
+  "text": "목요일 오픈AI 매출 부진 보도에 미국 반도체와 한국 증시가 급락하면서 위험선호 factor 가 0.10 에서 -0.86 으로 내려가 Risk-Off Trigger 를 근소하게 넘었습니다. 변동성이 크게 올라 보조 조건 하나가 통과했지만 신용과 달러는 위험 회피 모습이 아니었습니다. 오늘 선택에 따라 공식 레짐은 Neutral / Mixed 에서 Liquidity Stress / Risk-Off 로 바뀌었습니다.",
+  "source": "session",
+  "generated_at": "2026-12-07T06:07:55.084424+00:00",
+  "reason": "API 호출 실패(LLM 사용 불가) — 같은 컨텍스트·프롬프트·검증으로 세션 생성"
+ },
+ "written_at": "2026-12-07T06:07:55.084470+00:00"
+}
