@@ -269,6 +269,60 @@ describe("Daily archive mode", () => {
     expect(screen.getByTestId("archive-mode")).toHaveTextContent("LIVE");
   });
 
+  it("split deploy: a failed date load says why and 다시 시도 loads it once the network answers", async () => {
+    let fail = true;
+    const base = (globalThis.fetch as unknown as (i: RequestInfo | URL) => Promise<Response>);
+    vi.stubGlobal("fetch", vi.fn((input: RequestInfo | URL) => {
+      const path = String(input).split("?")[0]!;
+      if (path === "/api/v1/archive/2026-10-16" && fail) { calls.push(String(input)); return json({ detail: "데이터를 불러오지 못했습니다 — HTTP 500" }, 503); }
+      return base(input);
+    }));
+    render(<App />);
+    await screen.findByText(/커버리지 100%/);
+    await openPop();
+    const day = await screen.findByTestId("archive-calendar");
+    await act(async () => { fireEvent.click(within(day).getAllByTestId("archive-day").find((b) => b.getAttribute("data-date") === "2026-10-16")!); });
+    expect(await screen.findByTestId("archive-missing")).toHaveTextContent("2026-10-16 저장본을 불러오지 못했습니다");
+    expect(screen.queryByTestId("archive-banner")).toBeNull(); // 실패해도 다른 날짜 데이터를 섞지 않는다 — LIVE 그대로
+    fail = false;
+    await act(async () => { fireEvent.click(screen.getByTestId("archive-retry")); });
+    await screen.findByTestId("archive-banner");
+    expect(screen.getByTestId("archive-date")).toHaveTextContent("2026-10-16");
+    await screen.findByText(coverage(16));
+  });
+
+  it("split deploy: an index that fails to load is an error with 다시 시도, not 'no saves yet'", async () => {
+    let fail = true;
+    const base = (globalThis.fetch as unknown as (i: RequestInfo | URL) => Promise<Response>);
+    vi.stubGlobal("fetch", vi.fn((input: RequestInfo | URL) => {
+      const path = String(input).split("?")[0]!;
+      if (path === "/api/v1/archive/index" && fail) return json({ detail: "manifest HTTP 404" }, 503);
+      return base(input);
+    }));
+    render(<App />);
+    await openPop();
+    expect(await screen.findByTestId("archive-rows-error")).toHaveTextContent("저장 목록을 불러오지 못했습니다");
+    expect(screen.queryByText(/저장된 화면이 아직 없습니다/)).toBeNull();
+    fail = false;
+    await act(async () => { fireEvent.click(screen.getByTestId("archive-rows-retry")); });
+    await waitFor(() => expect(screen.getAllByTestId("archive-row")).toHaveLength(3));
+  });
+
+  it("split deploy: ◀ to a date whose file fails opens the navigator with the reason and 다시 시도", async () => {
+    const base = (globalThis.fetch as unknown as (i: RequestInfo | URL) => Promise<Response>);
+    vi.stubGlobal("fetch", vi.fn((input: RequestInfo | URL) => {
+      if (String(input).split("?")[0] === "/api/v1/archive/2026-10-19") return json({ detail: "데이터를 불러오지 못했습니다 — HTTP 404" }, 503);
+      return base(input);
+    }));
+    render(<App />);
+    await screen.findByText(/커버리지 100%/);
+    await waitFor(() => expect(screen.getByTestId("archive-older")).not.toBeDisabled());
+    await act(async () => { fireEvent.click(screen.getByTestId("archive-older")); });
+    expect(await screen.findByTestId("archive-missing")).toHaveTextContent("2026-10-19 저장본을 불러오지 못했습니다");
+    expect(screen.getByTestId("archive-retry")).toBeInTheDocument();
+    expect(screen.getByTestId("archive-mode")).toHaveTextContent("LIVE");
+  });
+
   it("keeps the compact navigator inside the topbar", async () => {
     render(<App />);
     const control = await screen.findByTestId("archive-control");

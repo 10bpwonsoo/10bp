@@ -73,8 +73,17 @@
    history 7개 파일이 **새 행 1개씩만** 늘었는지(기존 행 변화 0) 확인한다 — 아니면 커밋하지 말고 원인부터.
    공식 regime 상태 로그 `marketpulse/data/regime_state/<행 날짜>.json` 이 1개 생겼는지도 본다(한 번 쓰고 덮지 않는다 — 이미 있으면 그대로 둔다).
 8. `.venv/bin/python -m pytest -q -p no:warnings` 전부 통과.
-9. 배포본: `cd frontend && npm run build`, `python tools/daily_snapshot/build_bundle.py marketpulse/data/captures/D-backfill "D Daily Snapshot (07:30 KST) · 미국 <전 영업일> 종가 기준" P/dash/index.html`,
-   `python3 -m http.server` 로 띄워 `node tools/daily_snapshot/check_screen.cjs <url> marketpulse/data/archive/screenshots/D.jpg` — 오류 0 · 가로 스크롤 없음 · 금리 탭 '수집 D'.
-10. `docs/01-session-summary-2026-09-16.md` 에 그날 절(입력 · 결측 · 결과 · history) 추가 → 커밋 · push(네트워크 오류는 2·4·8·16초 재시도).
-11. 배포: Artifact 를 **https://claude.ai/artifact/3ERLmXjNkcrbGmfdjwbHzS** 로만 갱신(다른 주소에 올리지 않는다).
-12. 한국어로 짧게 보고: 입력 커버리지 · 결측, 오늘 regime(선택 · 공식 · 전환), 탭별 판정 한 줄씩, 고친 것, 커밋 · 배포 버전.
+9. 배포 파일(2026-12-08~ 분리형 — 자세한 구조는 `docs/data-architecture.md`): `cd frontend && npm run build` 후
+   `python tools/site/build_site.py prepare` → 출력의 `upload` 에 나온 파일(보통 그날 하나: `build/site/data/snapshots/YYYY/MM/DD.json`)을
+   Artifact 로 **자산 업로드**(`url`=운영 주소, `asset: true`, 파일 하나씩) → 결과의 id · sha256 으로 `python tools/site/build_site.py register D <id> <sha256>`
+   (sha256 이 파일과 다르면 등록을 거절한다 — 그때는 다시 올린다) → `python tools/site/build_site.py build "D Daily Snapshot (07:30 KST) · 미국 <전 영업일> 종가 기준"`.
+   `prepare` 가 '정정 기록 없이 바뀌었다'고 하거나 `build` 가 거절하면 게시하지 말고 보고한다(이전 확정 버전이 그대로 남는다).
+   화면 점검: `python tools/site/build_site.py prepare --out build/site-local && python tools/site/build_site.py build "<같은 메모>" --local --out build/site-local`,
+   `cd build/site-local && python3 -m http.server 8765` 로 띄워 `node tools/daily_snapshot/check_screen.cjs http://127.0.0.1:8765/index.html marketpulse/data/archive/screenshots/D.jpg` — 오류 0 · 가로 스크롤 없음 · 금리 탭 '수집 D'.
+   (옛 한 파일 배포본 `tools/daily_snapshot/build_bundle.py` 는 되돌리기용으로만 남긴다 — 16MB 한도 때문에 최근 40개만 담긴다.)
+10. `docs/01-session-summary-2026-09-16.md` 에 그날 절(입력 · 결측 · 결과 · history) 추가 → `marketpulse/data/site/registry.json` 도 함께 커밋 · push(네트워크 오류는 2·4·8·16초 재시도).
+11. 배포: Artifact 를 **https://claude.ai/artifact/3ERLmXjNkcrbGmfdjwbHzS** 로만 갱신(다른 주소에 올리지 않는다) — `file_path`=`build/site/index.html`,
+   `files`=`python tools/site/build_site.py files` 가 출력한 지도 그대로(날짜별 저장본은 자산이라 넣지 않는다). 한 번의 게시가 한 버전이라 index.html · latest · manifest 가 함께 바뀐다.
+   게시 뒤 `Artifact list scope files` 의 data/latest.json · data/manifest.json sha256 이 `build/site/data/` 의 것과 같은지, `scope assets` 에 등록한 id 가 있는지 확인한다.
+   PARTIAL 저장일은 배포하지 않는다(latest · history 그대로 — 화면은 직전 확정본).
+12. 한국어로 짧게 보고: 입력 커버리지 · 결측, 오늘 regime(선택 · 공식 · 전환), 탭별 판정 한 줄씩, 고친 것, 커밋 · 배포 버전 · build_id.

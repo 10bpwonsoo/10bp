@@ -1,0 +1,552 @@
+{
+ "format": "mp-site-registry/1",
+ "note": "날짜별 배포 파일(아티팩트 자산) 등록부 — 한 번 등록한 줄은 고치지 않는다. 정정은 새 data_version 줄을 덧붙인다.",
+ "snapshots": {
+  "2026-10-12": [
+   {
+    "data_version": 1,
+    "asset_id": "9db2d2617621aa38792db48182e8c327",
+    "url": "/_blob/9db2d2617621aa38792db48182e8c327",
+    "file_sha256": "b633cadaf6b8cfc139928d97ba34a600d8cb3d1cee58111d8be22c149fbf6b3b",
+    "file_bytes": 278497,
+    "text_sha256": "c84d845cb3a3cde43b4e44c73c4a3bab0300d5f2754d1e09f0b64440b615dd08",
+    "text_bytes": 1209558,
+    "source_sha256": "c84d845cb3a3cde43b4e44c73c4a3bab0300d5f2754d1e09f0b64440b615dd08",
+    "registered_at": "2026-12-08T06:24:41Z"
+   }
+  ],
+  "2026-10-13": [
+   {
+    "data_version": 1,
+    "asset_id": "475988b9d160eca18b05888f35c7a619",
+    "url": "/_blob/475988b9d160eca18b05888f35c7a619",
+    "file_sha256": "544a707ab032acec26386666f975d0202f7b53402d45d83a2fc1aa18f30a61d9",
+    "file_bytes": 288333,
+    "text_sha256": "6dc1f00dee86d882572a668abef9b85db974a218911e226e01a52c8ea885e60b",
+    "text_bytes": 1279989,
+    "source_sha256": "6dc1f00dee86d882572a668abef9b85db974a218911e226e01a52c8ea885e60b",
+    "registered_at": "2026-12-08T06:24:41Z"
+   }
+  ],
+  "2026-10-14": [
+   {
+    "data_version": 1,
+    "asset_id": "fd656f77087d8789923428d325c5eab1",
+    "url": "/_blob/fd656f77087d8789923428d325c5eab1",
+    "file_sha256": "787b963d984d58dfc9c788a6eab977081210f2ec35f36a537722db5978451656",
+    "file_bytes": 282045,
+    "text_sha256": "29030322055f85402992a792da8d3def5c80cf7734d778205ab01b6b47b6e6e3",
+    "text_bytes": 1230602,
+    "source_sha256": "29030322055f85402992a792da8d3def5c80cf7734d778205ab01b6b47b6e6e3",
+    "registered_at": "2026-12-08T06:24:42Z"
+   }
+  ],
+  "2026-10-15": [
+   {
+    "data_version": 1,
+    "asset_id": "81c126f1fec86cfe805e13ab659f9028",
+    "url": "/_blob/81c126f1fec86cfe805e13ab659f9028",
+    "file_sha256": "d59e1c82ccfb6423fddd88bfbc228ac46e8205f7ee7bda2e384e8e753a057757",
+    "file_bytes": 286025,
+    "text_sha256": "95a4eba3747cbd736881d800d79a6a95851cee5728405ca2b768fb17612aedfe",
+    "text_bytes": 1257286,
+    "source_sha256": "95a4eba3747cbd736881d800d79a6a95851cee5728405ca2b768fb17612aedfe",
+    "registered_at": "2026-12-08T06:24:42Z"
+   }
+  ],
+  "2026-10-16": [
+   {
+    "data_version": 1,
+    "asset_id": "5350f1a83ccc9b7c820aa2d9e9204fdd",
+    "url": "/_blob/5350f1a83ccc9b7c820aa2d9e9204fdd",
+    "file_sha256": "d760be352b2dbf1ec43ebfeabe1f13785e612fe0b547a051d84592dd33cc3120",
+    "file_bytes": 260833,
+    "text_sha256": "3e3645467a8145eeb90c68d19724a4f287b705cd1e54afcbe0e9b41e6b47ebdd",
+    "text_bytes": 1179212,
+    "source_sha256": "3e3645467a8145eeb90c68d19724a4f287b705cd1e54afcbe0e9b41e6b47ebdd",
+    "registered_at": "2026-12-08T06:24:43Z"
+   }
+  ],
+  "2026-10-19": [
+   {
+    "data_version": 1,
+    "asset_id": "55b01becb78f4e02ef684df41098ef95",
+    "url": "/_blob/55b01becb78f4e02ef684df41098ef95",
+    "file_sha256": "8c77884433eb2231ff46b2370f2d141d5677d544eaf45a95febda1c6926aaaae",
+    "file_bytes": 258429,
+    "text_sha256": "b000648e210fdeef49422fa89847c762dc51a880e2caa7a7126535966534bc39",
+    "text_bytes": 1154436,
+    "source_sha256": "b000648e210fdeef49422fa89847c762dc51a880e2caa7a7126535966534bc39",
+    "registered_at": "2026-12-08T06:24:43Z"
+   }
+  ],
+  "2026-10-20": [
+   {
+    "data_version": 1,
+    "asset_id": "0e0b8193864a71ca56ce7447dd6fdbfc",
+    "url": "/_blob/0e0b8193864a71ca56ce7447dd6fdbfc",
+    "file_sha256": "718d480089db4ffd62f95f83cdc4a013dd10f8ea1e2d29c069b465458a5bdac0",
+    "file_bytes": 245025,
+    "text_sha256": "2589043b6c764de3024f89a8c8cd46742fd506767a451617f34b70631573ab5f",
+    "text_bytes": 1088444,
+    "source_sha256": "2589043b6c764de3024f89a8c8cd46742fd506767a451617f34b70631573ab5f",
+    "registered_at": "2026-12-08T06:24:43Z"
+   }
+  ],
+  "2026-10-21": [
+   {
+    "data_version": 1,
+    "asset_id": "0043c5ca561fd1e2ad829c58baf265c9",
+    "url": "/_blob/0043c5ca561fd1e2ad829c58baf265c9",
+    "file_sha256": "03bf9d36e41319f96c1ea6482c5fd5b046604c62bc13d12cd9d014e1a267b180",
+    "file_bytes": 274005,
+    "text_sha256": "fbee2c7ac3cc4f1de98f5b86356bd3b54576ba4382b4145e8158d0a54a778734",
+    "text_bytes": 1202274,
+    "source_sha256": "fbee2c7ac3cc4f1de98f5b86356bd3b54576ba4382b4145e8158d0a54a778734",
+    "registered_at": "2026-12-08T06:24:44Z"
+   }
+  ],
+  "2026-10-22": [
+   {
+    "data_version": 1,
+    "asset_id": "b53421f53ff2e2449d2ad367b8630b7d",
+    "url": "/_blob/b53421f53ff2e2449d2ad367b8630b7d",
+    "file_sha256": "67c93780a00830515af26a8ad831730c0580c33ea46c47d959df5294e4d69a8f",
+    "file_bytes": 269677,
+    "text_sha256": "a2b4dc746046cacb237a1578b4d50512202845fd8d3b61aeedbd2ace91966f85",
+    "text_bytes": 1196897,
+    "source_sha256": "638f950c22996fc51acd3858081c6df634d748a0e03917284f01d52a639520cc",
+    "registered_at": "2026-12-08T06:24:45Z"
+   }
+  ],
+  "2026-10-23": [
+   {
+    "data_version": 1,
+    "asset_id": "d7c3fbe18a52777c507894a411d85482",
+    "url": "/_blob/d7c3fbe18a52777c507894a411d85482",
+    "file_sha256": "0781f6bbf4fc8329a8bac63654b9d0f1e2ca9f68bba5e11416d86562bba15bda",
+    "file_bytes": 286653,
+    "text_sha256": "3e8b739a9e60c48d0a11bf7671506670a573b650490493f62551334bed1946d2",
+    "text_bytes": 1268853,
+    "source_sha256": "3e8b739a9e60c48d0a11bf7671506670a573b650490493f62551334bed1946d2",
+    "registered_at": "2026-12-08T06:24:45Z"
+   }
+  ],
+  "2026-10-26": [
+   {
+    "data_version": 1,
+    "asset_id": "9e44b4be3e8d1804364fc6add1065bd9",
+    "url": "/_blob/9e44b4be3e8d1804364fc6add1065bd9",
+    "file_sha256": "ab68cbb024450578753f830f52691dffb21531da1254cae7b3fb80ddf066a84e",
+    "file_bytes": 338821,
+    "text_sha256": "577d12e08074a0b934276b8df4b128545716cb196f48b82e18461d194d7290bb",
+    "text_bytes": 1533310,
+    "source_sha256": "577d12e08074a0b934276b8df4b128545716cb196f48b82e18461d194d7290bb",
+    "registered_at": "2026-12-08T06:24:46Z"
+   }
+  ],
+  "2026-10-27": [
+   {
+    "data_version": 1,
+    "asset_id": "4b1f3ea27920e8fe6fc4c9666c4af5ef",
+    "url": "/_blob/4b1f3ea27920e8fe6fc4c9666c4af5ef",
+    "file_sha256": "50abaff6f79adcfcb8145d7c4e7e8504bc50eec26027a0c1e7233f6a7dbbcf35",
+    "file_bytes": 337941,
+    "text_sha256": "7e5818c1fceb90d4956a8bae3741d45326ff686c72612135b6fcbe15cff9900c",
+    "text_bytes": 1517437,
+    "source_sha256": "7e5818c1fceb90d4956a8bae3741d45326ff686c72612135b6fcbe15cff9900c",
+    "registered_at": "2026-12-08T06:24:46Z"
+   }
+  ],
+  "2026-10-28": [
+   {
+    "data_version": 2,
+    "asset_id": "4cea9f67d1431e9d12f6f110bea510a1",
+    "url": "/_blob/4cea9f67d1431e9d12f6f110bea510a1",
+    "file_sha256": "a774739332630eb0053b78c2038cf4cf4d4425a77dff86e0316b336caa57cfd2",
+    "file_bytes": 333329,
+    "text_sha256": "a7d834c362f0ffd58963465a3600e10fb3a1601b5864d1cb21d13e1280312adb",
+    "text_bytes": 1513162,
+    "source_sha256": "a7d834c362f0ffd58963465a3600e10fb3a1601b5864d1cb21d13e1280312adb",
+    "registered_at": "2026-12-08T06:24:46Z"
+   }
+  ],
+  "2026-10-29": [
+   {
+    "data_version": 1,
+    "asset_id": "c97a969e38da05e29c50ac93cc1aa24d",
+    "url": "/_blob/c97a969e38da05e29c50ac93cc1aa24d",
+    "file_sha256": "fdb109e499e15b07b703f147a8a92572f5b6b13a9e50173b77b1d6950cff1f16",
+    "file_bytes": 322417,
+    "text_sha256": "b0cb2098b4c9101cad7e81389b24f55fcfb7ae70ef9ee10329326c22c1682881",
+    "text_bytes": 1479006,
+    "source_sha256": "b0cb2098b4c9101cad7e81389b24f55fcfb7ae70ef9ee10329326c22c1682881",
+    "registered_at": "2026-12-08T06:24:47Z"
+   }
+  ],
+  "2026-10-30": [
+   {
+    "data_version": 1,
+    "asset_id": "5fc3d3667d3c547fcb28add859d9330c",
+    "url": "/_blob/5fc3d3667d3c547fcb28add859d9330c",
+    "file_sha256": "071fa02c6be5063bddce623dcf0053e95d38fe756819093aaa551bb2843dbaf1",
+    "file_bytes": 320689,
+    "text_sha256": "ee5d9f820b60d65b5dc0c6960990a4c2218b4ba7746d269f91a9076dff667901",
+    "text_bytes": 1453825,
+    "source_sha256": "ee5d9f820b60d65b5dc0c6960990a4c2218b4ba7746d269f91a9076dff667901",
+    "registered_at": "2026-12-08T06:24:47Z"
+   }
+  ],
+  "2026-11-02": [
+   {
+    "data_version": 1,
+    "asset_id": "7823fc9f760dff01df83b8b856b46b15",
+    "url": "/_blob/7823fc9f760dff01df83b8b856b46b15",
+    "file_sha256": "c1d07d883548b254989d97cfbe245683471f780254116a89e3890fbe9d7107ef",
+    "file_bytes": 352629,
+    "text_sha256": "26bdb791391a71c0732cbbcb4bc87b6827bf93719a780f9aee33ff0a266918f1",
+    "text_bytes": 1582876,
+    "source_sha256": "26bdb791391a71c0732cbbcb4bc87b6827bf93719a780f9aee33ff0a266918f1",
+    "registered_at": "2026-12-08T06:24:48Z"
+   }
+  ],
+  "2026-11-03": [
+   {
+    "data_version": 1,
+    "asset_id": "f91d06bf40eb2b9f1e6f8feba36ee334",
+    "url": "/_blob/f91d06bf40eb2b9f1e6f8feba36ee334",
+    "file_sha256": "2489b4d75da3980c40dd56a9582b7529e0016080c4e8bfeb2ea2d2516b3734dc",
+    "file_bytes": 350177,
+    "text_sha256": "9bf024303ad584b85bbcf6191ad1274208a84e19a9ce63d0ecb9ed67085f1aba",
+    "text_bytes": 1588478,
+    "source_sha256": "9bf024303ad584b85bbcf6191ad1274208a84e19a9ce63d0ecb9ed67085f1aba",
+    "registered_at": "2026-12-08T06:24:48Z"
+   }
+  ],
+  "2026-11-04": [
+   {
+    "data_version": 3,
+    "asset_id": "3406bbd4b72b428f05a4211670754ac6",
+    "url": "/_blob/3406bbd4b72b428f05a4211670754ac6",
+    "file_sha256": "544031f844633461a60eaa8415fa7237f50dafdf952a66738bbc8e826d76b9ea",
+    "file_bytes": 351217,
+    "text_sha256": "feab739b776fd4f5455038b1bd58b078d9bd705fd42b0e07cb39b88a43335378",
+    "text_bytes": 1574036,
+    "source_sha256": "feab739b776fd4f5455038b1bd58b078d9bd705fd42b0e07cb39b88a43335378",
+    "registered_at": "2026-12-08T06:24:48Z"
+   }
+  ],
+  "2026-11-05": [
+   {
+    "data_version": 1,
+    "asset_id": "30af41eb139b26da2561a54b64a19379",
+    "url": "/_blob/30af41eb139b26da2561a54b64a19379",
+    "file_sha256": "e6314e26d8d725bb6dbd98f94268e5949c147de93e290e5ad2a806f65d47e0c8",
+    "file_bytes": 364913,
+    "text_sha256": "fe0ad05e003c42639eb9a6762261b4d6d954066747df4da9e2e6f0896f57552f",
+    "text_bytes": 1651715,
+    "source_sha256": "fe0ad05e003c42639eb9a6762261b4d6d954066747df4da9e2e6f0896f57552f",
+    "registered_at": "2026-12-08T06:24:49Z"
+   }
+  ],
+  "2026-11-06": [
+   {
+    "data_version": 1,
+    "asset_id": "46f006daaaf4c80960329c839dd601f7",
+    "url": "/_blob/46f006daaaf4c80960329c839dd601f7",
+    "file_sha256": "a554f5312e3cdc75236a8e6779552d4548d5c080ef07da8d49392843e436df84",
+    "file_bytes": 378613,
+    "text_sha256": "9ed2c15fd12a22c14e52d01d24f23d6731f77f451548b75cd8c850abb7f2851d",
+    "text_bytes": 1703849,
+    "source_sha256": "9ed2c15fd12a22c14e52d01d24f23d6731f77f451548b75cd8c850abb7f2851d",
+    "registered_at": "2026-12-08T06:24:49Z"
+   }
+  ],
+  "2026-11-09": [
+   {
+    "data_version": 2,
+    "asset_id": "0b9420b2160ad6a09667cb6bebe30183",
+    "url": "/_blob/0b9420b2160ad6a09667cb6bebe30183",
+    "file_sha256": "1f578fd4c0dea8db0a03ed83c1c2f0d98a79c20e8c23d75dbbfd5c01002b524d",
+    "file_bytes": 367233,
+    "text_sha256": "eb5cf1e9d29113c096069f6adc16072a4de8f6a68c1b8db12a842ce5440958fa",
+    "text_bytes": 1650743,
+    "source_sha256": "eb5cf1e9d29113c096069f6adc16072a4de8f6a68c1b8db12a842ce5440958fa",
+    "registered_at": "2026-12-08T06:24:50Z"
+   }
+  ],
+  "2026-11-10": [
+   {
+    "data_version": 2,
+    "asset_id": "4879032f0af91663c0100335d5a82a62",
+    "url": "/_blob/4879032f0af91663c0100335d5a82a62",
+    "file_sha256": "9a6fcb2c92bd783d8aa548e87d2c4cb33130b691ba5f0c76de4b4e96b64bd6b7",
+    "file_bytes": 366513,
+    "text_sha256": "1087176b136cc564c0ebdec4b22f46b20e44a5dee8d331e86578be9a4ca1942e",
+    "text_bytes": 1669316,
+    "source_sha256": "1087176b136cc564c0ebdec4b22f46b20e44a5dee8d331e86578be9a4ca1942e",
+    "registered_at": "2026-12-08T06:24:50Z"
+   }
+  ],
+  "2026-11-11": [
+   {
+    "data_version": 2,
+    "asset_id": "d008e8c4d56dadaded6475e57ec29c52",
+    "url": "/_blob/d008e8c4d56dadaded6475e57ec29c52",
+    "file_sha256": "1c24f4a4129e311cd2ce976de7bdf049f11aa2a82eb9601e9c8269d066724a45",
+    "file_bytes": 364393,
+    "text_sha256": "199e97ba13a302f1ee6989b7de2d43609623b762b335c10b4121bb47a2d907e8",
+    "text_bytes": 1654494,
+    "source_sha256": "199e97ba13a302f1ee6989b7de2d43609623b762b335c10b4121bb47a2d907e8",
+    "registered_at": "2026-12-08T06:24:50Z"
+   }
+  ],
+  "2026-11-12": [
+   {
+    "data_version": 4,
+    "asset_id": "c62dadac7a5391348606d63589ecab84",
+    "url": "/_blob/c62dadac7a5391348606d63589ecab84",
+    "file_sha256": "7b32bb054ef64aa4b138ecba552773d2a1b4531d36074aabf033621d986cca4f",
+    "file_bytes": 374093,
+    "text_sha256": "97b3c2e01023eda158c2206d79478b5770d1fe96839cd94b1511fd151741676b",
+    "text_bytes": 1649618,
+    "source_sha256": "97b3c2e01023eda158c2206d79478b5770d1fe96839cd94b1511fd151741676b",
+    "registered_at": "2026-12-08T06:24:51Z"
+   }
+  ],
+  "2026-11-13": [
+   {
+    "data_version": 6,
+    "asset_id": "751c6a61940e7aab2850f7a072b349b6",
+    "url": "/_blob/751c6a61940e7aab2850f7a072b349b6",
+    "file_sha256": "75b47ea255b13569f4f75f319b06d9843c79395ea75012c4251d147bf97f8820",
+    "file_bytes": 363449,
+    "text_sha256": "46d05330da9082e779577f44205555ac917a8cee149ff6b17cb75793c7d89136",
+    "text_bytes": 1616143,
+    "source_sha256": "46d05330da9082e779577f44205555ac917a8cee149ff6b17cb75793c7d89136",
+    "registered_at": "2026-12-08T06:24:51Z"
+   }
+  ],
+  "2026-11-16": [
+   {
+    "data_version": 1,
+    "asset_id": "c4a9666a047655f3d80ecb8881a64564",
+    "url": "/_blob/c4a9666a047655f3d80ecb8881a64564",
+    "file_sha256": "728f39d3e6beb30cfb358b257a9e74885eff410ddec4bad033bec01e8c3ecaad",
+    "file_bytes": 367861,
+    "text_sha256": "eab8bf4813b4c8ff21845d6f32c385e0ada927f7e70afc42e140c77600c8b8af",
+    "text_bytes": 1622838,
+    "source_sha256": "eab8bf4813b4c8ff21845d6f32c385e0ada927f7e70afc42e140c77600c8b8af",
+    "registered_at": "2026-12-08T06:24:52Z"
+   }
+  ],
+  "2026-11-17": [
+   {
+    "data_version": 1,
+    "asset_id": "7788bb72ebe284512f45b25394917a46",
+    "url": "/_blob/7788bb72ebe284512f45b25394917a46",
+    "file_sha256": "a96aaa8cdb76013dabcaf9d446e7db4036773e7e6265c131fe048af7a3c21fb9",
+    "file_bytes": 369101,
+    "text_sha256": "56f1e1bccf843830188eec3b307c0a4f48c77bc5f95c4e288e398cf18a1f08e8",
+    "text_bytes": 1638196,
+    "source_sha256": "56f1e1bccf843830188eec3b307c0a4f48c77bc5f95c4e288e398cf18a1f08e8",
+    "registered_at": "2026-12-08T06:24:52Z"
+   }
+  ],
+  "2026-11-18": [
+   {
+    "data_version": 1,
+    "asset_id": "73ec442a77eab9377796f356d81135db",
+    "url": "/_blob/73ec442a77eab9377796f356d81135db",
+    "file_sha256": "0aa383c4eb8e6e6fafb47b893bf0e16eb00eb38390b46d9867829abe4e2d6b0c",
+    "file_bytes": 367469,
+    "text_sha256": "8d1f739cc9b4efec9eeaae9ba3a378335e1f6ebdcacde677eb38bbd88c24c98c",
+    "text_bytes": 1629644,
+    "source_sha256": "8d1f739cc9b4efec9eeaae9ba3a378335e1f6ebdcacde677eb38bbd88c24c98c",
+    "registered_at": "2026-12-08T06:24:53Z"
+   }
+  ],
+  "2026-11-19": [
+   {
+    "data_version": 1,
+    "asset_id": "90d98b5c79803627dea43ca6206eeaaa",
+    "url": "/_blob/90d98b5c79803627dea43ca6206eeaaa",
+    "file_sha256": "3db94be6c6349fb4b9b7209f05289deca5bc51b075e3d308975f629721d80a6e",
+    "file_bytes": 362857,
+    "text_sha256": "9005a2b341f2248120aa956c0f402f69239eea10a63ebab4202bbf8076b935b6",
+    "text_bytes": 1615712,
+    "source_sha256": "9005a2b341f2248120aa956c0f402f69239eea10a63ebab4202bbf8076b935b6",
+    "registered_at": "2026-12-08T06:24:53Z"
+   }
+  ],
+  "2026-11-20": [
+   {
+    "data_version": 3,
+    "asset_id": "211665e484c21edfdbb62ba16041ce69",
+    "url": "/_blob/211665e484c21edfdbb62ba16041ce69",
+    "file_sha256": "f4943432a435b326627c7b9c6427c2fcbcf603aa8ce9d503dfa69d2d8cafb116",
+    "file_bytes": 370169,
+    "text_sha256": "ba892496d6eeba6249df863bd4e25929f478857865c179b21f9b1f89304af428",
+    "text_bytes": 1626199,
+    "source_sha256": "ba892496d6eeba6249df863bd4e25929f478857865c179b21f9b1f89304af428",
+    "registered_at": "2026-12-08T06:24:54Z"
+   }
+  ],
+  "2026-11-21": [
+   {
+    "data_version": 3,
+    "asset_id": "2f9572b5e15bf26b12f8d6c69d29b9d8",
+    "url": "/_blob/2f9572b5e15bf26b12f8d6c69d29b9d8",
+    "file_sha256": "dbc8525d7ccec7d5f30e2d0e124ac93e3fc2d7abeef028308b35f3f85dd1f2e3",
+    "file_bytes": 375353,
+    "text_sha256": "e4ab1d6dafcb938d39e85025712e766f7c6ee8e7a4e4d5626d927dd54cab59c1",
+    "text_bytes": 1699461,
+    "source_sha256": "e4ab1d6dafcb938d39e85025712e766f7c6ee8e7a4e4d5626d927dd54cab59c1",
+    "registered_at": "2026-12-08T06:24:54Z"
+   }
+  ],
+  "2026-11-24": [
+   {
+    "data_version": 2,
+    "asset_id": "13882f253903a78f470c987de1d079a9",
+    "url": "/_blob/13882f253903a78f470c987de1d079a9",
+    "file_sha256": "4d066ae845aec4ff2a5883de2bb8149f96e7163de7f4ad1893afc6bae0a17d70",
+    "file_bytes": 381281,
+    "text_sha256": "9f4a48aa6efa423502c610a4a6edec71d1e70f1b1f36e1ff60b91eae963025f4",
+    "text_bytes": 1718834,
+    "source_sha256": "9f4a48aa6efa423502c610a4a6edec71d1e70f1b1f36e1ff60b91eae963025f4",
+    "registered_at": "2026-12-08T06:24:55Z"
+   }
+  ],
+  "2026-11-25": [
+   {
+    "data_version": 2,
+    "asset_id": "a712bdb2232f4460249ff00da157d3c3",
+    "url": "/_blob/a712bdb2232f4460249ff00da157d3c3",
+    "file_sha256": "83d46befb696095ae491e6d1531536a359c2f47f3c1255fa94c22cec86141b22",
+    "file_bytes": 372409,
+    "text_sha256": "5802eb2048060a9c1852a1b05a60378273d87a1cef56b3649c0e9e62665483e0",
+    "text_bytes": 1662049,
+    "source_sha256": "5802eb2048060a9c1852a1b05a60378273d87a1cef56b3649c0e9e62665483e0",
+    "registered_at": "2026-12-08T06:24:55Z"
+   }
+  ],
+  "2026-11-26": [
+   {
+    "data_version": 2,
+    "asset_id": "dd6c8ed6de2ecc5134a23cc239071174",
+    "url": "/_blob/dd6c8ed6de2ecc5134a23cc239071174",
+    "file_sha256": "83b2e72195304812dc949c0138b277f7f86881d3f892b5e6493cd91e49ff686f",
+    "file_bytes": 379457,
+    "text_sha256": "f64d8d662d006158170856e128082f2c90036cb636a0d954005272bbebf5cbf8",
+    "text_bytes": 1686336,
+    "source_sha256": "f64d8d662d006158170856e128082f2c90036cb636a0d954005272bbebf5cbf8",
+    "registered_at": "2026-12-08T06:24:55Z"
+   }
+  ],
+  "2026-11-27": [
+   {
+    "data_version": 2,
+    "asset_id": "46ce5f1d6862a01d4e9010e7677f842f",
+    "url": "/_blob/46ce5f1d6862a01d4e9010e7677f842f",
+    "file_sha256": "2b083431de1111b8a0ad38dc428a982df63d6fc76791dcabac2e48c20bc1fbce",
+    "file_bytes": 370657,
+    "text_sha256": "ecd3c522fa4a70420cf906314cf1741cf36b66fa4a92a0d47a7fdda6a02a9b0c",
+    "text_bytes": 1649373,
+    "source_sha256": "ecd3c522fa4a70420cf906314cf1741cf36b66fa4a92a0d47a7fdda6a02a9b0c",
+    "registered_at": "2026-12-08T06:24:56Z"
+   }
+  ],
+  "2026-11-28": [
+   {
+    "data_version": 2,
+    "asset_id": "930534999b2faf958608911da3d63e65",
+    "url": "/_blob/930534999b2faf958608911da3d63e65",
+    "file_sha256": "bcb372bb6616cf7ff85cd8065381af7d27e1d3b41b707d7a897f2e2423f53ac9",
+    "file_bytes": 368881,
+    "text_sha256": "d57541479ef70dd1286d653f887faf712497bfc14ffb45b740477cf7cfc2983c",
+    "text_bytes": 1659750,
+    "source_sha256": "d57541479ef70dd1286d653f887faf712497bfc14ffb45b740477cf7cfc2983c",
+    "registered_at": "2026-12-08T06:24:56Z"
+   }
+  ],
+  "2026-12-01": [
+   {
+    "data_version": 1,
+    "asset_id": "2aac8c8f80fc40041e37ee23c2fcd0d1",
+    "url": "/_blob/2aac8c8f80fc40041e37ee23c2fcd0d1",
+    "file_sha256": "10a0f70573d66b0a5667b227abf0894b1fbf3071ad3ca388041c0b04dfc0507d",
+    "file_bytes": 346129,
+    "text_sha256": "31aae36d2052a5d6135fd416ccfd4c900214eb9308bb17214a268ebf790fbef0",
+    "text_bytes": 1563399,
+    "source_sha256": "31aae36d2052a5d6135fd416ccfd4c900214eb9308bb17214a268ebf790fbef0",
+    "registered_at": "2026-12-08T06:24:57Z"
+   }
+  ],
+  "2026-12-02": [
+   {
+    "data_version": 1,
+    "asset_id": "91b111410054adae128e344c31f025ef",
+    "url": "/_blob/91b111410054adae128e344c31f025ef",
+    "file_sha256": "d29fe349a6df237e652b535a88b1decd8a7fbcbbd249d6826fcab010c651088a",
+    "file_bytes": 341261,
+    "text_sha256": "5cd87e51adf380c6e4fb2e367547302bb9900086f4c619388fd98f112db5fa23",
+    "text_bytes": 1544028,
+    "source_sha256": "5cd87e51adf380c6e4fb2e367547302bb9900086f4c619388fd98f112db5fa23",
+    "registered_at": "2026-12-08T06:24:57Z"
+   }
+  ],
+  "2026-12-03": [
+   {
+    "data_version": 1,
+    "asset_id": "cb6fe7e5e5c252775adb00d8bbfc7577",
+    "url": "/_blob/cb6fe7e5e5c252775adb00d8bbfc7577",
+    "file_sha256": "e4c1d5dc18884bd9d01d4123160e8835b65954cdaecf8d743ac55f20b070209e",
+    "file_bytes": 343093,
+    "text_sha256": "a41075660a269b3ad20ed928e2547fba8bd40bf244aaf9f0fe93aa7d87e7317b",
+    "text_bytes": 1549665,
+    "source_sha256": "a41075660a269b3ad20ed928e2547fba8bd40bf244aaf9f0fe93aa7d87e7317b",
+    "registered_at": "2026-12-08T06:24:57Z"
+   }
+  ],
+  "2026-12-04": [
+   {
+    "data_version": 2,
+    "asset_id": "18e56104d0565e5f69ebf201b2d99a10",
+    "url": "/_blob/18e56104d0565e5f69ebf201b2d99a10",
+    "file_sha256": "7ee440f9c90629ef685e849a4aea0aec133fe4d9b67af487606c6dfaa12fb02a",
+    "file_bytes": 376041,
+    "text_sha256": "2f8b43797b2a04def3a9d4385a789c4b28260f6a72fd567314e8503af5e550a7",
+    "text_bytes": 1684926,
+    "source_sha256": "2f8b43797b2a04def3a9d4385a789c4b28260f6a72fd567314e8503af5e550a7",
+    "registered_at": "2026-12-08T06:24:58Z"
+   }
+  ],
+  "2026-12-05": [
+   {
+    "data_version": 1,
+    "asset_id": "3ad89b0545f0271b0e454f26c8650003",
+    "url": "/_blob/3ad89b0545f0271b0e454f26c8650003",
+    "file_sha256": "6933e4042b9a37580f64b9b48ae58ba8392a5acf24f1b8d17666bd52235ee0d4",
+    "file_bytes": 364481,
+    "text_sha256": "e81adec442f9badc8a1a879bdb2fc93ad33363ee9bf46e6067f612b1dcea2a52",
+    "text_bytes": 1640693,
+    "source_sha256": "e81adec442f9badc8a1a879bdb2fc93ad33363ee9bf46e6067f612b1dcea2a52",
+    "registered_at": "2026-12-08T06:24:58Z"
+   }
+  ],
+  "2026-12-08": [
+   {
+    "data_version": 2,
+    "asset_id": "46c65755638238db41c269dc60171415",
+    "url": "/_blob/46c65755638238db41c269dc60171415",
+    "file_sha256": "111be8a8b169795a5785f90ab1bcb430e8c61af1c72aab8a77707466a75bafe5",
+    "file_bytes": 380257,
+    "text_sha256": "e4d0537b05360ba0cdc4d4fee784b043a8c9adbf01998dd104cf267b9982e198",
+    "text_bytes": 1664159,
+    "source_sha256": "e4d0537b05360ba0cdc4d4fee784b043a8c9adbf01998dd104cf267b9982e198",
+    "registered_at": "2026-12-08T06:24:59Z"
+   }
+  ]
+ }
+}

@@ -83,16 +83,19 @@ interface Props {
   liveDate: string | null;
   onSelect: (date: string) => Promise<void>;
   onLive: () => void;
+  /** 저장 목록을 받지 못했을 때의 이유 — '저장된 화면 없음' 과 구분한다(2026-12-08 분리 배포) */
+  rowsError?: string | null;
+  onRetryRows?: () => void;
 }
 
 /**
  * 상단 바 날짜 탐색 — 데스크톱 [◀] [2026-10-21 ▾] [▶] [LIVE], 좁은 화면 [2026-10-21 ▾] [LIVE].
  * 펼치면 날짜 검색(YYYY-MM-DD) · 달력(저장된 날짜만 선택, 저장 요일이 아닌 날은 비활성) · 저장 목록.
  */
-export function ArchiveControl({ archive, rows, liveDate, onSelect, onLive }: Props) {
+export function ArchiveControl({ archive, rows, liveDate, onSelect, onLive, rowsError, onRetryRows }: Props) {
   const [open, setOpen] = useState(false);
   const [busy, setBusy] = useState<string | null>(null);
-  const [msg, setMsg] = useState<DateCheck | { kind: "error"; text: string } | null>(null);
+  const [msg, setMsg] = useState<DateCheck | { kind: "error"; text: string; date: string } | null>(null);
   const [query, setQuery] = useState("");
   const box = useRef<HTMLDivElement>(null);
   const dates = useMemo(() => (rows ?? []).map((r) => r.date), [rows]);
@@ -123,8 +126,9 @@ export function ArchiveControl({ archive, rows, liveDate, onSelect, onLive }: Pr
       await onSelect(date);
       setOpen(false);
     } catch (e) {
+      setOpen(true); // ◀ ▶ 로 고른 날짜가 실패해도 이유 · 다시 시도가 보이게 펼친다
       if (e instanceof ApiError && e.status === 404) setMsg({ kind: "missing", date, dayKo: DAY_KO[parseYmd(date)!.getUTCDay()]!, prev: prevSaved(dates, date), next: nextSaved(dates, date) });
-      else setMsg({ kind: "error", text: e instanceof ApiError ? e.message : "저장본을 불러오지 못했습니다" });
+      else setMsg({ kind: "error", date, text: `${date} 저장본을 불러오지 못했습니다 — ${e instanceof ApiError ? e.message : "네트워크 오류"}` });
     } finally {
       setBusy(null);
     }
@@ -169,7 +173,12 @@ export function ArchiveControl({ archive, rows, liveDate, onSelect, onLive }: Pr
               <span className="mono"><span className="arc-live-dot" aria-hidden="true" />LIVE</span><span>{liveDate ? `현재 데이터 · ${liveDate}` : "현재 데이터"}</span>
             </button>
             <div className="arc-list" role="list">
-              {rows === null ? <div className="arc-empty">저장 목록을 불러오는 중…</div>
+              {rowsError ? (
+                <div className="arc-empty" role="alert" data-testid="archive-rows-error">
+                  저장 목록을 불러오지 못했습니다 — {rowsError}
+                  {onRetryRows ? <> <button type="button" className="arc-nav-b mono" onClick={onRetryRows} data-testid="archive-rows-retry">다시 시도</button></> : null}
+                </div>
+              ) : rows === null ? <div className="arc-empty">저장 목록을 불러오는 중…</div>
                 : rows.length === 0 ? <div className="arc-empty">저장된 화면이 아직 없습니다. 화~토 07:30 KST 에 저장됩니다.</div>
                 : rows.map((r) => (
                   <button key={r.date} type="button" role="listitem" className={`arc-row${r.date === cur ? " cur" : ""}`} onClick={() => go(r.date)} disabled={busy !== null} data-testid="archive-row" data-date={r.date}>
@@ -186,7 +195,7 @@ export function ArchiveControl({ archive, rows, liveDate, onSelect, onLive }: Pr
   );
 }
 
-function DateMessage({ msg, onPick }: { msg: DateCheck | { kind: "error"; text: string }; onPick: (d: string) => void }) {
+function DateMessage({ msg, onPick }: { msg: DateCheck | { kind: "error"; text: string; date: string }; onPick: (d: string) => void }) {
   if (msg.kind === "ok") return null;
   const near = msg.kind === "offday" || msg.kind === "missing" ? [msg.prev && ["이전", msg.prev], msg.next && ["다음", msg.next]].filter(Boolean) as [string, string][] : [];
   return (
@@ -197,6 +206,11 @@ function DateMessage({ msg, onPick }: { msg: DateCheck | { kind: "error"; text: 
           : msg.kind === "offday" ? `${msg.date}은 ${msg.dayKo}로 Daily Snapshot 생성 대상이 아닙니다.`
           : `${msg.date} 저장 화면이 없습니다.`}
       </b>
+      {msg.kind === "error" ? (
+        <span className="arc-missing-btns">
+          <button type="button" className="arc-nav-b mono" onClick={() => onPick(msg.date)} data-testid="archive-retry">다시 시도</button>
+        </span>
+      ) : null}
       {near.length ? (
         <span className="arc-missing-btns">
           {near.map(([k, d]) => <button key={d} type="button" className="arc-nav-b mono" onClick={() => onPick(d)} data-testid={`archive-near-${k === "이전" ? "prev" : "next"}`}>{k}: {d}</button>)}

@@ -60,6 +60,8 @@ export default function App() {
   const [archive, setArchive] = useState<DashboardArchive | null>(null);
   const [checkName, setCheckName] = useState<string | null>(OVERVIEW_TAB);
   const [rows, setRows] = useState<ArchiveIndexRow[] | null>(null);
+  const [rowsError, setRowsError] = useState<string | null>(null);
+  const [rowsTry, setRowsTry] = useState(0);
   const [liveDate, setLiveDate] = useState<string | null>(null);
   const apply = useCallback((a: DashboardArchive | null) => {
     setActiveArchive(a); // 다시 마운트되기 전에 데이터 경로부터 바꾼다
@@ -76,9 +78,11 @@ export default function App() {
   }, [apply]);
   useEffect(() => {
     const c = new AbortController();
-    fetchArchiveIndex(c.signal).then(setRows).catch((e) => { if ((e as Error)?.name !== "AbortError") setRows([]); });
+    setRowsError(null);
+    // 받지 못한 것과 '저장된 화면 없음' 을 구분한다 — 실패는 이유와 '다시 시도' 를 보인다
+    fetchArchiveIndex(c.signal).then(setRows).catch((e) => { if ((e as Error)?.name !== "AbortError") setRowsError(e instanceof Error ? e.message : "네트워크 오류"); });
     return () => c.abort();
-  }, []);
+  }, [rowsTry]);
   useEffect(() => {
     const d = urlDate();
     if (d) select(d, false).catch(() => writeUrl(null, false)); // 없는 날짜면 LIVE — 날짜 탐색에서 가까운 저장일을 고를 수 있다
@@ -89,13 +93,13 @@ export default function App() {
     window.addEventListener("popstate", onPop);
     return () => window.removeEventListener("popstate", onPop);
   }, [select, live]);
-  return <Dashboard key={archive ? `archive-${archive.snapshot_date}` : "live"} archive={archive} rows={rows} liveDate={liveDate} onLiveDate={setLiveDate}
+  return <Dashboard key={archive ? `archive-${archive.snapshot_date}` : "live"} archive={archive} rows={rows} rowsError={rowsError} onRetryRows={() => setRowsTry((n) => n + 1)} liveDate={liveDate} onLiveDate={setLiveDate}
     onSelect={(d) => select(d)} onLive={() => live()} checkName={checkName} setCheckName={setCheckName} />;
 }
 
 /** 대시보드 본체. archive 가 있으면 모든 API 호출이 그 저장본에서 답을 받는다(api/archive.ts) — 폴링·'지금 업데이트' 없음. */
-function Dashboard({ archive, rows, liveDate, onLiveDate, onSelect, onLive, checkName: pickedTab, setCheckName }: {
-  archive: DashboardArchive | null; rows: ArchiveIndexRow[] | null; liveDate: string | null; onLiveDate: (d: string | null) => void;
+function Dashboard({ archive, rows, rowsError, onRetryRows, liveDate, onLiveDate, onSelect, onLive, checkName: pickedTab, setCheckName }: {
+  archive: DashboardArchive | null; rows: ArchiveIndexRow[] | null; rowsError: string | null; onRetryRows: () => void; liveDate: string | null; onLiveDate: (d: string | null) => void;
   onSelect: (date: string) => Promise<void>; onLive: () => void; checkName: string | null; setCheckName: (n: string | null) => void;
 }) {
   const [mode, setMode] = useState<DataMode | null>(null);
@@ -204,7 +208,7 @@ function Dashboard({ archive, rows, liveDate, onLiveDate, onSelect, onLive, chec
         {snapshot ? (
           <DataModeBadge health={snapshot.data_health} scenario={snapshot.scenario} />
         ) : null}
-        <ArchiveControl archive={archive} rows={rows} liveDate={archive ? liveDate : kstDate(snapshot?.as_of) ?? liveDate} onSelect={onSelect} onLive={onLive} />
+        <ArchiveControl archive={archive} rows={rows} rowsError={rowsError} onRetryRows={onRetryRows} liveDate={archive ? liveDate : kstDate(snapshot?.as_of) ?? liveDate} onSelect={onSelect} onLive={onLive} />
         {/* 과거 화면에는 '지금 업데이트' 가 없다 — 저장본은 다시 수집하지 않는다 */}
         {archive ? null : (
           <RefreshButton
@@ -225,6 +229,7 @@ function Dashboard({ archive, rows, liveDate, onLiveDate, onSelect, onLive, chec
           <span style={{ color: "var(--muted)" }}>
             {snapshot
               ? "아래 화면은 마지막으로 받은 데이터입니다."
+              : bundle ? "배포 데이터 파일을 받지 못했습니다 — 맨 위 줄의 '다시 시도' 를 누르세요. 다른 날짜 데이터로 대신 채우지 않습니다."
               : "백엔드를 실행하세요: uvicorn marketpulse.api.main:app --reload"}
           </span>
         </div>
