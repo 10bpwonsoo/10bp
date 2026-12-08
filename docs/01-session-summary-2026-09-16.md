@@ -1190,3 +1190,12 @@ bb16287 feat(P0): Market Pulse AI 데이터 계약·MOCK 파이프라인·API·C
   AI: MACRO-DRAGGED AI WEAKNESS(39). 금리: LONG-END RATE / TERM PREMIUM SHOCK(물가 리프라이싱 반박). 유가: Geopolitical Premium — UNCONFIRMED. 반도체: UPSWING → **EARLY RECOVERY** 24.9(표준 제품 현물이 모두 하락).
 - 해석 8종 세션 생성 · 검증 통과. history 7종 각 +1행(변경 0) · validate COMPLETE · 전체 테스트 통과 · 화면 점검 오류 0. 정책 이벤트 12/5 는 이어 쓰기만(조사 목록 0건 — 11월 고용은 추적 목록에 없다).
 - **배포본 16.43 MB(V140)** — 16 MiB(16.78 MB)까지 약 0.35 MB. 다음 저장일(12/8) 하루분을 더하면 넘을 가능성이 크다. `config/archive.yaml` 의 `bundle_max_dates` 결정이 필요하다(사용자).
+
+### 2026-12-08 — 12/8(화) Daily Snapshot: PARTIAL 저장 (확정 보류) — 09:00 예약 첫 실행
+
+- 예약 실행(09:07 KST 시작). 정책 이벤트(08:40)는 이어 쓰기만(`12f1e83`). 메모리 가격은 12/7 종가 · Daily Express 12/7 반영(`a9a9f0d`).
+- 수집 1차 09:07 ~ 09:31: Yahoo 429 — 09:14 에 회로가 60분 열림(누적 opens 때문에 첫 열림부터 3600초). 2차 10:15 에 시작했으나 컨테이너 재시작으로 끊겨 10:20 에 이어 받았고, 10:21 에 다시 60분 열림.
+  받은 것: KRX Open API 85 · Yahoo 34 · FRED · CSV · GitHub. 판정 **PARTIAL** — 핵심 11/14(79%) · 종목 43% · AI 바스켓 17%. 빠진 핵심: WTI · 금 · DXY(MISSING), 브렌트(STALE).
+- 기사: 창(12/5 07:30 ~ 12/8 07:30, 토~월) RSS 23건 태깅 + 발행 시각 확인 웹 기사 2건(코스피 12/7 마감 −0.34% · 뉴욕 12/7 마감 나스닥 −1.49%) — `31e8522`.
+- `archive/partial/2026-12-08.json` 에 저장. 공식 regime 은 12/5 의 Liquidity Stress / Risk-Off 그대로. history · regime 상태 로그 · 배포본(V140) 불변.
+- 09:00 으로 옮겼지만 Yahoo 는 9~11시대에도 막혀 있었다(지난 2주 동안 풀린 시각: 10:45 · 11:00 · 13:19 · 14:42 · 19:24). 확정은 다음 실행(12/9) 또는 사용자 지시 때.

@@ -1,0 +1,381 @@
+{
+ "snapshot_date": "2026-12-08",
+ "market_date": "2026-12-07",
+ "cutoff": "2026-12-08T07:30:00+09:00",
+ "transition": {
+  "kind": "entry",
+  "from": "Liquidity Stress / Risk-Off",
+  "to": "Policy Driven",
+  "exit_streak": 0,
+  "exit_required": 1,
+  "entry_streak": 1,
+  "entry_required": 1,
+  "support_today": "NA",
+  "support_reasons": [
+   "그날 선택이 곧 공식 regime 이다 — 이탈 · 진입 확인 일수를 두지 않는다(2026-11-20 Daily Snapshot~)"
+  ]
+ },
+ "recent_daily_states": [
+  {
+   "date": "2026-12-01",
+   "candidate": "Risk-On",
+   "official": "Risk-On",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-02",
+   "candidate": "Policy Driven",
+   "official": "Policy Driven",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-03",
+   "candidate": "Neutral / Mixed",
+   "official": "Neutral / Mixed",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-04",
+   "candidate": "Liquidity Stress / Risk-Off",
+   "official": "Liquidity Stress / Risk-Off",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-07",
+   "candidate": "Policy Driven",
+   "official": "Policy Driven",
+   "support": "NA"
+  }
+ ],
+ "factors_prev_vs_today": {
+  "RiskAppetite": {
+   "prev": -0.86,
+   "today": -0.77
+  },
+  "Liquidity": {
+   "prev": 0.31,
+   "today": -0.7
+  },
+  "Rates": {
+   "prev": -0.01,
+   "today": -1.24
+  },
+  "Inflation": {
+   "prev": -0.55,
+   "today": -0.76
+  },
+  "Credit": {
+   "prev": -0.16,
+   "today": 0.7
+  }
+ },
+ "today_drivers": [
+  {
+   "label": "LONG-END RATES",
+   "direction": "down",
+   "strength": -0.57,
+   "why": "장기금리 하락이 듀레이션 자산을 지지한다.",
+   "evidence": [
+    {
+     "label": "US 10Y Yield",
+     "z": -1.3,
+     "display": "-7.0bp"
+    },
+    {
+     "label": "US 30Y Yield",
+     "z": -1.1,
+     "display": "-5.0bp"
+    },
+    {
+     "label": "US 10Y Real Yield (TIPS)",
+     "z": -1.1,
+     "display": "-5.0bp"
+    },
+    {
+     "label": "US 10Y Breakeven",
+     "z": -0.8,
+     "display": ""
+    }
+   ]
+  },
+  {
+   "label": "EQUITY DIRECTION",
+   "direction": "down",
+   "strength": -0.3,
+   "why": "미국·한국 지수가 같이 밀린다 — 개별 요인이 아니라 베타다.",
+   "evidence": [
+    {
+     "label": "S&P 500",
+     "z": -0.7,
+     "display": ""
+    },
+    {
+     "label": "Nasdaq 100",
+     "z": -0.8,
+     "display": ""
+    },
+    {
+     "label": "Russell 2000",
+     "z": -1.3,
+     "display": "-1.72%"
+    },
+    {
+     "label": "KOSPI",
+     "z": 0.3,
+     "display": "(5일)"
+    }
+   ]
+  },
+  {
+   "label": "VOLATILITY",
+   "direction": "up",
+   "strength": 0.51,
+   "why": "주식·채권 변동성이 같이 오른다 — 포지션 축소 압력이 자산군을 넘어 번진다.",
+   "evidence": [
+    {
+     "label": "VIX",
+     "z": 0.5,
+     "display": ""
+    },
+    {
+     "label": "VIX − S&P 실현변동성",
+     "z": 2.6,
+     "display": "+7.00"
+    }
+   ]
+  },
+  {
+   "label": "FED PATH / FRONT END",
+   "direction": "down",
+   "strength": -0.3,
+   "why": "단기금리 하락 — 시장이 완화 경로를 당겨 잡는다. 장기물과 갈리면 커브 스티프닝이다.",
+   "evidence": [
+    {
+     "label": "US 2Y Yield",
+     "z": -1.2,
+     "display": "-7.0bp"
+    },
+    {
+     "label": "US 2s10s Curve",
+     "z": -0.2,
+     "display": "(5일)"
+    }
+   ]
+  },
+  {
+   "label": "US DOLLAR",
+   "direction": "down",
+   "strength": -0.32,
+   "why": "달러 약세 — 신흥국·원화 자산에 순풍.",
+   "evidence": [
+    {
+     "label": "USD/KRW",
+     "z": -1.6,
+     "display": "-0.69% (5일)"
+    },
+    {
+     "label": "USD/JPY",
+     "z": 1.0,
+     "display": "(5일)"
+    }
+   ]
+  }
+ ],
+ "key_variables": [
+  {
+   "label": "VIX − S&P 실현변동성",
+   "z": 2.6,
+   "change": "+7.00"
+  },
+  {
+   "label": "Consumer Discretionary",
+   "z": -1.6,
+   "change": "-2.18%"
+  },
+  {
+   "label": "Russell 2000",
+   "z": -1.3,
+   "change": "-1.72%"
+  },
+  {
+   "label": "US 10Y Yield",
+   "z": -1.3,
+   "change": "-7.0bp"
+  }
+ ],
+ "cross_asset_z": [
+  {
+   "asset": "Equity",
+   "instrument": "S&P 500",
+   "z": -0.7,
+   "arrow": "→"
+  },
+  {
+   "asset": "Rates",
+   "instrument": "US 10Y Yield",
+   "z": -1.3,
+   "arrow": "↓"
+  },
+  {
+   "asset": "Credit",
+   "instrument": "US HY OAS",
+   "z": -1.1,
+   "arrow": "↓"
+  },
+  {
+   "asset": "Volatility",
+   "instrument": "VIX",
+   "z": 0.5,
+   "arrow": "→"
+  },
+  {
+   "asset": "USD",
+   "instrument": "달러 인덱스",
+   "z": null,
+   "arrow": "?"
+  },
+  {
+   "asset": "Oil",
+   "instrument": "브렌트 원유",
+   "z": null,
+   "arrow": "?"
+  },
+  {
+   "asset": "Gold",
+   "instrument": "금",
+   "z": null,
+   "arrow": "?"
+  }
+ ],
+ "equity_broad_risk_on_basis": {
+  "us": {
+   "status": null,
+   "score": null
+  },
+  "kr": {
+   "status": null,
+   "score": null
+  }
+ },
+ "selection_today": {
+  "selected": null,
+  "commentary": null,
+  "primary_reason": null
+ },
+ "events": [
+  {
+   "date": "2026-11-25",
+   "title": "PCE",
+   "result": "HOT"
+  },
+  {
+   "date": "2026-11-10",
+   "title": "CPI",
+   "result": "HOT"
+  },
+  {
+   "date": "2026-11-06",
+   "title": "NFP",
+   "result": "STRONG"
+  },
+  {
+   "date": "2026-10-29",
+   "title": "PCE",
+   "result": "COOL"
+  },
+  {
+   "date": "2026-10-28",
+   "bank": "FED",
+   "decision": "HOLD",
+   "tone": "NEUTRAL"
+  },
+  {
+   "date": "2026-10-29",
+   "bank": "ECB",
+   "decision": "HOLD",
+   "tone": "NEUTRAL"
+  },
+  {
+   "date": "2026-10-30",
+   "bank": "BOJ",
+   "decision": "HOLD",
+   "tone": "NEUTRAL"
+  },
+  {
+   "date": "2026-11-26",
+   "bank": "BOK",
+   "decision": "HIKE",
+   "tone": "HAWKISH"
+  }
+ ],
+ "news": [
+  {
+   "title": "[뉴욕증시 마감] 테슬라·엔비디아 급락에 일제히 하락…나스닥 1.49%↓",
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "sentiment": -35,
+   "summary": "12/7(현지) 테슬라 · 엔비디아 급락에 뉴욕증시가 일제히 하락, 나스닥 1.49% 하락(아주경제 · 12/8 07:15)."
+  },
+  {
+   "title": "코스피, 17.61P 내린 5223.94 마감(0.34%↓)",
+   "themes": [
+    "semiconductor"
+   ],
+   "sentiment": -15,
+   "summary": "코스피가 장 초반 반등분을 반납하고 0.34% 내린 5223.94 로 마감(아시아경제 · 12/7 15:34)."
+  },
+  {
+   "title": "SK하이닉스, 美 뉴욕주 59조원 규모 낸드공장 건설 계획 철회",
+   "themes": [
+    "semiconductor"
+   ],
+   "sentiment": -25,
+   "summary": "SK하이닉스가 미국 뉴욕주에 약 60조원을 들이려던 낸드 공장 건설 계획을 철회했다."
+  },
+  {
+   "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
+   "themes": [
+    "ai",
+    "china",
+    "semiconductor"
+   ],
+   "sentiment": -25,
+   "summary": "미국의 새 칩 규제로 은행들이 아시아 AI 데이터센터 금융을 더 엄격히 심사하게 됐다(제목)."
+  },
+  {
+   "title": "오픈AI에 엔비디아까지 심상찮네…삼전닉스 개미들 '초긴장'",
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "sentiment": -25,
+   "summary": "오픈AI 와 엔비디아 악재가 이어지며 삼성전자 · SK하이닉스 투자자들이 긴장했다(제목)."
+  },
+  {
+   "title": "LG엔솔에 사이버 공격…\"글로벌 생산중단\"",
+   "themes": [
+    "ai"
+   ],
+   "sentiment": -20,
+   "summary": "LG에너지솔루션이 사이버 공격으로 글로벌 생산을 중단했다(제목)."
+  },
+  {
+   "title": "코스피 5340선 찍고 상승분 반납…외국인 매도에 보합권 후퇴",
+   "themes": [
+    "semiconductor"
+   ],
+   "sentiment": -15,
+   "summary": "코스피가 5340선을 찍은 뒤 외국인 순유출에 상승분을 반납하고 보합권으로 밀렸다(제목)."
+  },
+  {
+   "title": "15% 급등했다 10% 급락…오픈AI 우려에 소프트뱅크 주가 요동",
+   "themes": [
+    "ai"
+   ],
+   "sentiment": -20,
+   "summary": "오픈AI 우려에 소프트뱅크 주가가 15% 급등했다가 10% 급락하며 요동쳤다(제목)."
+  }
+ ]
+}
