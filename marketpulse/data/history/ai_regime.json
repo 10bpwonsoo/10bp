@@ -4848,6 +4848,80 @@
     "stress": "MODERATE"
    },
    "corrections": []
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "tab_id": "ai_regime",
+   "state": "macro_dragged",
+   "state_label": "MACRO-DRAGGED AI WEAKNESS",
+   "state_label_ko": "매크로에 눌린 AI 약세",
+   "state_score": 61.5,
+   "confidence": 61.5,
+   "component_scores": {
+    "basket_z_5d": -0.25,
+    "rel_ndx_5d": -0.88,
+    "rel_ndx_z_5d": -0.01,
+    "breadth_ma20": 28.0,
+    "news_tone": -23.5,
+    "driver:macro_rates": 41.8,
+    "driver:broad_risk_off": -13.7,
+    "driver:semi_cycle": -46.7,
+    "driver:ai_narrative": -61.5,
+    "driver:ai_fundamental_stress": -4.1
+   },
+   "key_drivers": [
+    "AI Narrative -62 CONFIRMED",
+    "Semiconductor Cycle -47 CONFIRMED",
+    "Macro / Rates +42 CONTRADICTED"
+   ],
+   "data_coverage": 1.0,
+   "data_asof": "2026-12-07T22:30:00Z",
+   "missing_components": [],
+   "history_source": "RECORDED",
+   "calculated_at": "2026-12-08T05:28:10.535806Z",
+   "model_version": "ai_regime_v0.1.0",
+   "logic_version": "rules_5be636bd",
+   "is_final": true,
+   "is_locked": true,
+   "is_backfilled": false,
+   "finalization": "daily_close",
+   "summary": "매크로에 눌린 AI 약세. AI 바스켓 절대 하락(-0.9σ, 5일 -3.1%) · Nasdaq 100 대비 시장과 같은 걸음(5일 -0.9%p, 상대 z -0.0σ) — 절대 하락이지만 Nasdaq 보다 약하지 않다. AI-specific selloff 가 아니다. 가장 큰 driver 는 AI 내러티브(-62, driver 방향(하락)과 AI 바스켓(-0.9σ)이 같다.) breadth 28%(stable). 뉴스×가격 CONFIRMED RISK-OFF. AI 고유 스트레스 MODERATE.",
+   "payload": {
+    "leadership": [
+     "power",
+     "dc_infra",
+     "software",
+     "memory_hbm"
+    ],
+    "lagging": [
+     "compute",
+     "packaging",
+     "foundry"
+    ],
+    "leader_1w": "power_datacenter",
+    "breadth_trend": "stable",
+    "breadth_ma20": 28.0,
+    "price_confirmation": "WEAK",
+    "fundamental_confirmation": "WEAK",
+    "narrative": "confirmed_risk_off",
+    "ai_vs_market": "inline",
+    "abs_direction": "down",
+    "dominant": "ai_narrative",
+    "status_strip": {
+     "narrative": "NEGATIVE",
+     "relative": "RESILIENT",
+     "price": "WEAK",
+     "semi": "WEAK",
+     "infra": "STRONG",
+     "software": "STRONG",
+     "breadth": "STABLE",
+     "macro": "HEADWIND",
+     "fundamental": "WEAK"
+    },
+    "subtitle": "MACRO-DRAGGED AI WEAKNESS / FUNDAMENTALS WEAK",
+    "stress": "MODERATE"
+   },
+   "corrections": []
   }
  ]
 }

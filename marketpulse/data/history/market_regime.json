@@ -5788,6 +5788,97 @@
     "merged": []
    },
    "corrections": []
+  },
+  {
+   "snapshot_date": "2026-12-07",
+   "tab_id": "market_regime",
+   "state": "POLICY_DRIVEN",
+   "state_label": "Policy Driven",
+   "state_label_ko": "",
+   "state_score": -32.655444704803315,
+   "confidence": 40.0,
+   "component_scores": {
+    "RiskAppetite": -36.47961223946363,
+    "Volatility": -46.744655389296696,
+    "Growth": -37.620515229454476,
+    "Credit": -33.68311559485224,
+    "KoreaFlow": null,
+    "news": -22.87826046056324,
+    "factor:Growth": -0.791,
+    "factor:Inflation": -0.698,
+    "factor:Rates": -1.237,
+    "factor:USD": -1.11,
+    "factor:Liquidity": -0.719,
+    "factor:RiskAppetite": -0.765,
+    "factor:Credit": 0.701,
+    "factor:Volatility": 1.014,
+    "factor:China": -0.03
+   },
+   "key_drivers": [
+    "VIX − S&P 실현변동성 +2.6σ",
+    "Consumer Discretionary -1.6σ",
+    "Copper/Gold Ratio -1.4σ"
+   ],
+   "data_coverage": 0.7833333333333333,
+   "data_asof": "2026-12-07T22:30:00Z",
+   "missing_components": [
+    "KoreaFlow"
+   ],
+   "history_source": "RECORDED",
+   "calculated_at": "2026-12-08T05:28:10.976004Z",
+   "model_version": "market_regime_v0.1.0",
+   "logic_version": "rules_f647efd0",
+   "is_final": true,
+   "is_locked": true,
+   "is_backfilled": false,
+   "finalization": "daily_close",
+   "summary": "POLICY_DRIVEN 40% · 온도 -33",
+   "payload": {
+    "date": "2026-12-07",
+    "as_of": "2026-12-07T22:30:00Z",
+    "label": "POLICY_DRIVEN",
+    "secondary_label": null,
+    "confidence": 40.0,
+    "price_temperature": -39.17356753429671,
+    "news_temperature": -22.87826046056324,
+    "composite": -32.655444704803315,
+    "news_events": 25,
+    "thermo_confidence": 93.37046929262665,
+    "components": {
+     "RiskAppetite": -36.47961223946363,
+     "Volatility": -46.744655389296696,
+     "Growth": -37.620515229454476,
+     "Credit": -33.68311559485224,
+     "KoreaFlow": null,
+     "news": -22.87826046056324
+    },
+    "band": "cool",
+    "band_label": "냉각",
+    "coverage": 0.7833333333333333,
+    "factors": {
+     "Growth": -0.791,
+     "Inflation": -0.698,
+     "Rates": -1.237,
+     "USD": -1.11,
+     "Liquidity": -0.719,
+     "RiskAppetite": -0.765,
+     "Credit": 0.701,
+     "Volatility": 1.014,
+     "China": -0.03
+    },
+    "hypotheses": {
+     "POLICY_DRIVEN": 0.85
+    },
+    "drivers": [
+     "VIX − S&P 실현변동성 +2.6σ",
+     "Consumer Discretionary -1.6σ",
+     "Copper/Gold Ratio -1.4σ"
+    ],
+    "market_date": null,
+    "storage_date": null,
+    "merged": []
+   },
+   "corrections": []
   }
  ]
 }
