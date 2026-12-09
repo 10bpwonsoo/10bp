@@ -1232,3 +1232,20 @@ bb16287 feat(P0): Market Pulse AI 데이터 계약·MOCK 파이프라인·API·C
   - 운영은 V142(V141 과 같은 내용 + 자산 저장소 켬) → 자산 42개 서버 측 복사 → V143(분리형, build_id d2ba530d57bc9026) 순서로 바꿨다.
 - 백업: 브랜치 `claude/backup-pre-data-split-20261208` (0fe69e4)를 만들었다. 태그 push 는 프록시가 끊어 브랜치로 대신했다.
 - 자세한 내용은 `docs/data-architecture.md` 에 있다.
+
+## 2026-12-09 — Daily Snapshot 확정 (분리형 배포 첫 일일 갱신)
+
+- 입력: 첫 실행은 25분 한도에서 PARTIAL로 끝났다(Yahoo 429 67회 — 대기 후 재시도로 성공률 99%). 같은 명령을 한 번 더 돌려 FULL이 됐다.
+  - base 47/60: 13개 결측은 12/8과 같은 KRX 계열이다.
+  - universe: OK 82 · STALE 11 · MISSING 8. STALE 11개는 원자재 선물로, Yahoo가 12/8 봉 없이 기준 시각 뒤의 12/9 장중 봉만 줘서 계산에서 뺐다.
+  - basket 52/52.
+  - KOSPI는 처음에 STALE이었으나 `--retry-stale` 로 krxapi에서 12/8 봉을 받았다.
+  - 2거래일 이상 비는 계열은 없다.
+- 기사: 창 12/8 07:30 ~ 12/9 07:30에서 RSS 147건을 보고 28건을 태깅했다. news.google.com 은 프록시 정책으로 막혀 있다.
+- regime:
+  - 그날 선택은 NEUTRAL(자격 후보 없음, 확신 38)이다. 공식 regime은 Policy Driven → Neutral / Mixed로 이탈 전환했다.
+  - 금리 factor 가 −1.24에서 −0.08로 돌아왔다. 가장 가까운 후보는 Inflation Shock(+0.59, 기준 +1.0)이다.
+- 반도체 사이클: UPSWING 29.9(신뢰도 60).
+- 세션본 8종 모두 검증 통과(금리 · 물가 · 반도체 READ · CYCLE READ · REGIME 선택 · AI THEME VIEW · 전환 이유 · MARKET OVERVIEW).
+- history 7개 파일이 새 행 1개씩 늘었다(기존 행 변화 0). regime_state/2026-12-08.json 이 생겼다.
+- 배포: 분리형 절차대로 진행했다(자산 업로드 → register → build → 게시). 그날 자산은 369,353 B, build_id 75fcd4ca15313a98.
