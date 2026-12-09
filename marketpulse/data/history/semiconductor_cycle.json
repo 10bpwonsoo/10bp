@@ -3382,6 +3382,70 @@
     "note": ""
    },
    "corrections": []
+  },
+  {
+   "snapshot_date": "2026-12-08",
+   "tab_id": "semiconductor_cycle",
+   "state": "UPSWING",
+   "state_label": "Upswing",
+   "state_label_ko": "",
+   "state_score": 29.9,
+   "confidence": 60.0,
+   "component_scores": {
+    "memory_pricing": -51.6,
+    "spot_premium": 67.0,
+    "contract": 100.0,
+    "premium_breadth": -100.0,
+    "hbm": 100.0,
+    "export": 68.8,
+    "eps_revision": null,
+    "equity": 16.4,
+    "supply_news": 0.0
+   },
+   "key_drivers": [
+    "Contract Price",
+    "Export Nowcast",
+    "HBM"
+   ],
+   "data_coverage": 0.88,
+   "data_asof": "2026-12-08T22:30:00Z",
+   "missing_components": [
+    "eps_revision"
+   ],
+   "history_source": "RECORDED",
+   "calculated_at": "2026-12-09T00:36:36.319711Z",
+   "model_version": "semiconductor_cycle_v0.2.0",
+   "logic_version": "rules_a4527ff1",
+   "is_final": true,
+   "is_locked": true,
+   "is_backfilled": false,
+   "finalization": "daily_close",
+   "summary": "UPSWING · composite +30 · 신뢰도 60",
+   "payload": {
+    "chips": {
+     "memory_pricing": "WEAK",
+     "spot_premium": "COMPRESSING",
+     "contract": "RISING",
+     "hbm": "TIGHT",
+     "export": "DECELERATING",
+     "eps": "NO DATA",
+     "equity": "PARTIAL CONFIRMATION",
+     "turning": "NONE"
+    },
+    "premium": {
+     "DDR4_16G_SPOT": 35.19,
+     "DDR4_8G_SPOT": 48.38,
+     "DDR5_16G_SPOT": 36.97
+    },
+    "export": {
+     "scope": "10월 1~20일",
+     "yoy": 222.5,
+     "nowcast_yoy": 251.4
+    },
+    "equity": "PARTIAL CONFIRMATION",
+    "note": ""
+   },
+   "corrections": []
   }
  ]
 }

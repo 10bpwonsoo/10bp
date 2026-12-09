@@ -5879,6 +5879,95 @@
     "merged": []
    },
    "corrections": []
+  },
+  {
+   "snapshot_date": "2026-12-08",
+   "tab_id": "market_regime",
+   "state": "NEUTRAL",
+   "state_label": "Neutral / Mixed",
+   "state_label_ko": "",
+   "state_score": 7.646378203554914,
+   "confidence": 38.0,
+   "component_scores": {
+    "RiskAppetite": 16.73844163446497,
+    "Volatility": 12.383611490808406,
+    "Growth": 24.237269232894835,
+    "Credit": -38.01213912599429,
+    "KoreaFlow": null,
+    "news": 7.9162287645677125,
+    "factor:Growth": 0.495,
+    "factor:Inflation": 0.588,
+    "factor:Rates": -0.077,
+    "factor:USD": 0.036,
+    "factor:Liquidity": -0.418,
+    "factor:RiskAppetite": 0.338,
+    "factor:Credit": 0.8,
+    "factor:Volatility": -0.249,
+    "factor:China": 0.381
+   },
+   "key_drivers": [
+    "USD/CNH +1.8σ",
+    "Copper/Gold Ratio +1.4σ",
+    "Shanghai Composite +1.3σ"
+   ],
+   "data_coverage": 0.7833333333333333,
+   "data_asof": "2026-12-08T22:30:00Z",
+   "missing_components": [
+    "KoreaFlow"
+   ],
+   "history_source": "RECORDED",
+   "calculated_at": "2026-12-09T00:36:36.155766Z",
+   "model_version": "market_regime_v0.1.0",
+   "logic_version": "rules_f647efd0",
+   "is_final": true,
+   "is_locked": true,
+   "is_backfilled": false,
+   "finalization": "daily_close",
+   "summary": "NEUTRAL 38% · 온도 +8",
+   "payload": {
+    "date": "2026-12-08",
+    "as_of": "2026-12-08T22:30:00Z",
+    "label": "NEUTRAL",
+    "secondary_label": null,
+    "confidence": 38.0,
+    "price_temperature": 7.466477829546382,
+    "news_temperature": 7.9162287645677125,
+    "composite": 7.646378203554914,
+    "news_events": 28,
+    "thermo_confidence": 94.95502490649787,
+    "components": {
+     "RiskAppetite": 16.73844163446497,
+     "Volatility": 12.383611490808406,
+     "Growth": 24.237269232894835,
+     "Credit": -38.01213912599429,
+     "KoreaFlow": null,
+     "news": 7.9162287645677125
+    },
+    "band": "neutral",
+    "band_label": "중립",
+    "coverage": 0.7833333333333333,
+    "factors": {
+     "Growth": 0.495,
+     "Inflation": 0.588,
+     "Rates": -0.077,
+     "USD": 0.036,
+     "Liquidity": -0.418,
+     "RiskAppetite": 0.338,
+     "Credit": 0.8,
+     "Volatility": -0.249,
+     "China": 0.381
+    },
+    "hypotheses": {},
+    "drivers": [
+     "USD/CNH +1.8σ",
+     "Copper/Gold Ratio +1.4σ",
+     "Shanghai Composite +1.3σ"
+    ],
+    "market_date": null,
+    "storage_date": null,
+    "merged": []
+   },
+   "corrections": []
   }
  ]
 }

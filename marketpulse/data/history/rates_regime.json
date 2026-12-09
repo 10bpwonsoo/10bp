@@ -6931,6 +6931,111 @@
     }
    },
    "corrections": []
+  },
+  {
+   "snapshot_date": "2026-12-08",
+   "tab_id": "rates_regime",
+   "state": "growth",
+   "state_label": "RATES IN RANGE (LEANING GROWTH-LED RATES) — Inflation Repricing Not Confirmed",
+   "state_label_ko": "",
+   "state_score": -27.5,
+   "confidence": 27.5,
+   "component_scores": {
+    "driver:inflation_repricing": 4.2,
+    "driver:fed_policy": -2.4,
+    "driver:growth": -27.5,
+    "driver:term_premium": 17.0,
+    "driver:risk_liquidity": -22.4,
+    "rate_move_z": 0.41,
+    "rate_change_5d_bp": 8.0,
+    "inflation:realized": 32.2,
+    "inflation:implied": 2.7,
+    "inflation:energy": -2.6,
+    "inflation:wages": 38.3,
+    "inflation:fx": -16.9
+   },
+   "key_drivers": [
+    "Growth -28 UNCONFIRMED",
+    "Risk / Liquidity -22 UNCONFIRMED",
+    "Term Premium / Supply +17 UNCONFIRMED"
+   ],
+   "data_coverage": 1.0,
+   "data_asof": "2026-12-08T22:30:00Z",
+   "missing_components": [],
+   "history_source": "RECORDED",
+   "calculated_at": "2026-12-09T00:36:35.899594Z",
+   "model_version": "rates_regime_v0.1.0",
+   "logic_version": "rules_bfef6686",
+   "is_final": true,
+   "is_locked": true,
+   "is_backfilled": false,
+   "finalization": "daily_close",
+   "summary": "금리를 움직이는 증거는 성장 쪽이 가장 크다(-28, MODERATE) — 위험·유동성 -22 보다 5 앞선다. 물가 리프라이싱은 미확인(+4). 상태: 10년 금리가 평탄하다(+0.4σ) — 방향이 아직 금리에 안 찍혔다.",
+   "payload": {
+    "regime_label": "RATES IN RANGE (LEANING GROWTH-LED RATES) — Inflation Repricing Not Confirmed",
+    "dominant": "growth",
+    "runner_up": "risk_liquidity",
+    "margin": 5.1,
+    "signal_strength_label": "MODERATE",
+    "drivers": {
+     "inflation_repricing": {
+      "label": "Inflation Repricing",
+      "score": 4.2,
+      "status": "UNCONFIRMED",
+      "coverage": 1.0
+     },
+     "fed_policy": {
+      "label": "Fed Policy",
+      "score": -2.4,
+      "status": "UNCONFIRMED",
+      "coverage": 1.0
+     },
+     "growth": {
+      "label": "Growth",
+      "score": -27.5,
+      "status": "UNCONFIRMED",
+      "coverage": 1.0
+     },
+     "term_premium": {
+      "label": "Term Premium / Supply",
+      "score": 17.0,
+      "status": "UNCONFIRMED",
+      "coverage": 1.0
+     },
+     "risk_liquidity": {
+      "label": "Risk / Liquidity",
+      "score": -22.4,
+      "status": "UNCONFIRMED",
+      "coverage": 1.0
+     }
+    },
+    "confirmations": {
+     "Breakeven (기대인플레)": "MIXED",
+     "Oil": "NOT_CONFIRMED",
+     "Commodities (구리)": "CONFIRMED",
+     "USD": "MIXED",
+     "Rates — 2Y": "MIXED",
+     "Rates — 10Y / 30Y": "MIXED",
+     "Equities (S&P)": "NOT_CONFIRMED",
+     "Growth / Tech (Nasdaq)": "MIXED",
+     "Banks (XLF)": "MIXED",
+     "HY OAS": "NOT_CONFIRMED",
+     "VIX": "CONFIRMED",
+     "Gold": "MIXED"
+    },
+    "implication": "성장 기대가 금리를 올리는 국면 — 주식·경기민감주·구리가 같이 오르면 '좋은 금리 상승'.",
+    "inflation_status": "UNCONFIRMED",
+    "rate_direction": "flat",
+    "curve": "bear_steepening",
+    "inflation_components": {
+     "realized": "up",
+     "implied": "flat",
+     "energy": "flat",
+     "wages": "up",
+     "fx": "flat"
+    }
+   },
+   "corrections": []
   }
  ]
 }
