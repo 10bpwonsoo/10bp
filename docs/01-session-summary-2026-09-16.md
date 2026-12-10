@@ -1249,3 +1249,18 @@ bb16287 feat(P0): Market Pulse AI 데이터 계약·MOCK 파이프라인·API·C
 - 세션본 8종 모두 검증 통과(금리 · 물가 · 반도체 READ · CYCLE READ · REGIME 선택 · AI THEME VIEW · 전환 이유 · MARKET OVERVIEW).
 - history 7개 파일이 새 행 1개씩 늘었다(기존 행 변화 0). regime_state/2026-12-08.json 이 생겼다.
 - 배포: 분리형 절차대로 진행했다(자산 업로드 → register → build → 게시). 그날 자산은 369,353 B, build_id 75fcd4ca15313a98.
+
+## 2026-12-10 — Daily Snapshot 확정
+
+- 입력:
+  - 첫 실행에서 Yahoo 429가 343번 나와 회로가 열렸고, 판정은 PARTIAL이었다(핵심 9/14, USDKRW STALE).
+  - 회로가 풀린 뒤 `--retry-stale` 로 다시 돌려 FULL이 됐다. 한 번 더 돌려 KOSPI(krxapi)와 basket 4종목을 채웠다.
+  - STALE: base 7개(원자재 선물 · 닛케이 — Yahoo 가 12/9 봉 없이 장중 봉만 줌), universe 11개. 계산에서 뺐다.
+  - 2거래일 이상 비는 계열은 없다.
+- 기사: 창 12/9 07:30 ~ 12/10 07:30에서 RSS 102건을 보고 28건을 태깅했다. 12/10 04:00 KST 의 FOMC 결과(25bp 인상 · 2027년 추가 인상 시사)도 창 안이다.
+- regime:
+  - 그날 선택은 NEUTRAL(자격 후보 없음, 확신 38)이고, 공식 Neutral / Mixed 를 유지했다.
+  - 미국채 마지막 관측이 12/8(FOMC 전)이라 금리 factor 에 결정이 아직 반영되지 않았다(0.19).
+- 반도체 사이클: UPSWING 32.0(신뢰도 58).
+- 세션본 7종 검증 통과(공식 regime 이 바뀌지 않아 전환 이유는 없다). history 7개 파일 +1행(기존 변화 0).
+- 배포: 그날 자산 363,185 B, build_id c599e3e2698493bf.
