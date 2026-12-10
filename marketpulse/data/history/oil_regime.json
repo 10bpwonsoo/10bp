@@ -5763,6 +5763,92 @@
     "suspect": false
    },
    "corrections": []
+  },
+  {
+   "snapshot_date": "2026-12-09",
+   "tab_id": "oil_regime",
+   "state": "demand",
+   "state_label": "Demand — UNCONFIRMED",
+   "state_label_ko": "",
+   "state_score": -54.6,
+   "confidence": 54.6,
+   "component_scores": {
+    "driver:macro_liquidity": 13.4,
+    "driver:demand": -54.6,
+    "driver:supply": -13.0,
+    "driver:geopolitical": 11.6,
+    "brent_z": null,
+    "wti_z": null,
+    "oil_z": null
+   },
+   "key_drivers": [
+    "Demand -55 UNCONFIRMED",
+    "Macro / Liquidity +13 UNCONFIRMED",
+    "Supply -13 UNCONFIRMED"
+   ],
+   "data_coverage": 0.547,
+   "data_asof": "2026-12-09T22:30:00Z",
+   "missing_components": [],
+   "history_source": "RECORDED",
+   "calculated_at": "2026-12-10T01:05:48.166635Z",
+   "model_version": "oil_regime_v0.1.0",
+   "logic_version": "rules_3af3b98f",
+   "is_final": true,
+   "is_locked": true,
+   "is_backfilled": false,
+   "finalization": "daily_close",
+   "summary": "지금 유가는 수요 (경기) 쪽 증거가 가장 크다(-55, STRONG) — 거시·유동성 (위험회피) +13 보다 41 앞선다. 상태 미확인: 유가가 평탄하다(–) — 이 driver 의 방향이 가격에 아직 안 찍혔다.",
+   "payload": {
+    "regime_label": "Demand — UNCONFIRMED",
+    "dominant": "demand",
+    "runner_up": "macro_liquidity",
+    "margin": 41.2,
+    "signal_strength_label": "STRONG",
+    "drivers": {
+     "macro_liquidity": {
+      "label": "Macro / Liquidity",
+      "score": 13.4,
+      "status": "UNCONFIRMED",
+      "coverage": 0.915
+     },
+     "demand": {
+      "label": "Demand",
+      "score": -54.6,
+      "status": "UNCONFIRMED",
+      "coverage": 0.667
+     },
+     "supply": {
+      "label": "Supply",
+      "score": -13.0,
+      "status": "UNCONFIRMED",
+      "coverage": 0.182
+     },
+     "geopolitical": {
+      "label": "Geopolitical Premium",
+      "score": 11.6,
+      "status": "UNCONFIRMED",
+      "coverage": 0.424
+     }
+    },
+    "confirmations": {
+     "Brent / WTI": "missing",
+     "원유 커브 (기간 구조)": "missing",
+     "원유 변동성 (OVX)": "missing",
+     "정제 마진 (휘발유·디젤)": "missing",
+     "기대인플레이션 (BE10Y)": "neutral",
+     "달러 / 금리": "confirms",
+     "HY OAS / VIX": "confirms",
+     "에너지 주식 (XLE)": "neutral",
+     "항공 (JETS)": "neutral",
+     "방산 (ITA)": "neutral",
+     "구리 / 경기민감": "contradicts",
+     "금": "missing"
+    },
+    "implication": "유가는 실물 수요 신호(구리·경기민감주·중국·운임)와 같이 움직인다 — 경기 지표가 다음 방향을 정한다.",
+    "oil_direction": "unknown",
+    "suspect": false
+   },
+   "corrections": []
   }
  ]
 }
