@@ -1,0 +1,447 @@
+{
+ "as_of": "2026-12-09T22:30:00+00:00",
+ "purpose": "현재 미국과 한국을 포함한 주식시장이 어떤 환경에 놓여 있는가",
+ "factors": {
+  "Growth": -0.18,
+  "Inflation": 0.66,
+  "Rates": 0.19,
+  "USD": -0.64,
+  "Liquidity": 0.75,
+  "RiskAppetite": 0.25,
+  "Credit": -0.56,
+  "Volatility": -0.52,
+  "China": -0.02
+ },
+ "candidates": [],
+ "near_triggers": [
+  {
+   "label": "INFLATION_SHOCK",
+   "trigger": "Inflation >= 1.0",
+   "value": 0.657,
+   "threshold": 1.0,
+   "proximity": 0.657
+  },
+  {
+   "label": "RISK_ON",
+   "trigger": "RiskAppetite >= 0.8",
+   "value": 0.247,
+   "threshold": 0.8,
+   "proximity": 0.309
+  },
+  {
+   "label": "GROWTH_SHOCK",
+   "trigger": "Growth <= -1.0",
+   "value": -0.178,
+   "threshold": -1.0,
+   "proximity": 0.178
+  },
+  {
+   "label": "POLICY_DRIVEN",
+   "trigger": "abs(Rates) >= 1.2",
+   "value": 0.195,
+   "threshold": 1.2,
+   "proximity": 0.162
+  },
+  {
+   "label": "LIQUIDITY_STRESS",
+   "trigger": "Liquidity <= -1.0",
+   "value": 0.749,
+   "threshold": -1.0,
+   "proximity": 0.0
+  },
+  {
+   "label": "RISK_OFF",
+   "trigger": "RiskAppetite <= -0.8",
+   "value": 0.247,
+   "threshold": -0.8,
+   "proximity": 0.0
+  }
+ ],
+ "neutral_reference_equity": {
+  "us": {
+   "status": "PARTIAL",
+   "score": 0.067,
+   "available": 6,
+   "total": 7,
+   "coverage": 0.839,
+   "signals": [
+    {
+     "key": "spx",
+     "label": "S&P 500",
+     "market": "us",
+     "value": -0.156,
+     "expected": 1,
+     "score": -0.104,
+     "state": "AVAILABLE",
+     "note": ""
+    },
+    {
+     "key": "ndx",
+     "label": "Nasdaq 100",
+     "market": "us",
+     "value": 0.161,
+     "expected": 1,
+     "score": 0.107,
+     "state": "AVAILABLE",
+     "note": ""
+    },
+    {
+     "key": "rut",
+     "label": "Russell 2000",
+     "market": "us",
+     "value": 0.269,
+     "expected": 1,
+     "score": 0.18,
+     "state": "AVAILABLE",
+     "note": ""
+    },
+    {
+     "key": "small_rel",
+     "label": "Small Cap 상대강도",
+     "market": "us",
+     "value": 0.426,
+     "expected": 1,
+     "score": 0.284,
+     "state": "AVAILABLE",
+     "note": ""
+    },
+    {
+     "key": "cyc_def",
+     "label": "Cyclicals / Defensives",
+     "market": "us",
+     "value": -0.52,
+     "expected": 1,
+     "score": -0.347,
+     "state": "AVAILABLE",
+     "note": ""
+    },
+    {
+     "key": "semis",
+     "label": "Semiconductors",
+     "market": "us",
+     "value": 0.54,
+     "expected": 1,
+     "score": 0.36,
+     "state": "AVAILABLE",
+     "note": ""
+    },
+    {
+     "key": "breadth_us",
+     "label": "US Breadth",
+     "market": "us",
+     "value": null,
+     "expected": 1,
+     "score": null,
+     "state": "EXCLUDED",
+     "note": "SPX_ADV_RATIO 데이터 없음"
+    }
+   ]
+  },
+  "kr": {
+   "status": "PARTIAL",
+   "score": 0.027,
+   "available": 6,
+   "total": 7,
+   "coverage": 0.833,
+   "signals": [
+    {
+     "key": "kospi",
+     "label": "KOSPI",
+     "market": "kr",
+     "value": -0.158,
+     "expected": 1,
+     "score": -0.105,
+     "state": "AVAILABLE",
+     "note": ""
+    },
+    {
+     "key": "kosdaq",
+     "label": "KOSDAQ",
+     "market": "kr",
+     "value": -0.104,
+     "expected": 1,
+     "score": -0.07,
+     "state": "AVAILABLE",
+     "note": ""
+    },
+    {
+     "key": "kosdaq_rel",
+     "label": "KOSDAQ / KOSPI 상대",
+     "market": "kr",
+     "value": 0.053,
+     "expected": 1,
+     "score": 0.036,
+     "state": "AVAILABLE",
+     "note": ""
+    },
+    {
+     "key": "breadth_kr",
+     "label": "한국 대표 종목 상승 비율",
+     "market": "kr",
+     "value": 0.472,
+     "expected": 1,
+     "score": -0.111,
+     "state": "PARTIAL",
+     "note": "대표 종목 36개 중 상승 비율(시장 전체 breadth 아님)"
+    },
+    {
+     "key": "broad_kr",
+     "label": "지수 대비 확산(대형주 쏠림 아님)",
+     "market": "kr",
+     "value": 0.353,
+     "expected": 1,
+     "score": 0.235,
+     "state": "PARTIAL",
+     "note": "대표 종목 중앙값 − KOSPI(− 면 일부 대형주 쏠림)"
+    },
+    {
+     "key": "cyc_kr",
+     "label": "한국 경기민감 업종",
+     "market": "kr",
+     "value": 0.525,
+     "expected": 1,
+     "score": 0.35,
+     "state": "PARTIAL",
+     "note": "대표 종목 11개 평균(업종 지수 아님)"
+    },
+    {
+     "key": "breadth_kospi",
+     "label": "KOSPI 상승종목 비율",
+     "market": "kr",
+     "value": null,
+     "expected": 1,
+     "score": null,
+     "state": "EXCLUDED",
+     "note": "KOSPI_ADV_RATIO 데이터 없음"
+    }
+   ]
+  },
+  "global": {
+   "status": "PARTIAL",
+   "score": 0.047,
+   "available": 12,
+   "total": 14,
+   "coverage": 0.836,
+   "signals": []
+  }
+ },
+ "market_moves_z1d": {
+  "SPX": 0.07,
+  "NDX": 0.37,
+  "RUT": 0.6,
+  "SOXX": 0.88,
+  "KOSPI": -0.25,
+  "KOSDAQ": -0.14,
+  "VIX": -0.46,
+  "MOVE": -1.07,
+  "US_HY_OAS": -0.56,
+  "US10Y": -0.05,
+  "US2Y": 0.52,
+  "BE10Y": 0.66,
+  "BRENT": null,
+  "GOLD": null,
+  "DXY": -0.77,
+  "USDKRW": -0.46,
+  "XLF": -0.26,
+  "XLU": -0.09,
+  "XLE": 0.18,
+  "ITA": 1.33,
+  "JETS": 1.25
+ },
+ "kr_breadth_proxy": {
+  "key": "breadth_kr",
+  "label": "한국 대표 종목 상승 비율",
+  "market": "kr",
+  "value": 0.472,
+  "expected": 1,
+  "score": -0.111,
+  "state": "PARTIAL",
+  "note": "대표 종목 36개 중 상승 비율(시장 전체 breadth 아님)"
+ },
+ "history": [
+  {
+   "date": "2026-11-25",
+   "raw_state": "GEOPOLITICAL_RISK",
+   "confidence": 40.0
+  },
+  {
+   "date": "2026-11-26",
+   "raw_state": "NEUTRAL",
+   "confidence": 54.0
+  },
+  {
+   "date": "2026-11-27",
+   "raw_state": "RISK_ON",
+   "confidence": 66.0
+  },
+  {
+   "date": "2026-11-30",
+   "raw_state": "POLICY_DRIVEN",
+   "confidence": 48.0
+  },
+  {
+   "date": "2026-12-01",
+   "raw_state": "RISK_ON",
+   "confidence": 55.0
+  },
+  {
+   "date": "2026-12-02",
+   "raw_state": "POLICY_DRIVEN",
+   "confidence": 42.0
+  },
+  {
+   "date": "2026-12-03",
+   "raw_state": "NEUTRAL",
+   "confidence": 45.0
+  },
+  {
+   "date": "2026-12-04",
+   "raw_state": "RISK_OFF",
+   "confidence": 46.0
+  },
+  {
+   "date": "2026-12-07",
+   "raw_state": "POLICY_DRIVEN",
+   "confidence": 40.0
+  },
+  {
+   "date": "2026-12-08",
+   "raw_state": "NEUTRAL",
+   "confidence": 38.0
+  }
+ ],
+ "official_regime": "Neutral / Mixed",
+ "persistence_hint": "공식 Neutral / Mixed · 직전 Daily Snapshot 의 공식 regime 이다 · 규칙: 확인 일수를 두지 않는다 — 오늘 선택이 곧 공식 regime 이 된다(오늘 후보가 없어 NEUTRAL 을 고르면 공식은 Neutral / Mixed)",
+ "events": [
+  {
+   "date": "2026-12-09",
+   "name": "FED / FOMC",
+   "bank": "FED",
+   "decision": "HIKE",
+   "guidance": "hawkish"
+  }
+ ],
+ "news": [
+  {
+   "title": "美 기준금리 연 4~4.25%로 인상…내년 2번 추가인상 전망 [Fed 워치]",
+   "type": "policy",
+   "themes": [
+    "rates"
+   ],
+   "sentiment": -25,
+   "impact": 80,
+   "at": "2026-12-09T19:02:26+00:00"
+  },
+  {
+   "title": "Fed, 예상보다 '강한 긴축' 신호…내년 최소 '두 차례' 추가 인상 [Fed 워치]",
+   "type": "policy",
+   "themes": [
+    "rates"
+   ],
+   "sentiment": -30,
+   "impact": 75,
+   "at": "2026-12-09T19:07:44+00:00"
+  },
+  {
+   "title": "美 금리 인상에도 워시 발언에 낙폭 만회…반도체지수 3.29%↑ [뉴욕증시 브리핑]",
+   "type": "flow",
+   "themes": [
+    "semiconductor",
+    "rates"
+   ],
+   "sentiment": 20,
+   "impact": 65,
+   "at": "2026-12-09T22:03:13+00:00"
+  },
+  {
+   "title": "'매파 본색' 케빈 워시 \"금리 두 번 올렸지만, 아직 긴축적이지 않아\" [FOMC 질의응답]",
+   "type": "policy",
+   "themes": [
+    "rates"
+   ],
+   "sentiment": -20,
+   "impact": 60,
+   "at": "2026-12-09T20:51:05+00:00"
+  },
+  {
+   "title": "美 Fed 고강도 긴축 예고에 뉴욕증시 하락세",
+   "type": "flow",
+   "themes": [
+    "rates"
+   ],
+   "sentiment": -30,
+   "impact": 60,
+   "at": "2026-12-09T19:39:06+00:00"
+  },
+  {
+   "title": "FOMC 위원 18명 중 8명은 내년 '0.75%포인트' 인상 전망",
+   "type": "policy",
+   "themes": [
+    "rates"
+   ],
+   "sentiment": -20,
+   "impact": 60,
+   "at": "2026-12-09T19:16:29+00:00"
+  },
+  {
+   "title": "코스피, FOMC 경계감·반도체 삭풍에 하락…5260선 마감",
+   "type": "flow",
+   "themes": [
+    "semiconductor",
+    "rates"
+   ],
+   "sentiment": -30,
+   "impact": 60,
+   "at": "2026-12-09T06:41:47+00:00"
+  },
+  {
+   "title": "Samsung Electronics to buy Modexus Solutions for $14.5 billion in its biggest acquisition",
+   "type": "other",
+   "themes": [
+    "ai"
+   ],
+   "sentiment": 10,
+   "impact": 60,
+   "at": "2026-12-08T23:48:18+00:00"
+  },
+  {
+   "title": "삼성전자, 美 모덱서스 19조에 인수…프리마켓서 하락 출발",
+   "type": "other",
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "sentiment": -10,
+   "impact": 60,
+   "at": "2026-12-08T23:08:10+00:00"
+  },
+  {
+   "title": "케빈 워시 \"美 물가 여전히 높아…금융 여건 긴축적이지 않아\" [FOMC 모두발언]",
+   "type": "policy",
+   "themes": [
+    "inflation",
+    "rates"
+   ],
+   "sentiment": -15,
+   "impact": 55,
+   "at": "2026-12-09T19:57:09+00:00"
+  }
+ ],
+ "coverage": {
+  "factor": 0.667,
+  "us": 0.839,
+  "kr": 0.833,
+  "global": 0.836
+ },
+ "data_coverage": 75,
+ "excluded": [
+  "KOSPI 상승종목 비율",
+  "US Breadth"
+ ],
+ "quant_label": "NEUTRAL",
+ "primary_signal": "Inflation +0.66",
+ "rules": {
+  "eligibility": "state_rules.yaml require — LLM 은 candidates 의 label 또는 NEUTRAL 만 고른다",
+  "missing": "EXCLUDED 신호는 증거가 아니다(부정 · 중립 · 미확인 아님) — coverage 로만"
+ }
+}

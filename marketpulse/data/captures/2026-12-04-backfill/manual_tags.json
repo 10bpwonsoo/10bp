@@ -1,0 +1,474 @@
+{
+ "note": "수기 태깅(extractor=manual) — 이 세션의 Claude 가 cutoff(12/4 07:30 KST) 이전 발행 기사만 읽고 태깅했다. API 호출 아님. 본문이 비면 제목·RSS 요약에서 확인되는 것만 적었다. RSS 는 12/3 저녁 수집분과 12/4 09:10 수집분을 id 로 합쳤다(창: 12/3 07:30 ~ 12/4 07:30 KST, 117건 중 시장 관련 26건).",
+ "tags": {
+  "4e715846065439d5": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 40
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 45,
+   "impact": 80,
+   "novelty": 65,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "코스피가 한 달 만에 5500 을 회복하고 삼성전자 20만원 · SK하이닉스 130만원대로 복귀(마감시황, 제목)."
+  },
+  "5f7aef9548c9c08e": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 40
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 45,
+   "impact": 70,
+   "novelty": 55,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "코스피가 3% 급등해 5500선을 돌파 — 삼성전자 · SK하이닉스 강세(제목)."
+  },
+  "3d364e54873f3af7": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 35
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 40,
+   "impact": 65,
+   "novelty": 50,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "코스피가 3% 넘게 올라 5500선을 회복 — 외국인과 기관이 1조9000억원 넘게 순유입."
+  },
+  "c83ab8d37d5b860b": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 25
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 20,
+   "impact": 55,
+   "novelty": 55,
+   "horizon": "medium",
+   "event_type": "flow",
+   "reason": "코스피가 5거래일 만에 13.9% 반등하는 동안 외국인은 6조원 순유입, 개인은 7.9조원 순유출 — 외국인은 삼성전자 · SK하이닉스에 4.67조원."
+  },
+  "3876fe53f50790f0": {
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 20,
+    "ai": -10
+   },
+   "theme_direction": {
+    "semiconductor": "up",
+    "ai": "down"
+   },
+   "sentiment": 15,
+   "impact": 50,
+   "novelty": 50,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "간밤 엔비디아가 3% 내렸지만 삼성전자 · SK하이닉스는 함께 오르고 코스닥도 2%대 강세."
+  },
+  "288f9c33ed3af48f": {
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "ai": -15,
+    "semiconductor": 10
+   },
+   "theme_direction": {
+    "ai": "down",
+    "semiconductor": "up"
+   },
+   "sentiment": 0,
+   "impact": 40,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "미국 엔비디아 우려가 다시 불거졌지만 코스피는 6일 연속 상승을 시도(개장시황, 제목)."
+  },
+  "a5d50106690dc551": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -20
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -20,
+   "impact": 50,
+   "novelty": 60,
+   "horizon": "medium",
+   "event_type": "earnings",
+   "reason": "엔비디아 CFO 가 네오클라우드 지원을 선별하겠다고 밝혀 AI 인프라 자금 흐름에 대한 우려가 나왔다."
+  },
+  "f3eee3d213ee4f04": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -25
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -30,
+   "impact": 60,
+   "novelty": 75,
+   "horizon": "short",
+   "event_type": "other",
+   "reason": "AI 를 이용한 암호화 해독 우려에 기술주 · 은행주 · 비트코인이 급락(월가 업&다운, 제목)."
+  },
+  "aa92b7b557ee5d77": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -15
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -20,
+   "impact": 45,
+   "novelty": 70,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "빅테크가 AI 발전에 대비해 고급 암호화 체계 도입을 서두르라고 경고(제목)."
+  },
+  "a63be3433c8ca0fd": {
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "ai": 15,
+    "semiconductor": 25
+   },
+   "theme_direction": {
+    "ai": "up",
+    "semiconductor": "up"
+   },
+   "sentiment": 20,
+   "impact": 60,
+   "novelty": 55,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "AI 보안 충격에도 나스닥이 소폭 오르고 마이크론 · AMD 가 급등(월가 업&다운, 제목)."
+  },
+  "7da238e6ebfbd6b8": {
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "ai": -5,
+    "semiconductor": 25
+   },
+   "theme_direction": {
+    "ai": "down",
+    "semiconductor": "up"
+   },
+   "sentiment": 10,
+   "impact": 65,
+   "novelty": 55,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "AI 암호 해독 우려 속 뉴욕증시는 혼조 마감, SK하이닉스 ADR 은 6.88% 상승(뉴욕증시 브리핑, 제목)."
+  },
+  "409a88de5d15919b": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 25
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 25,
+   "impact": 50,
+   "novelty": 50,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "고점 대비 35% 내린 마이크론이 골드만삭스의 상향 의견에 오름세(제목)."
+  },
+  "f9546c8d8667c1f9": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -10
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -15,
+   "impact": 45,
+   "novelty": 50,
+   "horizon": "medium",
+   "event_type": "earnings",
+   "reason": "미국 증시 약세는 실적 강도에 대한 투자자 경계가 커진 것을 보여 준다는 분석(제목)."
+  },
+  "1b06d42a4bb40ef7": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 25
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 30,
+   "impact": 45,
+   "novelty": 55,
+   "horizon": "short",
+   "event_type": "earnings",
+   "reason": "스노우플레이크가 매출 예상을 크게 웃돌고 가이던스를 올려 7% 급등(제목)."
+  },
+  "268ab93e657eb659": {
+   "themes": [
+    "ai",
+    "china"
+   ],
+   "theme_sentiment": {
+    "ai": -5,
+    "china": -10
+   },
+   "theme_direction": {
+    "ai": "down",
+    "china": "down"
+   },
+   "sentiment": -10,
+   "impact": 40,
+   "novelty": 55,
+   "horizon": "medium",
+   "event_type": "regulation",
+   "reason": "엔비디아 변호인은 중국 빅테크들이 계획된 칩 규제에 대해 미국 정부에 의견을 냈다고 밝혔다(제목)."
+  },
+  "bf47549fb48af58f": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -15
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -15,
+   "impact": 45,
+   "novelty": 55,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "골드만삭스자산운용은 AI 투자 사이클의 자금원이 주식 · 현금에서 부채로 옮겨 가고 있다고 경고."
+  },
+  "aa2f162195d5bbbc": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 20
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 20,
+   "impact": 40,
+   "novelty": 45,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "JP모간은 AI 가 기업 수익성을 높여 선진국 주식 · 채권 기대수익을 끌어올린다고 봤다(제목)."
+  },
+  "60041ed8ca71f70d": {
+   "themes": [
+    "usd",
+    "rates"
+   ],
+   "theme_sentiment": {
+    "usd": 15,
+    "rates": -10
+   },
+   "theme_direction": {
+    "usd": "up",
+    "rates": "down"
+   },
+   "sentiment": 0,
+   "impact": 35,
+   "novelty": 60,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "BIS 연구: 스테이블코인 수요가 달러를 받치고 미국채 금리를 낮춘다(제목)."
+  },
+  "4e530f22746c0338": {
+   "themes": [
+    "rates"
+   ],
+   "theme_sentiment": {
+    "rates": 10
+   },
+   "theme_direction": {
+    "rates": "up"
+   },
+   "sentiment": -5,
+   "impact": 35,
+   "novelty": 50,
+   "horizon": "medium",
+   "event_type": "supply",
+   "reason": "내년 국고채 순발행은 줄지만 총발행은 늘어 연초 30년물이 첫 고비라는 분석(제목)."
+  },
+  "cf1a3a8c1acfa2d5": {
+   "themes": [
+    "korea_governance",
+    "shareholder_return"
+   ],
+   "theme_sentiment": {
+    "korea_governance": 35,
+    "shareholder_return": 20
+   },
+   "theme_direction": {
+    "korea_governance": "up",
+    "shareholder_return": "up"
+   },
+   "sentiment": 30,
+   "impact": 50,
+   "novelty": 55,
+   "horizon": "long",
+   "event_type": "policy",
+   "reason": "민간 전문가 9명이 참여한 자본시장 대전환위원회가 출범 — 대주주와 일반주주의 1주 가치를 같게 하는 주주 중심 경영 확산이 목표."
+  },
+  "45f0f8b67151166d": {
+   "themes": [
+    "korea_governance",
+    "shareholder_return"
+   ],
+   "theme_sentiment": {
+    "korea_governance": 20,
+    "shareholder_return": 15
+   },
+   "theme_direction": {
+    "korea_governance": "up",
+    "shareholder_return": "up"
+   },
+   "sentiment": 20,
+   "impact": 35,
+   "novelty": 40,
+   "horizon": "medium",
+   "event_type": "policy",
+   "reason": "기업가치 제고 계획을 공시한 상장사가 809곳, 시가총액 비중 82.5%(제목)."
+  },
+  "2352b1578345c492": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 20
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 10,
+   "impact": 45,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "코스피가 장중 5500선을 회복하는 반등장에서 개인은 팔고 외국인은 반도체를 대거 사들였다."
+  },
+  "c325aa37543b7580": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 20
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 15,
+   "impact": 40,
+   "novelty": 45,
+   "horizon": "medium",
+   "event_type": "earnings",
+   "reason": "SK하이닉스 실적 컨센서스 변화로 본 바닥 통과 여부(제목)."
+  },
+  "89bd00031dc520c1": {
+   "themes": [
+    "korea_governance"
+   ],
+   "theme_sentiment": {
+    "korea_governance": -10
+   },
+   "theme_direction": {
+    "korea_governance": "down"
+   },
+   "sentiment": -20,
+   "impact": 35,
+   "novelty": 40,
+   "horizon": "medium",
+   "event_type": "earnings",
+   "reason": "증권사 3분기 순이익이 2조원으로 전 분기보다 60% 급감(제목)."
+  },
+  "1c7474c0ae36a6b8": {
+   "themes": [
+    "usd"
+   ],
+   "theme_sentiment": {
+    "usd": -15
+   },
+   "theme_direction": {
+    "usd": "down"
+   },
+   "sentiment": 5,
+   "impact": 35,
+   "novelty": 45,
+   "horizon": "medium",
+   "event_type": "macro",
+   "reason": "원화 실질가치가 오르고 엔화가 약해 10만엔 환전액이 82만원대로 19년 만에 가장 낮다."
+  },
+  "66218fdfe1ee3180": {
+   "themes": [
+    "energy",
+    "oil"
+   ],
+   "theme_sentiment": {
+    "energy": 15,
+    "oil": 10
+   },
+   "theme_direction": {
+    "energy": "up",
+    "oil": "up"
+   },
+   "sentiment": 10,
+   "impact": 30,
+   "novelty": 35,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "내년에도 정유주가 유망하고 석유화학은 선별이 필요하다는 분석(제목)."
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "selected_regime": "POLICY_DRIVEN",
+ "regime_confidence": 42,
+ "selection_status": "LOW_CONFIDENCE",
+ "primary_reason": "금리 factor 가 기준을 크게 넘었다. 미국 10년물이 하루 13bp 올라 5% 를 다시 넘었고 연준 인상 쪽 베팅이 커졌다는 보도가 나왔지만, 보조 조건 넷 가운데 하나만 통과했고 주식 확인도 부분적이다.",
+ "alternative_candidates": [],
+ "us_equity_confirmation": "PARTIAL",
+ "korea_equity_confirmation": "PARTIAL",
+ "global_equity_confirmation": "PARTIAL",
+ "persistence_assessment": "직전 Daily Snapshot 의 공식 regime 은 Risk-On 이다. 확인 일수를 두지 않는 규칙이라 오늘 선택한 Policy-Driven 이 곧 공식 regime 이 된다. 이번 주에만 공식 regime 이 매일 바뀌어, 다음 거래일에도 바로 바뀔 수 있다.",
+ "data_coverage": 89,
+ "selection_rationale": "자격 후보는 Policy-Driven 하나다(|Rates| 1.90, 기준 1.2). 금리 움직임은 이번 주 가장 크지만, 보조 조건은 성장 안정 하나만 통과했고 달러는 거의 움직이지 않았으며 물가 factor 는 기준을 웃돌고 변동성은 오히려 내렸다. 전날 후보였던 Risk-On 은 RiskAppetite 가 0.10 으로 내려와 자격을 잃었다. 주식은 미국에서 반도체와 Nasdaq 이 내리고 금융·유틸리티가 올라 금리 재평가에 따른 순환이 일부 보이지만 확인은 부분적이고, 한국은 코스피가 올라 방향이 다르다. 금리 재평가가 시장의 중심인 것은 맞지만 보조 증거가 약해, 확신은 정량값보다 낮게, 상태는 낮은 확신으로 둔다.",
+ "commentary": "화요일 미국 10년물 금리가 5% 를 다시 넘고 연준 인상 쪽 베팅이 커지면서 정책 금리 재평가가 시장의 중심으로 돌아왔다. 수요일 미국에서는 반도체와 Nasdaq 이 내리고 금융·유틸리티가 버텼고, 한국은 반도체 대형주가 이끌어 코스피가 올랐다. 유일한 자격 후보인 정책 주도 환경으로 보지만, 보조 증거가 약해 확신은 낮다."
+}

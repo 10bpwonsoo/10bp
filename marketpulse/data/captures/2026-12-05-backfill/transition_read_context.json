@@ -1,0 +1,390 @@
+{
+ "snapshot_date": "2026-12-05",
+ "market_date": "2026-12-04",
+ "cutoff": "2026-12-05T07:30:00+09:00",
+ "transition": {
+  "kind": "entry",
+  "from": "Neutral / Mixed",
+  "to": "Liquidity Stress / Risk-Off",
+  "exit_streak": 0,
+  "exit_required": 1,
+  "entry_streak": 1,
+  "entry_required": 1,
+  "support_today": "NA",
+  "support_reasons": [
+   "그날 선택이 곧 공식 regime 이다 — 이탈 · 진입 확인 일수를 두지 않는다(2026-11-20 Daily Snapshot~)"
+  ]
+ },
+ "recent_daily_states": [
+  {
+   "date": "2026-11-30",
+   "candidate": "Policy Driven",
+   "official": "Policy Driven",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-01",
+   "candidate": "Risk-On",
+   "official": "Risk-On",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-02",
+   "candidate": "Policy Driven",
+   "official": "Policy Driven",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-03",
+   "candidate": "Neutral / Mixed",
+   "official": "Neutral / Mixed",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-04",
+   "candidate": "Liquidity Stress / Risk-Off",
+   "official": "Liquidity Stress / Risk-Off",
+   "support": "NA"
+  }
+ ],
+ "factors_prev_vs_today": {
+  "RiskAppetite": {
+   "prev": 0.1,
+   "today": -0.86
+  },
+  "Liquidity": {
+   "prev": 0.1,
+   "today": 0.31
+  },
+  "Rates": {
+   "prev": 0.14,
+   "today": -0.01
+  },
+  "Inflation": {
+   "prev": -0.96,
+   "today": -0.55
+  },
+  "Credit": {
+   "prev": -0.54,
+   "today": -0.16
+  }
+ },
+ "today_drivers": [
+  {
+   "label": "LONG-END RATES",
+   "direction": "up",
+   "strength": 0.72,
+   "why": "인플레이션 기대보다 real yield / term-premium 성격의 금리 상승에 가깝다.",
+   "evidence": [
+    {
+     "label": "US 10Y Yield",
+     "z": 1.5,
+     "display": "(5일)"
+    },
+    {
+     "label": "US 30Y Yield",
+     "z": 1.4,
+     "display": "(5일)"
+    },
+    {
+     "label": "US 10Y Real Yield (TIPS)",
+     "z": 1.5,
+     "display": "(5일)"
+    },
+    {
+     "label": "US 10Y Breakeven",
+     "z": -1.3,
+     "display": "-3.0bp"
+    }
+   ]
+  },
+  {
+   "label": "EQUITY DIRECTION",
+   "direction": "down",
+   "strength": -0.47,
+   "why": "미국·한국 지수가 같이 밀린다 — 개별 요인이 아니라 베타다.",
+   "evidence": [
+    {
+     "label": "S&P 500",
+     "z": -1.1,
+     "display": ""
+    },
+    {
+     "label": "Nasdaq 100",
+     "z": -1.3,
+     "display": "-2.59%"
+    },
+    {
+     "label": "Russell 2000",
+     "z": 0.6,
+     "display": "(5일)"
+    },
+    {
+     "label": "KOSPI",
+     "z": -1.5,
+     "display": "-5.01%"
+    }
+   ]
+  },
+  {
+   "label": "KOREA",
+   "direction": "down",
+   "strength": -0.46,
+   "why": "국내 지수 약세 — 외국인 매도와 원화 약세가 겹치면 자금 이탈 성격이다.",
+   "evidence": [
+    {
+     "label": "KOSPI",
+     "z": -1.5,
+     "display": "-5.01%"
+    },
+    {
+     "label": "KOSDAQ",
+     "z": -1.9,
+     "display": "-5.92%"
+    },
+    {
+     "label": "USD/KRW",
+     "z": -1.0,
+     "display": "(5일)"
+    }
+   ]
+  },
+  {
+   "label": "AI / SEMI RELATIVE",
+   "direction": "down",
+   "strength": -0.4,
+   "why": "AI 가 시장보다 더 빠진다 — 베타가 아니라 AI 고유 요인을 의심한다.",
+   "evidence": [
+    {
+     "label": "AI 바스켓 / Nasdaq 상대",
+     "z": -1.2,
+     "display": ""
+    },
+    {
+     "label": "Semiconductors",
+     "z": -1.5,
+     "display": "-6.59%"
+    },
+    {
+     "label": "Semiconductor Equipment / Nasdaq 상대",
+     "z": 0.5,
+     "display": "(5일)"
+    }
+   ]
+  },
+  {
+   "label": "FED PATH / FRONT END",
+   "direction": "up",
+   "strength": 0.31,
+   "why": "단기금리가 오르며 인하 기대가 밀린다.",
+   "evidence": [
+    {
+     "label": "US 2Y Yield",
+     "z": 1.4,
+     "display": "(5일)"
+    },
+    {
+     "label": "US 2s10s Curve",
+     "z": 0.4,
+     "display": ""
+    }
+   ]
+  }
+ ],
+ "key_variables": [
+  {
+   "label": "KOSPI",
+   "z": -1.5,
+   "change": "-5.01%"
+  },
+  {
+   "label": "VIX",
+   "z": 1.3,
+   "change": "+17.39%"
+  },
+  {
+   "label": "Nasdaq 100",
+   "z": -1.3,
+   "change": "-2.59%"
+  },
+  {
+   "label": "S&P 500",
+   "z": -1.1,
+   "change": ""
+  }
+ ],
+ "cross_asset_z": [
+  {
+   "asset": "Equity",
+   "instrument": "S&P 500",
+   "z": -1.1,
+   "arrow": "↓"
+  },
+  {
+   "asset": "Rates",
+   "instrument": "US 10Y Yield",
+   "z": 1.5,
+   "arrow": "↑"
+  },
+  {
+   "asset": "Credit",
+   "instrument": "US HY OAS",
+   "z": -2.1,
+   "arrow": "↓↓"
+  },
+  {
+   "asset": "Volatility",
+   "instrument": "VIX",
+   "z": 1.3,
+   "arrow": "↑"
+  },
+  {
+   "asset": "USD",
+   "instrument": "달러 인덱스",
+   "z": -0.8,
+   "arrow": "→"
+  },
+  {
+   "asset": "Oil",
+   "instrument": "브렌트 원유",
+   "z": -0.6,
+   "arrow": "→"
+  },
+  {
+   "asset": "Gold",
+   "instrument": "금",
+   "z": 1.8,
+   "arrow": "↑"
+  }
+ ],
+ "equity_broad_risk_on_basis": {
+  "us": {
+   "status": "PARTIAL",
+   "score": -0.2
+  },
+  "kr": {
+   "status": "CONTRADICTED",
+   "score": -0.46
+  }
+ },
+ "selection_today": {
+  "selected": "RISK_OFF",
+  "commentary": "목요일 오픈AI 매출이 내부 목표에 못 미친다는 보도와 엔비디아 분기보고서 지연 보도가 겹치며 미국 반도체가 급락했고, 한국은 오전 상승분을 모두 잃고 코스피와 코스닥이 5% 넘게 빠졌다. 미국 11월 고용도 예상과 달리 줄었다. 위험 회피 환경으로 보지만, 신용과 달러는 안정적이어서 AI 에 집중된 충격으로 읽히며 잠정으로 본다.",
+  "primary_reason": "위험선호 factor 가 Risk-Off 기준을 근소하게 넘었고 변동성 조건이 통과했다. 오픈AI 매출 부진과 엔비디아 보고서 지연 보도에 미국 반도체와 한국 증시가 급락해 주식은 같은 방향이지만, 신용과 달러는 위험 회피 모습이 아니다."
+ },
+ "events": [
+  {
+   "date": "2026-11-25",
+   "title": "PCE",
+   "result": "HOT"
+  },
+  {
+   "date": "2026-11-10",
+   "title": "CPI",
+   "result": "HOT"
+  },
+  {
+   "date": "2026-11-06",
+   "title": "NFP",
+   "result": "STRONG"
+  },
+  {
+   "date": "2026-10-29",
+   "title": "PCE",
+   "result": "COOL"
+  },
+  {
+   "date": "2026-10-28",
+   "bank": "FED",
+   "decision": "HOLD",
+   "tone": "NEUTRAL"
+  },
+  {
+   "date": "2026-10-29",
+   "bank": "ECB",
+   "decision": "HOLD",
+   "tone": "NEUTRAL"
+  },
+  {
+   "date": "2026-10-30",
+   "bank": "BOJ",
+   "decision": "HOLD",
+   "tone": "NEUTRAL"
+  },
+  {
+   "date": "2026-11-26",
+   "bank": "BOK",
+   "decision": "HIKE",
+   "tone": "HAWKISH"
+  }
+ ],
+ "news": [
+  {
+   "title": "코스피·코스닥 5% 넘게 급락…양 시장서 매도 사이드카도",
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "sentiment": -55,
+   "summary": "코스피 · 코스닥이 5% 넘게 급락하고 두 시장 모두 하락 쪽 사이드카가 걸렸다(아시아경제 · 12/4 15:48)."
+  },
+  {
+   "title": "반도체 투심 급반전 … 오전에 3% 오르던 코스피, 오후엔 매도 사이드카",
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "sentiment": -50,
+   "summary": "반도체 투자심리가 급반전해 오전에 3% 오르던 코스피가 오후에는 하락 쪽 사이드카(프로그램 호가 일시 정지)까지 걸렸다(제목)."
+  },
+  {
+   "title": "‘잘 나가다 미끌’…오픈AI 악재에 반도체주 와르르",
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "sentiment": -45,
+   "summary": "오픈AI 의 매출이 내부 목표에 못 미친다는 보도에 반도체주가 일제히 무너졌다(제목)."
+  },
+  {
+   "title": "美 11월 고용 예상밖 급랭…금리인상 압력 누그러지나",
+   "themes": [
+    "rates"
+   ],
+   "sentiment": -10,
+   "summary": "미국 11월 고용이 예상과 달리 급랭해 금리 인상 압력이 누그러질 수 있다는 보도(제목)."
+  },
+  {
+   "title": "美 11월 비농업 고용 6000명 감소…'9만명 증가' 시장 예상 크게 하회",
+   "themes": [
+    "rates"
+   ],
+   "sentiment": -20,
+   "summary": "미국 11월 비농업 고용이 6000명 줄어 9만명 증가 예상을 크게 밑돌았다(제목)."
+  },
+  {
+   "title": "코스닥 이어 코스피도 매도 사이드카…5700선 문턱서 급락(상보)",
+   "themes": [
+    "semiconductor"
+   ],
+   "sentiment": -45,
+   "summary": "코스피가 5700선 문턱에서 급락해 코스닥에 이어 하락 쪽 사이드카가 걸렸다(상보, 제목)."
+  },
+  {
+   "title": "美 11월 고용 6000명 감소에도…시장 \"12월 금리 인상 그대로\"(종합)",
+   "themes": [
+    "rates"
+   ],
+   "sentiment": -10,
+   "summary": "고용 감소에도 시장은 12월 연준 인상 쪽 기대를 그대로 유지했다(종합, 제목)."
+  },
+  {
+   "title": "골드만삭스가 마이크론 찍자 '훨훨'…21만전자·140만닉스 눈앞",
+   "themes": [
+    "semiconductor"
+   ],
+   "sentiment": 30,
+   "summary": "골드만삭스의 마이크론 상향 뒤 삼성전자 · SK하이닉스가 강세(제목)."
+  }
+ ]
+}

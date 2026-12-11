@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-01",
+ "snapshot_date": "2026-12-02",
+ "logic_version": "same_day_v1",
+ "observation": {
+  "candidate": "risk_on",
+  "candidate_state": "RISK_ON",
+  "raw_signal": "RISK_ON",
+  "factors": {
+   "Growth": 0.159,
+   "Inflation": 0.464,
+   "Rates": 0.165,
+   "USD": -0.136,
+   "Liquidity": 1.085,
+   "RiskAppetite": 0.847,
+   "Credit": -1.221,
+   "Volatility": -0.929,
+   "China": 0.035
+  },
+  "equity_broad": {
+   "us": 0.477,
+   "kr": 0.259
+  }
+ },
+ "state": {
+  "logic_version": "same_day_v1",
+  "snapshot_date": "2026-12-02",
+  "date": "2026-12-01",
+  "official": "risk_on",
+  "previous_official": "policy",
+  "candidate": "risk_on",
+  "candidate_state": "RISK_ON",
+  "raw_signal": "RISK_ON",
+  "support": "NA",
+  "support_reasons": [
+   "그날 선택이 곧 공식 regime 이다 — 이탈 · 진입 확인 일수를 두지 않는다(2026-11-20 Daily Snapshot~)"
+  ],
+  "equity": null,
+  "exit_streak": 0,
+  "exit_required": 1,
+  "exit_confirmed": false,
+  "exited_regime": "policy",
+  "entry_regime": "risk_on",
+  "entry_streak": 1,
+  "entry_required": 1,
+  "entry_confirmed": true,
+  "changed": true,
+  "change_kind": "entry",
+  "counted": true
+ },
+ "transition_comment": {
+  "text": "월요일 미국채가 장기물 중심으로 소폭 내리면서 금리 factor 가 1.40 에서 0.17 로 내려와 Policy-Driven 은 자격을 잃었습니다. 반대로 미국 지수와 반도체가 오르고 변동성과 신용 스프레드가 내려 위험선호 factor 가 0.85 로 Risk-On Trigger 를 근소하게 넘었습니다. 오늘 선택에 따라 공식 레짐은 Policy Driven 에서 하루 만에 Risk-On 으로 바뀌었습니다.",
+  "source": "session",
+  "generated_at": "2026-12-03T10:47:22.284181+00:00",
+  "reason": "API 호출 실패(LLM 사용 불가) — 같은 컨텍스트·프롬프트·검증으로 세션 생성"
+ },
+ "written_at": "2026-12-03T10:47:22.284234+00:00"
+}

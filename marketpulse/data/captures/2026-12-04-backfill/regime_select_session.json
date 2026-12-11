@@ -1,0 +1,14 @@
+{
+ "selected_regime": "NEUTRAL",
+ "regime_confidence": 45,
+ "selection_status": "NO_ELIGIBLE",
+ "primary_reason": "어느 regime 도 주요 Trigger 를 넘지 않았다. 전날 Policy-Driven 을 만든 금리 상승은 수요일에 멈췄고, 반도체가 크게 올랐지만 위험선호 factor 는 기준에 한참 못 미쳤다.",
+ "alternative_candidates": [],
+ "us_equity_confirmation": "CONFIRMED",
+ "korea_equity_confirmation": "STRONG",
+ "global_equity_confirmation": "CONFIRMED",
+ "persistence_assessment": "직전 Daily Snapshot 의 공식 regime 은 Policy Driven 이다. 확인 일수를 두지 않는 규칙이라, 오늘 자격 후보가 없어 NEUTRAL 을 고르면 공식 regime 은 Neutral / Mixed 로 돌아간다.",
+ "data_coverage": 80,
+ "selection_rationale": "자격 후보가 없다. 금리 factor 는 0.13 으로 내려와 Policy-Driven 기준 1.2 에 한참 못 미치는데, 미국채가 수요일에 거의 움직이지 않았기 때문이다. Risk-On 은 RiskAppetite +0.10 으로 기준 +0.8 에 멀고, 가장 가까운 Growth Shock 도 Growth -0.28 로 기준 -1.0 과 거리가 있다. 주식은 미국 반도체와 한국 코스피 · 코스닥이 크게 올라 위험선호 쪽이지만, S&P 500 은 거의 제자리였고 금융은 AI 암호 해독 우려로 내렸으며, 금이 급등하고 브렌트유가 급락해 자산 간 신호가 엇갈린다. 방향을 가리키는 증거가 서로 상쇄돼 NEUTRAL 로 두고, 확신은 정량값보다 낮게 둔다.",
+ "commentary": "수요일 미국 주식은 반도체와 마이크론이 크게 올랐지만 AI 를 이용한 암호 해독 우려에 은행주와 비트코인이 내려 S&P 500 은 제자리였다. 한국은 외국인과 기관이 함께 사들여 코스피가 3% 넘게 올라 5500선을 되찾았다. 금리 상승이 멈추고 다른 환경도 기준에 닿지 않아 오늘은 중립으로 본다."
+}

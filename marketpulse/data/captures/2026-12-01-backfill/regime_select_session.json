@@ -1,0 +1,14 @@
+{
+ "selected_regime": "POLICY_DRIVEN",
+ "regime_confidence": 48,
+ "selection_status": "TENTATIVE",
+ "primary_reason": "금리 factor 가 기준을 넘었고 달러 · 성장 · 물가 보조 조건이 통과했다. 미국채가 금요일에 만기 전반에서 함께 올랐고 ECB 위원들의 추가 인상 신호도 나왔지만, 주식 확인은 미국 · 한국 모두 부분적이다.",
+ "alternative_candidates": [],
+ "us_equity_confirmation": "PARTIAL",
+ "korea_equity_confirmation": "PARTIAL",
+ "global_equity_confirmation": "PARTIAL",
+ "persistence_assessment": "직전 Daily Snapshot 의 공식 regime 은 Risk-On 이다. 확인 일수를 두지 않는 규칙이라 오늘 선택한 Policy-Driven 이 곧 공식 regime 이 된다. 근거가 된 금리 관측이 단축 거래일 하루치라 다음 거래일에 바로 바뀔 수 있다.",
+ "data_coverage": 89,
+ "selection_rationale": "자격 후보는 Policy-Driven 하나다(|Rates| 1.40, 기준 1.2). 보조 조건 넷 가운데 달러 · 성장 안정 · 물가 조건이 통과했고 변동성 조건은 변동성이 오히려 내려 통과하지 못했다. Risk-On 은 RiskAppetite +0.75 로 기준 +0.8 에 조금 못 미쳐 후보가 아니다. 금리 재평가가 업종 순환을 이끄는지 보는 주식 확인은 미국 · 한국 모두 부분적인데, 실제 주식은 미국 지수와 반도체, 한국 코스피가 크게 올라 금리보다 위험선호가 강했다. 금리 상승이 금요일 단축 거래일 하루의 관측이고 그 뒤 반응이 아직 들어 있지 않아, 확신은 정량값보다 낮게, 상태는 잠정으로 둔다.",
+ "commentary": "블랙프라이데이 단축 거래일에 미국채 금리가 만기 전반에서 함께 오르고, ECB 위원들이 추가 인상 신호를 보내 정책 금리 재평가가 다시 부각됐다. 월요일에는 미국 지수와 반도체가 오르고 한국 코스피가 급등해 주식은 위험선호 쪽이었지만, 위험선호 Trigger 에는 조금 못 미쳤다. 유일한 자격 후보인 정책 주도 환경으로 보되, 근거가 단축 거래일 하루 금리라 잠정으로 본다."
+}
