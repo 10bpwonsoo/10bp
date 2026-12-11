@@ -50,11 +50,11 @@
  "factors_prev_vs_today": {
   "RiskAppetite": {
    "prev": 0.25,
-   "today": 0.12
+   "today": -1.43
   },
   "Liquidity": {
    "prev": 0.75,
-   "today": -0.44
+   "today": -0.05
   },
   "Rates": {
    "prev": 0.2,
@@ -62,7 +62,7 @@
   },
   "Inflation": {
    "prev": 0.66,
-   "today": -0.73
+   "today": -0.86
   },
   "Credit": {
    "prev": -0.56,
@@ -84,7 +84,7 @@
     {
      "label": "US 30Y Yield",
      "z": -1.4,
-     "display": "-7.0bp"
+     "display": ""
     },
     {
      "label": "US 10Y Real Yield (TIPS)",
@@ -94,27 +94,14 @@
     {
      "label": "US 10Y Breakeven",
      "z": -0.7,
-     "display": "-2.0bp"
-    }
-   ]
-  },
-  {
-   "label": "GOLD / REAL RATES",
-   "direction": "down",
-   "strength": -0.74,
-   "why": "실질금리 하락과 금 강세 — 안전자산 수요.",
-   "evidence": [
-    {
-     "label": "US 10Y Real Yield (TIPS)",
-     "z": -1.5,
-     "display": "-7.0bp"
+     "display": ""
     }
    ]
   },
   {
    "label": "CREDIT STRESS",
    "direction": "up",
-   "strength": 0.27,
+   "strength": 0.68,
    "why": "주식 약세가 단순 차익실현이 아니라 금융여건 악화와 동반되고 있다.",
    "evidence": [
     {
@@ -124,58 +111,119 @@
     },
     {
      "label": "VIX",
-     "z": 0.6,
-     "display": "(5일)"
+     "z": 1.9,
+     "display": "+26.53%"
+    },
+    {
+     "label": "S&P 500",
+     "z": -2.2,
+     "display": "-2.91%"
+    }
+   ]
+  },
+  {
+   "label": "EQUITY DIRECTION",
+   "direction": "down",
+   "strength": -0.61,
+   "why": "미국·한국 지수가 같이 밀린다 — 개별 요인이 아니라 베타다.",
+   "evidence": [
+    {
+     "label": "S&P 500",
+     "z": -2.2,
+     "display": "-2.91%"
+    },
+    {
+     "label": "Nasdaq 100",
+     "z": -1.6,
+     "display": "-3.25%"
+    },
+    {
+     "label": "Russell 2000",
+     "z": -2.3,
+     "display": "-2.99%"
+    },
+    {
+     "label": "KOSPI",
+     "z": 0.7,
+     "display": ""
     }
    ]
   },
   {
    "label": "US DOLLAR",
    "direction": "up",
-   "strength": 0.34,
+   "strength": 0.63,
    "why": "달러 강세 — 글로벌 위험자산과 원화 자산에 역풍.",
    "evidence": [
     {
+     "label": "달러 인덱스",
+     "z": 2.9,
+     "display": "+0.97%"
+    },
+    {
      "label": "USD/KRW",
      "z": 0.8,
-     "display": "+0.42%"
+     "display": ""
     },
     {
      "label": "USD/JPY",
      "z": 0.6,
-     "display": "+0.25%"
+     "display": ""
+    }
+   ]
+  },
+  {
+   "label": "VOLATILITY",
+   "direction": "up",
+   "strength": 0.37,
+   "why": "주식·채권 변동성이 같이 오른다 — 포지션 축소 압력이 자산군을 넘어 번진다.",
+   "evidence": [
+    {
+     "label": "VIX",
+     "z": 1.9,
+     "display": "+26.53%"
+    },
+    {
+     "label": "MOVE 채권변동성",
+     "z": -0.9,
+     "display": "(5일)"
+    },
+    {
+     "label": "VIX − S&P 실현변동성",
+     "z": 1.6,
+     "display": "(5일)"
     }
    ]
   }
  ],
  "key_variables": [
   {
-   "label": "US 10Y Yield",
-   "z": -1.6,
-   "change": "-9.0bp"
+   "label": "달러 인덱스",
+   "z": 2.9,
+   "change": "+0.97%"
   },
   {
-   "label": "US 10Y Real Yield (TIPS)",
-   "z": -1.5,
-   "change": "-7.0bp"
+   "label": "Financials",
+   "z": -2.5,
+   "change": "-2.72%"
   },
   {
-   "label": "USD/CNH",
-   "z": 1.5,
-   "change": "+0.12%"
+   "label": "Russell 2000",
+   "z": -2.3,
+   "change": "-2.99%"
   },
   {
-   "label": "US 30Y Yield",
-   "z": -1.4,
-   "change": "-7.0bp"
+   "label": "S&P 500",
+   "z": -2.2,
+   "change": "-2.91%"
   }
  ],
  "cross_asset_z": [
   {
    "asset": "Equity",
    "instrument": "S&P 500",
-   "z": null,
-   "arrow": "?"
+   "z": -2.2,
+   "arrow": "↓↓"
   },
   {
    "asset": "Rates",
@@ -192,14 +240,14 @@
   {
    "asset": "Volatility",
    "instrument": "VIX",
-   "z": 0.6,
-   "arrow": "→"
+   "z": 1.9,
+   "arrow": "↑"
   },
   {
    "asset": "USD",
    "instrument": "달러 인덱스",
-   "z": null,
-   "arrow": "?"
+   "z": 2.9,
+   "arrow": "↑↑"
   },
   {
    "asset": "Oil",
@@ -210,8 +258,8 @@
   {
    "asset": "Gold",
    "instrument": "금",
-   "z": null,
-   "arrow": "?"
+   "z": -0.8,
+   "arrow": "→"
   }
  ],
  "equity_broad_risk_on_basis": {

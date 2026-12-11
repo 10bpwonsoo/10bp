@@ -4,20 +4,9 @@
   "stale": [],
   "missing": [
    "BRENT",
-   "COPPER",
-   "CYC_DEF",
-   "DXY",
-   "GOLD",
-   "MOVE",
-   "NDX",
-   "RUT",
-   "SOXX",
-   "SPX",
-   "WTI",
-   "XLF",
-   "growth_vs_broad"
+   "WTI"
   ],
-  "timing_note": "",
+  "timing_note": "미국채 마지막 관측 2026-12-09, 미국 주식 마지막 관측 2026-12-10 — 같은 날 반응으로 묶지 않는다",
   "note": "STALE = 마지막 관측이 오래됨, MISSING = 계열 없음(0 아님). 변화 단위: level 계열은 bp, 가격 계열은 %."
  },
  "rates": {
@@ -146,7 +135,7 @@
    }
   ],
   "term_premium_proxy": {
-   "model_score": -55.0,
+   "model_score": -54.0,
    "status": "CONFIRMED",
    "note": "엔진 driver 점수(−100 하락 압력 … +100 상승 압력). 기간 프리미엄 직접 추정치가 아니다."
   },
@@ -168,8 +157,8 @@
   ]
  },
  "regime_model": {
-  "label": "LONG-END RATE / TERM PREMIUM SHOCK — Inflation Repricing Not Confirmed",
-  "headline": "금리를 움직이는 증거는 기간 프리미엄·공급 쪽이 가장 크다(-55, STRONG) — 위험·유동성 -27 보다 28 앞선다. 물가 리프라이싱은 미확인(+2). 상태: driver 방향(하락)과 10년 금리(-1.6σ)가 같다.",
+  "label": "GROWTH-LED RATES — Inflation Repricing Not Confirmed",
+  "headline": "금리를 움직이는 증거는 성장 쪽이 가장 크다(-64, STRONG) — 위험·유동성 -60 보다 4 앞선다. 물가 리프라이싱은 미확인(-6). 상태: driver 방향(하락)과 10년 금리(-1.6σ)가 같다.",
   "rate_direction": "down",
   "signal_strength": "STRONG",
   "inflation_status": "UNCONFIRMED",
@@ -179,36 +168,36 @@
    {
     "id": "inflation_repricing",
     "label": "Inflation Repricing",
-    "score": 2.0,
+    "score": -6.0,
     "status": "UNCONFIRMED"
    },
    {
     "id": "fed_policy",
     "label": "Fed Policy",
-    "score": 5.0,
+    "score": 17.0,
     "status": "UNCONFIRMED"
    },
    {
     "id": "growth",
     "label": "Growth",
-    "score": 0.0,
-    "status": "UNCONFIRMED"
+    "score": -64.0,
+    "status": "CONFIRMED"
    },
    {
     "id": "term_premium",
     "label": "Term Premium / Supply",
-    "score": -55.0,
+    "score": -54.0,
     "status": "CONFIRMED"
    },
    {
     "id": "risk_liquidity",
     "label": "Risk / Liquidity",
-    "score": -27.0,
+    "score": -60.0,
     "status": "CONFIRMED"
    }
   ],
-  "dominant": "term_premium",
-  "margin_vs_second": 28.0,
+  "dominant": "growth",
+  "margin_vs_second": 4.0,
   "confirmations": [
    {
     "label": "Breakeven (기대인플레)",
@@ -222,53 +211,53 @@
    },
    {
     "label": "Commodities (구리)",
-    "status": "MISSING",
-    "note": "결측"
+    "status": "NOT_CONFIRMED",
+    "note": "Growth 아래서는 + 여야 하는데 반대다"
    },
    {
     "label": "USD",
-    "status": "MISSING",
-    "note": "결측"
+    "status": "MIXED",
+    "note": "Growth 과 직접 관련 없는 줄"
    },
    {
     "label": "Rates — 2Y",
-    "status": "CONFIRMED",
-    "note": "Term Premium / Supply 아래서 기대 방향(−)과 같다"
+    "status": "NOT_CONFIRMED",
+    "note": "Growth 아래서는 + 여야 하는데 반대다"
    },
    {
     "label": "Rates — 10Y / 30Y",
     "status": "NOT_CONFIRMED",
-    "note": "Term Premium / Supply 아래서는 + 여야 하는데 반대다"
+    "note": "Growth 아래서는 + 여야 하는데 반대다"
    },
    {
     "label": "Equities (S&P)",
-    "status": "MISSING",
-    "note": "결측"
+    "status": "NOT_CONFIRMED",
+    "note": "Growth 아래서는 + 여야 하는데 반대다"
    },
    {
     "label": "Growth / Tech (Nasdaq)",
-    "status": "MISSING",
-    "note": "결측"
+    "status": "NOT_CONFIRMED",
+    "note": "Growth 아래서는 + 여야 하는데 반대다"
    },
    {
     "label": "Banks (XLF)",
-    "status": "MISSING",
-    "note": "결측"
+    "status": "NOT_CONFIRMED",
+    "note": "Growth 아래서는 + 여야 하는데 반대다"
    },
    {
     "label": "HY OAS",
-    "status": "CONFIRMED",
-    "note": "Term Premium / Supply 아래서 기대 방향(+)과 같다"
+    "status": "NOT_CONFIRMED",
+    "note": "Growth 아래서는 − 여야 하는데 반대다"
    },
    {
     "label": "VIX",
-    "status": "CONFIRMED",
-    "note": "Term Premium / Supply 아래서 기대 방향(+)과 같다"
+    "status": "NOT_CONFIRMED",
+    "note": "Growth 아래서는 − 여야 하는데 반대다"
    },
    {
     "label": "Gold",
-    "status": "MISSING",
-    "note": "결측"
+    "status": "MIXED",
+    "note": "Growth 과 직접 관련 없는 줄"
    }
   ],
   "divergences": []
@@ -534,37 +523,93 @@
   {
    "id": "SPX",
    "label": "S&P 500",
-   "status": "MISSING"
+   "status": "OK",
+   "last_obs": "2026-12-10",
+   "level": 7046.57,
+   "chg_unit": "%",
+   "chg_1d": -2.91,
+   "chg_5d": -4.85,
+   "chg_20d": -7.52,
+   "z_1d": -2.2,
+   "z_5d": -2.0
   },
   {
    "id": "NDX",
    "label": "Nasdaq 100",
-   "status": "MISSING"
+   "status": "OK",
+   "last_obs": "2026-12-10",
+   "level": 25980.12,
+   "chg_unit": "%",
+   "chg_1d": -3.25,
+   "chg_5d": -5.91,
+   "chg_20d": -8.44,
+   "z_1d": -1.6,
+   "z_5d": -1.4
   },
   {
    "id": "SOXX",
    "label": "Semis (SOXX)",
-   "status": "MISSING"
+   "status": "OK",
+   "last_obs": "2026-12-10",
+   "level": 128.74,
+   "chg_unit": "%",
+   "chg_1d": -5.02,
+   "chg_5d": -12.6,
+   "chg_20d": -17.16,
+   "z_1d": -1.1,
+   "z_5d": -1.4
   },
   {
    "id": "XLF",
    "label": "Banks/Financials (XLF)",
-   "status": "MISSING"
+   "status": "OK",
+   "last_obs": "2026-12-10",
+   "level": 54.67,
+   "chg_unit": "%",
+   "chg_1d": -2.72,
+   "chg_5d": -3.41,
+   "chg_20d": -6.75,
+   "z_1d": -2.5,
+   "z_5d": -1.5
   },
   {
    "id": "CYC_DEF",
    "label": "Cyclicals vs Defensives",
-   "status": "MISSING"
+   "status": "OK",
+   "last_obs": "2026-12-10",
+   "level": 2.67,
+   "chg_unit": "%",
+   "chg_1d": -0.09,
+   "chg_5d": -1.4,
+   "chg_20d": -3.41,
+   "z_1d": -0.1,
+   "z_5d": -0.7
   },
   {
    "id": "RUT",
    "label": "Russell 2000",
-   "status": "MISSING"
+   "status": "OK",
+   "last_obs": "2026-12-10",
+   "level": 2653.03,
+   "chg_unit": "%",
+   "chg_1d": -2.99,
+   "chg_5d": -4.52,
+   "chg_20d": -6.79,
+   "z_1d": -2.3,
+   "z_5d": -1.7
   },
   {
    "id": "DXY",
    "label": "DXY",
-   "status": "MISSING"
+   "status": "OK",
+   "last_obs": "2026-12-10",
+   "level": 105.67,
+   "chg_unit": "%",
+   "chg_1d": 0.97,
+   "chg_5d": 0.6,
+   "chg_20d": 2.68,
+   "z_1d": 2.9,
+   "z_5d": 0.2
   },
   {
    "id": "USDKRW",
@@ -595,7 +640,15 @@
   {
    "id": "GOLD",
    "label": "Gold",
-   "status": "MISSING"
+   "status": "OK",
+   "last_obs": "2026-12-10",
+   "level": 3745.8,
+   "chg_unit": "%",
+   "chg_1d": -1.47,
+   "chg_5d": -0.67,
+   "chg_20d": -6.37,
+   "z_1d": -0.8,
+   "z_5d": 0.2
   },
   {
    "id": "BRENT",
@@ -610,25 +663,41 @@
   {
    "id": "COPPER",
    "label": "Copper",
-   "status": "MISSING"
+   "status": "OK",
+   "last_obs": "2026-12-10",
+   "level": 5.47,
+   "chg_unit": "%",
+   "chg_1d": -1.86,
+   "chg_5d": -2.55,
+   "chg_20d": -12.74,
+   "z_1d": -1.0,
+   "z_5d": -0.3
   },
   {
    "id": "VIX",
    "label": "VIX",
    "status": "OK",
-   "last_obs": "2026-12-09",
-   "level": 20.73,
+   "last_obs": "2026-12-10",
+   "level": 26.23,
    "chg_unit": "%",
-   "chg_1d": -5.04,
-   "chg_5d": 13.84,
-   "chg_20d": 18.52,
-   "z_1d": -0.5,
-   "z_5d": 0.6
+   "chg_1d": 26.53,
+   "chg_5d": 42.09,
+   "chg_20d": 40.27,
+   "z_1d": 1.9,
+   "z_5d": 1.6
   },
   {
    "id": "MOVE",
    "label": "MOVE",
-   "status": "MISSING"
+   "status": "OK",
+   "last_obs": "2026-12-10",
+   "level": 86.09,
+   "chg_unit": "%",
+   "chg_1d": -2.99,
+   "chg_5d": -7.15,
+   "chg_20d": -6.86,
+   "z_1d": -0.6,
+   "z_5d": -0.9
   },
   {
    "id": "US_HY_OAS",
@@ -646,7 +715,10 @@
   {
    "id": "growth_vs_broad",
    "label": "Growth vs broad (NDX − SPX)",
-   "status": "MISSING"
+   "status": "OK",
+   "chg_unit": "%p",
+   "chg_1d": -0.33,
+   "chg_5d": -1.05
   }
  ],
  "headlines": [
@@ -751,30 +823,30 @@
  ],
  "displayed_elsewhere": {
   "numbers": [
-   -55.0,
-   -27.0,
+   -64.0,
+   -60.0,
+   -54.0,
    -15.0,
-   0.0,
-   2.0,
+   -6.0,
+   4.0,
    4.92,
-   5.0,
-   28.0,
-   55.0
+   17.0,
+   64.0
   ],
   "note": "화면 상단에 이미 보이는 숫자 — MARKET READ 에서 반복하지 않는다"
  },
  "inflation_map": {
-  "signal": "UPSIDE BIAS",
-  "signal_ko": "물가 상방 압력 우세",
+  "signal": "MIXED",
+  "signal_ko": "압력이 엇갈림",
   "confirmation": "PARTIAL",
   "confirmation_ko": "부분 확인",
-  "available_components": 4,
+  "available_components": 5,
   "total_components": 5,
   "score_scale": "점수 −100 강한 물가 하락 압력 · 0 중립 · +100 강한 물가 상승 압력 — 결측은 0 이 아니라 계산에서 빠진다",
-  "official_components": 3,
+  "official_components": 4,
   "proxy_components": 1,
   "news_components": 1,
-  "unavailable_components": 1,
+  "unavailable_components": 0,
   "components": [
    {
     "label": "Realized Inflation",
@@ -820,20 +892,20 @@
    {
     "label": "Energy / Commodity Inputs",
     "label_ko": "에너지·원자재",
-    "state": "DATA UNAVAILABLE",
-    "state_ko": "데이터 없음",
-    "score": null,
-    "source_class": "UNAVAILABLE",
-    "source": "",
-    "is_original_data": false,
+    "state": "EASING",
+    "state_ko": "하락 압력",
+    "score": -26.8,
+    "source_class": "PRIMARY",
+    "source": "MARKET",
+    "is_original_data": true,
     "proxy_components": null,
-    "fallback_reason": "데이터 미연결",
+    "fallback_reason": null,
     "stale": false,
-    "in_signal": false,
-    "evidence": null,
+    "in_signal": true,
+    "evidence": "Copper -1.0σ · RBOB +0.0σ",
     "values": null,
     "comment": null,
-    "missing": "데이터 미연결"
+    "missing": null
    },
    {
     "label": "Wage / Services",
@@ -866,9 +938,9 @@
    {
     "label": "FX Pass-through",
     "label_ko": "환율 전가",
-    "state": "PRESSURE",
-    "state_ko": "상승 압력",
-    "score": 37.3,
+    "state": "NEUTRAL",
+    "state_ko": "중립",
+    "score": -8.4,
     "source_class": "PRIMARY",
     "source": "MARKET",
     "is_original_data": true,
@@ -876,7 +948,7 @@
     "fallback_reason": null,
     "stale": false,
     "in_signal": true,
-    "evidence": "USD/KRW +0.8σ",
+    "evidence": "DXY +2.9σ · USD/KRW +0.8σ",
     "values": null,
     "comment": null,
     "missing": null

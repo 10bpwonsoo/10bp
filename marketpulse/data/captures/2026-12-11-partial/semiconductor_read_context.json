@@ -36,7 +36,7 @@
    },
    {
     "key": "equity",
-    "score": -4.0
+    "score": 2.0
    },
    {
     "key": "supply_news",
@@ -324,7 +324,7 @@
   "stocks": [
    {
     "name": "SK hynix",
-    "ret_1m_pct": 4.6,
+    "ret_1m_pct": 6.7,
     "confirmation": "DIVERGENCE"
    },
    {
@@ -380,7 +380,7 @@
   "numbers": [
    -100.0,
    -45.0,
-   -4.0,
+   2.0,
    31.0,
    52.0,
    64.0,

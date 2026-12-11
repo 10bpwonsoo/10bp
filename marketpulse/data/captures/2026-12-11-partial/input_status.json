@@ -2,14 +2,14 @@
  "cutoff": "2026-12-11T07:30:00+09:00",
  "counts": {
   "base": {
-   "OK": 17,
-   "STALE": 0,
-   "MISSING": 43
+   "OK": 41,
+   "STALE": 3,
+   "MISSING": 16
   },
   "universe": {
-   "OK": 43,
+   "OK": 53,
    "STALE": 0,
-   "MISSING": 58
+   "MISSING": 48
   },
   "basket": {
    "OK": 9,
@@ -20,51 +20,32 @@
  "gate": {
   "verdict": "PARTIAL",
   "reasons": [
-   "필수 핵심 계열이 최신이 아니다: SPX(MISSING), NDX(MISSING)",
-   "핵심 계열 7/14 만 최신 — 기준 80% 미만",
-   "universe 묶음 43% 만 최신 — 기준 75% 미만",
+   "universe 묶음 52% 만 최신 — 기준 75% 미만",
    "basket 묶음 17% 만 최신 — 기준 80% 미만"
   ],
-  "must_not_ok": {
-   "SPX": "MISSING",
-   "NDX": "MISSING"
-  },
+  "must_not_ok": {},
   "core_not_ok": {
-   "SPX": "MISSING",
-   "NDX": "MISSING",
-   "RUT": "MISSING",
-   "SOXX": "MISSING",
-   "DXY": "MISSING",
-   "WTI": "MISSING",
-   "GOLD": "MISSING"
+   "WTI": "MISSING"
   },
-  "core_ok_ratio": 0.5,
+  "core_ok_ratio": 0.929,
   "group_ok_ratio": {
-   "universe": 0.426,
+   "universe": 0.525,
    "basket": 0.173
   }
  },
  "closed_suspect": {},
  "stale": {
-  "base": [],
+  "base": [
+   "CHINEXT",
+   "CSI300_ETF",
+   "HSTECH"
+  ],
   "universe": [],
   "basket": []
  },
  "missing": {
   "base": [
    "BRENT",
-   "CHINEXT",
-   "COPPER",
-   "COPPER_GOLD",
-   "CSI300_ETF",
-   "CYC_DEF",
-   "DXY",
-   "GOLD",
-   "HANGSENG",
-   "HSCEI",
-   "HSTECH",
-   "ITA",
-   "JETS",
    "KOSPI200",
    "KOSPI_ADV_RATIO",
    "KOSPI_NHNL",
@@ -75,29 +56,13 @@
    "KR_INSTITUTION_NET",
    "KR_RETAIL_NET",
    "KR_TRADING_VALUE",
-   "MOVE",
    "NATGAS",
-   "NDX",
-   "NIKKEI",
-   "RUT",
-   "SHCOMP",
-   "SOXX",
-   "SPX",
    "SPX_ADV_RATIO",
-   "SX5E",
-   "SZCOMP",
-   "VIX_RV_SPX",
    "VKOSPI",
    "VKOSPI_RV_KOSPI",
-   "WTI",
-   "XLE",
-   "XLF",
-   "XLK",
-   "XLU",
-   "XLY"
+   "WTI"
   ],
   "universe": [
-   "ALUMINUM",
    "AMAT",
    "AMD",
    "ASML",
@@ -110,18 +75,13 @@
    "CORN",
    "COTTON",
    "CSI300",
-   "DIESEL_PROXY",
    "DRY_BULK_ETF",
    "DXY",
-   "GASOLINE",
    "GOLD",
    "HSI",
-   "IRON_ORE",
    "ITA",
    "JETS",
-   "JET_FUEL_PROXY",
    "KR10Y",
-   "LITHIUM_ETF",
    "LRCX",
    "METALS_ETF",
    "MOVE",
@@ -131,18 +91,14 @@
    "NDX",
    "NICKEL_PROXY",
    "NVDA",
-   "PLATINUM",
    "SCFI",
-   "SILVER",
    "SMH",
    "SOX",
    "SOYBEAN",
    "SPX",
-   "STEEL_ETF",
    "SUGAR",
    "TEL",
    "TSM",
-   "URANIUM_ETF",
    "US10Y",
    "US2Y",
    "USDCNH",
@@ -218,6 +174,34 @@
     "source": "fred:T5YIE",
     "market": "FRED"
    },
+   "CHINEXT": {
+    "status": "STALE",
+    "last_bar": "2026-12-09T01:30:00+00:00",
+    "behind": 1,
+    "source": "yahoo:159915.SZ",
+    "market": "CN"
+   },
+   "COPPER": {
+    "status": "OK",
+    "last_bar": "2026-12-10T05:00:00+00:00",
+    "behind": 0,
+    "source": "yahoo:HG=F",
+    "market": "US"
+   },
+   "CSI300_ETF": {
+    "status": "STALE",
+    "last_bar": "2026-12-09T01:30:00+00:00",
+    "behind": 1,
+    "source": "yahoo:510300.SS",
+    "market": "CN"
+   },
+   "DXY": {
+    "status": "OK",
+    "last_bar": "2026-12-10T05:00:00+00:00",
+    "behind": 0,
+    "source": "yahoo:DX-Y.NYB",
+    "market": "US"
+   },
    "EURUSD": {
     "status": "OK",
     "last_bar": "2026-12-09T00:00:00+00:00",
@@ -225,11 +209,53 @@
     "source": "yahoo:EURUSD=X",
     "market": "FX"
    },
+   "GOLD": {
+    "status": "OK",
+    "last_bar": "2026-12-10T05:00:00+00:00",
+    "behind": 0,
+    "source": "yahoo:GC=F",
+    "market": "US"
+   },
+   "HANGSENG": {
+    "status": "OK",
+    "last_bar": "2026-12-10T01:30:00+00:00",
+    "behind": 0,
+    "source": "yahoo:^HSI",
+    "market": "HK"
+   },
+   "HSCEI": {
+    "status": "OK",
+    "last_bar": "2026-12-10T01:30:00+00:00",
+    "behind": 0,
+    "source": "yahoo:^HSCE",
+    "market": "HK"
+   },
+   "HSTECH": {
+    "status": "STALE",
+    "last_bar": "2026-12-09T01:30:00+00:00",
+    "behind": 1,
+    "source": "yahoo:3033.HK",
+    "market": "HK"
+   },
+   "ITA": {
+    "status": "OK",
+    "last_bar": "2026-12-10T14:30:00+00:00",
+    "behind": 0,
+    "source": "yahoo:ITA",
+    "market": "US"
+   },
+   "JETS": {
+    "status": "OK",
+    "last_bar": "2026-12-10T14:30:00+00:00",
+    "behind": 0,
+    "source": "yahoo:JETS",
+    "market": "US"
+   },
    "KOSDAQ": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:코스닥",
+    "source": "yahoo:^KQ11",
     "market": "KR"
    },
    "KOSPI": {
@@ -238,6 +264,69 @@
     "behind": 0,
     "source": "yahoo:^KS11",
     "market": "KR"
+   },
+   "MOVE": {
+    "status": "OK",
+    "last_bar": "2026-12-10T14:30:00+00:00",
+    "behind": 0,
+    "source": "yahoo:^MOVE",
+    "market": "US"
+   },
+   "NDX": {
+    "status": "OK",
+    "last_bar": "2026-12-10T14:30:00+00:00",
+    "behind": 0,
+    "source": "yahoo:^NDX",
+    "market": "US"
+   },
+   "NIKKEI": {
+    "status": "OK",
+    "last_bar": "2026-12-10T00:00:00+00:00",
+    "behind": 0,
+    "source": "yahoo:^N225",
+    "market": "JP"
+   },
+   "RUT": {
+    "status": "OK",
+    "last_bar": "2026-12-10T14:30:00+00:00",
+    "behind": 0,
+    "source": "yahoo:^RUT",
+    "market": "US"
+   },
+   "SHCOMP": {
+    "status": "OK",
+    "last_bar": "2026-12-10T01:30:00+00:00",
+    "behind": 0,
+    "source": "yahoo:000001.SS",
+    "market": "CN"
+   },
+   "SOXX": {
+    "status": "OK",
+    "last_bar": "2026-12-10T14:30:00+00:00",
+    "behind": 0,
+    "source": "yahoo:SOXX",
+    "market": "US"
+   },
+   "SPX": {
+    "status": "OK",
+    "last_bar": "2026-12-10T14:30:00+00:00",
+    "behind": 0,
+    "source": "yahoo:^GSPC",
+    "market": "US"
+   },
+   "SX5E": {
+    "status": "OK",
+    "last_bar": "2026-12-10T08:00:00+00:00",
+    "behind": 0,
+    "source": "yahoo:^STOXX50E",
+    "market": "EU"
+   },
+   "SZCOMP": {
+    "status": "OK",
+    "last_bar": "2026-12-10T01:30:00+00:00",
+    "behind": 0,
+    "source": "yahoo:399001.SZ",
+    "market": "CN"
    },
    "TIPS10Y": {
     "status": "OK",
@@ -311,10 +400,52 @@
    },
    "VIX": {
     "status": "OK",
-    "last_bar": "2026-12-09T00:00:00+00:00",
+    "last_bar": "2026-12-10T08:00:00+00:00",
     "behind": 0,
-    "source": "fred:VIXCLS",
-    "market": "FRED"
+    "source": "yahoo:^VIX",
+    "market": "US"
+   },
+   "XLE": {
+    "status": "OK",
+    "last_bar": "2026-12-10T14:30:00+00:00",
+    "behind": 0,
+    "source": "yahoo:XLE",
+    "market": "US"
+   },
+   "XLF": {
+    "status": "OK",
+    "last_bar": "2026-12-10T14:30:00+00:00",
+    "behind": 0,
+    "source": "yahoo:XLF",
+    "market": "US"
+   },
+   "XLK": {
+    "status": "OK",
+    "last_bar": "2026-12-10T14:30:00+00:00",
+    "behind": 0,
+    "source": "yahoo:XLK",
+    "market": "US"
+   },
+   "XLU": {
+    "status": "OK",
+    "last_bar": "2026-12-10T14:30:00+00:00",
+    "behind": 0,
+    "source": "yahoo:XLU",
+    "market": "US"
+   },
+   "XLY": {
+    "status": "OK",
+    "last_bar": "2026-12-10T14:30:00+00:00",
+    "behind": 0,
+    "source": "yahoo:XLY",
+    "market": "US"
+   },
+   "CYC_DEF": {
+    "status": "OK",
+    "last_bar": "2026-12-10T14:30:00+00:00",
+    "behind": 0,
+    "source": "derived:ratio(XLY,XLU)",
+    "market": "DERIVED"
    },
    "CURVE_2S10S": {
     "status": "OK",
@@ -323,87 +454,21 @@
     "source": "derived:spread(US10Y,US2Y)",
     "market": "DERIVED"
    },
+   "COPPER_GOLD": {
+    "status": "OK",
+    "last_bar": "2026-12-10T05:00:00+00:00",
+    "behind": 0,
+    "source": "derived:ratio(COPPER,GOLD)",
+    "market": "DERIVED"
+   },
+   "VIX_RV_SPX": {
+    "status": "OK",
+    "last_bar": "2026-12-09T14:30:00+00:00",
+    "behind": 0,
+    "source": "derived:vol_premium(VIX,SPX)",
+    "market": "DERIVED"
+   },
    "KOSPI200": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "SPX": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "NDX": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "RUT": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "HSCEI": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "HANGSENG": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "HSTECH": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "SHCOMP": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "SZCOMP": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "CSI300_ETF": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "CHINEXT": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "NIKKEI": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "SX5E": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "XLK": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "XLE": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "XLF": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "XLU": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "XLY": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "SOXX": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "ITA": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "JETS": {
     "status": "MISSING",
     "reason": "받지 못했다"
    },
@@ -419,10 +484,6 @@
     "status": "MISSING",
     "reason": "받지 못했다"
    },
-   "DXY": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
    "WTI": {
     "status": "MISSING",
     "reason": "받지 못했다"
@@ -431,19 +492,7 @@
     "status": "MISSING",
     "reason": "받지 못했다"
    },
-   "GOLD": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "COPPER": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
    "NATGAS": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "MOVE": {
     "status": "MISSING",
     "reason": "받지 못했다"
    },
@@ -479,36 +528,31 @@
     "status": "MISSING",
     "reason": "받지 못했다"
    },
-   "CYC_DEF": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "COPPER_GOLD": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "VIX_RV_SPX": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
    "VKOSPI_RV_KOSPI": {
     "status": "MISSING",
     "reason": "받지 못했다"
    }
   },
   "universe": {
+   "ALUMINUM": {
+    "status": "OK",
+    "last_bar": "2026-12-10T05:00:00+00:00",
+    "behind": 0,
+    "source": "yahoo:ALI=F",
+    "market": "US"
+   },
    "CELLTRION": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:068270",
+    "source": "yahoo:068270.KS",
     "market": "KR"
    },
    "CJ_CJ": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:097950",
+    "source": "yahoo:097950.KS",
     "market": "KR"
    },
    "DDR5_SPOT": {
@@ -519,11 +563,18 @@
     "market": "OTHER",
     "note": "수기 · 자체 주기 계열 — 최신 여부를 여기서 판정하지 않는다(엔진이 자기 규칙으로 본다)"
    },
+   "DIESEL_PROXY": {
+    "status": "OK",
+    "last_bar": "2026-12-10T05:00:00+00:00",
+    "behind": 0,
+    "source": "yahoo:HO=F",
+    "market": "US"
+   },
    "DOOSAN_ENER": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:034020",
+    "source": "yahoo:034020.KS",
     "market": "KR"
    },
    "DRAM_SPOT": {
@@ -542,25 +593,32 @@
     "market": "OTHER",
     "note": "수기 · 자체 주기 계열 — 최신 여부를 여기서 판정하지 않는다(엔진이 자기 규칙으로 본다)"
    },
+   "GASOLINE": {
+    "status": "OK",
+    "last_bar": "2026-12-10T05:00:00+00:00",
+    "behind": 0,
+    "source": "yahoo:RB=F",
+    "market": "US"
+   },
    "HANMI_SEMI": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:042700",
+    "source": "yahoo:042700.KS",
     "market": "KR"
    },
    "HANWHA_AERO": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:012450",
+    "source": "yahoo:012450.KS",
     "market": "KR"
    },
    "HANWHA_OCEAN": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:042660",
+    "source": "yahoo:042660.KS",
     "market": "KR"
    },
    "HBM3E_CONTRACT": {
@@ -583,140 +641,161 @@
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:267260",
+    "source": "yahoo:267260.KS",
     "market": "KR"
    },
    "HD_HHI": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:329180",
+    "source": "yahoo:329180.KS",
     "market": "KR"
    },
    "HMM": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:011200",
+    "source": "yahoo:011200.KS",
     "market": "KR"
    },
    "HYOSUNG_HEAVY": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:298040",
+    "source": "yahoo:298040.KS",
     "market": "KR"
    },
    "HYUNDAI_MOBIS": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:012330",
+    "source": "yahoo:012330.KS",
     "market": "KR"
    },
    "HYUNDAI_MOTOR": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:005380",
+    "source": "yahoo:005380.KS",
     "market": "KR"
    },
    "HYUNDAI_STEEL": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:004020",
+    "source": "yahoo:004020.KS",
     "market": "KR"
+   },
+   "IRON_ORE": {
+    "status": "OK",
+    "last_bar": "2026-12-10T05:00:00+00:00",
+    "behind": 0,
+    "source": "yahoo:TIO=F",
+    "market": "US"
+   },
+   "JET_FUEL_PROXY": {
+    "status": "OK",
+    "last_bar": "2026-12-10T05:00:00+00:00",
+    "behind": 0,
+    "source": "yahoo:HO=F",
+    "market": "US"
    },
    "KAKAO": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:035720",
+    "source": "yahoo:035720.KS",
     "market": "KR"
    },
    "KB": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:105560",
+    "source": "yahoo:105560.KS",
     "market": "KR"
    },
    "KEPCO": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:015760",
+    "source": "yahoo:015760.KS",
     "market": "KR"
    },
    "KIA": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:000270",
+    "source": "yahoo:000270.KS",
     "market": "KR"
    },
    "KOREAN_AIR": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:003490",
+    "source": "yahoo:003490.KS",
     "market": "KR"
    },
    "KOREA_ZINC": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:010130",
+    "source": "yahoo:010130.KS",
     "market": "KR"
    },
    "KOSPI": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:코스피",
+    "source": "yahoo:^KS11",
     "market": "KR"
    },
    "KUMHO_PETRO": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:011780",
+    "source": "yahoo:011780.KS",
     "market": "KR"
    },
    "LGCHEM": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:051910",
+    "source": "yahoo:051910.KS",
     "market": "KR"
    },
    "LG_ENSOL": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:373220",
+    "source": "yahoo:373220.KS",
     "market": "KR"
    },
    "LIG_NEX1": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:079550",
+    "source": "yahoo:079550.KS",
     "market": "KR"
+   },
+   "LITHIUM_ETF": {
+    "status": "OK",
+    "last_bar": "2026-12-10T14:30:00+00:00",
+    "behind": 0,
+    "source": "yahoo:LIT",
+    "market": "US"
    },
    "LOTTE_CHEM": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:011170",
+    "source": "yahoo:011170.KS",
     "market": "KR"
    },
    "LS_ELECTRIC": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:010120",
+    "source": "yahoo:010120.KS",
     "market": "KR"
    },
    "NAND_SPOT": {
@@ -731,120 +810,108 @@
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:035420",
+    "source": "yahoo:035420.KS",
     "market": "KR"
    },
    "PAN_OCEAN": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:028670",
+    "source": "yahoo:028670.KS",
     "market": "KR"
+   },
+   "PLATINUM": {
+    "status": "OK",
+    "last_bar": "2026-12-10T05:00:00+00:00",
+    "behind": 0,
+    "source": "yahoo:PL=F",
+    "market": "US"
    },
    "POSCO": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:005490",
+    "source": "yahoo:005490.KS",
     "market": "KR"
    },
    "SAMSUNG": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:005930",
+    "source": "yahoo:005930.KS",
     "market": "KR"
    },
    "SAMSUNG_BIO": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:207940",
+    "source": "yahoo:207940.KS",
     "market": "KR"
    },
    "SAMSUNG_EM": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:009150",
+    "source": "yahoo:009150.KS",
     "market": "KR"
    },
    "SAMSUNG_SDI": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:006400",
+    "source": "yahoo:006400.KS",
     "market": "KR"
    },
    "SHINHAN": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:055550",
+    "source": "yahoo:055550.KS",
     "market": "KR"
+   },
+   "SILVER": {
+    "status": "OK",
+    "last_bar": "2026-12-10T05:00:00+00:00",
+    "behind": 0,
+    "source": "yahoo:SI=F",
+    "market": "US"
    },
    "SKHYNIX": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:000660",
+    "source": "yahoo:000660.KS",
     "market": "KR"
    },
    "SK_INNOVATION": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:096770",
+    "source": "yahoo:096770.KS",
     "market": "KR"
    },
    "SOIL": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:010950",
+    "source": "yahoo:010950.KS",
     "market": "KR"
    },
-   "GASOLINE": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "DIESEL_PROXY": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "JET_FUEL_PROXY": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "COAL_PROXY": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
+   "STEEL_ETF": {
+    "status": "OK",
+    "last_bar": "2026-12-10T14:30:00+00:00",
+    "behind": 0,
+    "source": "yahoo:SLX",
+    "market": "US"
    },
    "URANIUM_ETF": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
+    "status": "OK",
+    "last_bar": "2026-12-10T14:30:00+00:00",
+    "behind": 0,
+    "source": "yahoo:URA",
+    "market": "US"
    },
-   "ALUMINUM": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "SILVER": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "PLATINUM": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "IRON_ORE": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "STEEL_ETF": {
-    "status": "MISSING",
-    "reason": "받지 못했다"
-   },
-   "LITHIUM_ETF": {
+   "COAL_PROXY": {
     "status": "MISSING",
     "reason": "받지 못했다"
    },
@@ -1042,63 +1109,63 @@
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:034020",
+    "source": "yahoo:034020.KS",
     "market": "KR"
    },
    "HANMI_SEMI": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:042700",
+    "source": "yahoo:042700.KS",
     "market": "KR"
    },
    "HD_ELECTRIC": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:267260",
+    "source": "yahoo:267260.KS",
     "market": "KR"
    },
    "HYOSUNG_HEAVY": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:298040",
+    "source": "yahoo:298040.KS",
     "market": "KR"
    },
    "LS_ELECTRIC": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:010120",
+    "source": "yahoo:010120.KS",
     "market": "KR"
    },
    "NAVER": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:035420",
+    "source": "yahoo:035420.KS",
     "market": "KR"
    },
    "SAMSUNG": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:005930",
+    "source": "yahoo:005930.KS",
     "market": "KR"
    },
    "SAMSUNG_EM": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:009150",
+    "source": "yahoo:009150.KS",
     "market": "KR"
    },
    "SKHYNIX": {
     "status": "OK",
     "last_bar": "2026-12-10T00:00:00+00:00",
     "behind": 0,
-    "source": "krxapi:sto/stk_bydd_trd:000660",
+    "source": "yahoo:000660.KS",
     "market": "KR"
    },
    "NVDA": {

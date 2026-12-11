@@ -24,10 +24,10 @@
   "selection_commentary": null,
   "market_read": "오늘 선택에 따라 공식 레짐이 바뀌었습니다 (Neutral / Mixed → Policy Driven).",
   "factors_today": {
-   "RiskAppetite": 0.12,
-   "Liquidity": -0.44,
+   "RiskAppetite": -1.43,
+   "Liquidity": -0.05,
    "Rates": -1.26,
-   "Inflation": -0.73,
+   "Inflation": -0.86,
    "Credit": 0.44
   },
   "recent_official_vs_candidate": [
@@ -81,43 +81,58 @@
    "why": "장기금리 하락이 듀레이션 자산을 지지한다.",
    "evidence": [
     "US 10Y Yield -9.0bp",
-    "US 30Y Yield -7.0bp",
-    "US 10Y Real Yield (TIPS) -7.0bp"
-   ]
-  },
-  {
-   "driver": "GOLD / REAL RATES",
-   "direction": "down",
-   "strength": -0.74,
-   "why": "실질금리 하락과 금 강세 — 안전자산 수요.",
-   "evidence": [
+    "US 30Y Yield",
     "US 10Y Real Yield (TIPS) -7.0bp"
    ]
   },
   {
    "driver": "CREDIT STRESS",
    "direction": "up",
-   "strength": 0.27,
+   "strength": 0.68,
    "why": "주식 약세가 단순 차익실현이 아니라 금융여건 악화와 동반되고 있다.",
    "evidence": [
     "US HY OAS (5일)",
-    "VIX (5일)"
+    "VIX +26.53%",
+    "S&P 500 -2.91%"
+   ]
+  },
+  {
+   "driver": "EQUITY DIRECTION",
+   "direction": "down",
+   "strength": -0.61,
+   "why": "미국·한국 지수가 같이 밀린다 — 개별 요인이 아니라 베타다.",
+   "evidence": [
+    "S&P 500 -2.91%",
+    "Nasdaq 100 -3.25%",
+    "Russell 2000 -2.99%"
    ]
   },
   {
    "driver": "US DOLLAR",
    "direction": "up",
-   "strength": 0.34,
+   "strength": 0.63,
    "why": "달러 강세 — 글로벌 위험자산과 원화 자산에 역풍.",
    "evidence": [
-    "USD/KRW +0.42%",
-    "USD/JPY +0.25%"
+    "달러 인덱스 +0.97%",
+    "USD/KRW",
+    "USD/JPY"
+   ]
+  },
+  {
+   "driver": "VOLATILITY",
+   "direction": "up",
+   "strength": 0.37,
+   "why": "주식·채권 변동성이 같이 오른다 — 포지션 축소 압력이 자산군을 넘어 번진다.",
+   "evidence": [
+    "VIX +26.53%",
+    "MOVE 채권변동성 (5일)",
+    "VIX − S&P 실현변동성 (5일)"
    ]
   }
  ],
  "market_tone": {
-  "state": "NEUTRAL",
-  "read": "변동성은 긍정적이지만, 뉴스 감성·신용이 아직 완전한 Risk-On 전환을 제한하고 있습니다. 현재는 위험회피로 기우는 초기 단계로, 추가 악화 여부를 확인하는 구간입니다."
+  "state": "RISK_OFF",
+  "read": "위험선호·성장이 시장을 위험회피로 누르고 있고 버티는 신호가 없습니다. 지난주보다 톤이 더 악화돼 위험회피가 깊어지는 단계입니다."
  },
  "us_equity_signals": [],
  "korea_equity_signals": [],
@@ -299,33 +314,33 @@
  ],
  "key_variables": [
   {
-   "label": "US 10Y Yield",
-   "z": -1.6,
-   "change": "-9.0bp"
+   "label": "달러 인덱스",
+   "z": 2.9,
+   "change": "+0.97%"
   },
   {
-   "label": "US 10Y Real Yield (TIPS)",
-   "z": -1.5,
-   "change": "-7.0bp"
+   "label": "Financials",
+   "z": -2.5,
+   "change": "-2.72%"
   },
   {
-   "label": "USD/CNH",
-   "z": 1.5,
-   "change": "+0.12%"
+   "label": "Russell 2000",
+   "z": -2.3,
+   "change": "-2.99%"
   },
   {
-   "label": "US 30Y Yield",
-   "z": -1.4,
-   "change": "-7.0bp"
+   "label": "S&P 500",
+   "z": -2.2,
+   "change": "-2.91%"
   }
  ],
  "cross_asset": [
   {
    "asset": "Equity",
    "instrument": "S&P 500",
-   "z": null,
-   "arrow": "?",
-   "state": "UNAVAILABLE"
+   "z": -2.2,
+   "arrow": "↓↓",
+   "state": "WEAK"
   },
   {
    "asset": "Rates",
@@ -344,16 +359,16 @@
   {
    "asset": "Volatility",
    "instrument": "VIX",
-   "z": 0.6,
-   "arrow": "→",
-   "state": "RISING"
+   "z": 1.9,
+   "arrow": "↑",
+   "state": "SPIKING"
   },
   {
    "asset": "USD",
    "instrument": "달러 인덱스",
-   "z": null,
-   "arrow": "?",
-   "state": "UNAVAILABLE"
+   "z": 2.9,
+   "arrow": "↑↑",
+   "state": "STRONG"
   },
   {
    "asset": "Oil",
@@ -365,34 +380,184 @@
   {
    "asset": "Gold",
    "instrument": "금",
-   "z": null,
-   "arrow": "?",
-   "state": "UNAVAILABLE"
+   "z": -0.8,
+   "arrow": "→",
+   "state": "FALLING"
   }
  ],
  "divergences": [
-  "US 10Y Yield / US 2Y Yield: Rates 관련 뉴스 톤은 +25인데 가격은 -56으로 반대 방향이다. 내러티브와 시장의 판단이 엇갈리고 있다",
-  "US 10Y Breakeven / 브렌트 원유: Inflation 관련 뉴스 톤은 +19인데 가격은 -35로 반대 방향이다. 내러티브와 시장의 판단이 엇갈리고 있다"
+  "US 10Y Yield / Nasdaq 100: US 10Y Yield ↔ Nasdaq 100의 사전 정의 관계는 -75인데 최근 실측 상관은 +45로 부호가 반대다. 이 관계를 전제로 한 영향 경로는 보류해야 한다",
+  "금 / VIX: 금 ↔ VIX의 사전 정의 관계는 +70인데 최근 실측 상관은 -39로 부호가 반대다. 이 관계를 전제로 한 영향 경로는 보류해야 한다"
  ],
  "leadership_themes": [
   {
-   "theme": "Consumer",
-   "role": "",
-   "arrow": "→",
+   "theme": "China",
+   "role": "leader",
+   "arrow": "↑↑",
    "z_1d": 0.5,
-   "rel_1w": -0.3,
+   "rel_1w": 2.1,
+   "breadth": 50.0,
+   "why": "S&P 500 대비 1주 상대수익 +2.1σ — 시장보다 강하다",
+   "quality": "가격이 펀더멘털보다 선행",
+   "risk": "시장 베타 반전",
+   "key_stocks": []
+  },
+  {
+   "theme": "Oil",
+   "role": "leader",
+   "arrow": "↑↑",
+   "z_1d": -1.0,
+   "rel_1w": 1.6,
+   "breadth": 0.0,
+   "why": "S&P 500 대비 1주 상대수익 +1.6σ — 시장보다 강하다",
+   "quality": "breadth 또는 confirmation 부족",
+   "risk": "지정학 · 공급 차질 재점화",
+   "key_stocks": [
+    "S-Oil",
+    "SK이노베이션"
+   ]
+  },
+  {
+   "theme": "Geopolitical Risk",
+   "role": "leader",
+   "arrow": "↑↑",
+   "z_1d": -1.4,
+   "rel_1w": 1.4,
    "breadth": 100.0,
+   "why": "S&P 500 대비 1주 상대수익 +1.4σ — 시장보다 강하다",
+   "quality": "breadth 또는 confirmation 부족",
+   "risk": "시장 베타 반전",
+   "key_stocks": []
+  },
+  {
+   "theme": "Defense",
+   "role": "leader",
+   "arrow": "↑↑",
+   "z_1d": -1.4,
+   "rel_1w": 1.4,
+   "breadth": 100.0,
+   "why": "S&P 500 대비 1주 상대수익 +1.4σ — 시장보다 강하다",
+   "quality": "breadth 또는 confirmation 부족",
+   "risk": "지정학 완화",
+   "key_stocks": [
+    "LIG넥스원",
+    "한화에어로스페이스"
+   ]
+  },
+  {
+   "theme": "Energy",
+   "role": "",
+   "arrow": "↑↑",
+   "z_1d": -1.2,
+   "rel_1w": 1.3,
+   "breadth": 0.0,
    "why": "",
    "quality": null,
    "risk": null,
    "key_stocks": []
+  },
+  {
+   "theme": "Semiconductor",
+   "role": "",
+   "arrow": "↑",
+   "z_1d": -1.2,
+   "rel_1w": 0.6,
+   "breadth": 0.0,
+   "why": "",
+   "quality": null,
+   "risk": null,
+   "key_stocks": []
+  },
+  {
+   "theme": "AI",
+   "role": "",
+   "arrow": "↑",
+   "z_1d": -1.4,
+   "rel_1w": 0.6,
+   "breadth": 0.0,
+   "why": "",
+   "quality": null,
+   "risk": null,
+   "key_stocks": []
+  },
+  {
+   "theme": "Information Technology",
+   "role": "",
+   "arrow": "↑",
+   "z_1d": -1.5,
+   "rel_1w": 0.6,
+   "breadth": 0.0,
+   "why": "",
+   "quality": null,
+   "risk": null,
+   "key_stocks": []
+  },
+  {
+   "theme": "Financials",
+   "role": "",
+   "arrow": "↑",
+   "z_1d": -2.5,
+   "rel_1w": 0.5,
+   "breadth": 0.0,
+   "why": "",
+   "quality": null,
+   "risk": null,
+   "key_stocks": []
+  },
+  {
+   "theme": "Airlines",
+   "role": "",
+   "arrow": "→",
+   "z_1d": -1.4,
+   "rel_1w": 0.4,
+   "breadth": 0.0,
+   "why": "",
+   "quality": null,
+   "risk": null,
+   "key_stocks": []
+  },
+  {
+   "theme": "Consumer",
+   "role": "",
+   "arrow": "→",
+   "z_1d": -1.3,
+   "rel_1w": 0.2,
+   "breadth": 33.0,
+   "why": "",
+   "quality": null,
+   "risk": null,
+   "key_stocks": []
+  },
+  {
+   "theme": "Utilities",
+   "role": "",
+   "arrow": "→",
+   "z_1d": -2.2,
+   "rel_1w": -0.1,
+   "breadth": 0.0,
+   "why": "",
+   "quality": null,
+   "risk": null,
+   "key_stocks": []
+  },
+  {
+   "theme": "Consumer Discretionary",
+   "role": "laggard",
+   "arrow": "→",
+   "z_1d": -1.5,
+   "rel_1w": -0.4,
+   "breadth": 0.0,
+   "why": "S&P 500 대비 1주 상대수익 -0.4σ — 시장보다 약하다",
+   "quality": "breadth 또는 confirmation 부족",
+   "risk": "시장 베타 반전",
+   "key_stocks": []
   }
  ],
  "rates": {
-  "regime": "LONG-END RATE / TERM PREMIUM SHOCK — Inflation Repricing Not Confirmed",
-  "headline": "금리를 움직이는 증거는 기간 프리미엄·공급 쪽이 가장 크다(-55, STRONG) — 위험·유동성 -27 보다 28 앞선다. 물가 리프라이싱은 미확인(+2). 상태: driver 방향(하락)과 10년 금리(-1.6σ)가 같다.",
+  "regime": "GROWTH-LED RATES — Inflation Repricing Not Confirmed",
+  "headline": "금리를 움직이는 증거는 성장 쪽이 가장 크다(-64, STRONG) — 위험·유동성 -60 보다 4 앞선다. 물가 리프라이싱은 미확인(-6). 상태: driver 방향(하락)과 10년 금리(-1.6σ)가 같다.",
   "direction": "FALLING",
-  "primary_driver": "Term Premium / Supply",
+  "primary_driver": "Growth",
   "us10y_level": 4.92,
   "us10y_5d_bp": -15.0,
   "curve_shape": "BULL FLATTENING",
@@ -401,10 +566,10 @@
   "real_yield_direction": "FALLING",
   "breakeven_direction": "FALLING",
   "decomposition_read": "금리 하락은 실질금리 하락이 주도하고 기대인플레이션도 같은 방향.",
-  "inflation_pressure": "물가 상방 압력 우세",
-  "inflation_read": "실제 물가, 임금·서비스(대체 추정), 환율 전가는 상승 압력으로 물가 상방 압력이 우세합니다. 다만 에너지·원자재 데이터가 빠져 있어 물가 재가속을 확정하기에는 근거가 불완전합니다.",
-  "market_read": "장기금리 하락은 기간 프리미엄·공급 쪽 신호와 가장 잘 맞고, 물가 재평가와 Fed 정책 경로 변화 쪽 근거는 약합니다.",
-  "equity_implication": "기간 프리미엄 충격은 실질금리 상승 — 듀레이션·성장주·금에 역풍. 은행은 커브 스티프닝(순이자마진)과 신용 악화가 맞선다. 달러 강세, 원화·코스피엔 역풍."
+  "inflation_pressure": "압력이 엇갈림",
+  "inflation_read": "에너지·원자재는 물가를 낮추는 방향이고 실제 물가, 임금·서비스(대체 추정)은 상승 압력으로 물가 압력의 방향이 엇갈립니다. 다만 임금·서비스는 단일 원데이터가 아니라 대체 지표 조합이라 확인의 무게는 낮습니다.",
+  "market_read": "장기금리 하락은 성장 쪽 신호와 가장 잘 맞고, 물가 재평가와 Fed 정책 경로 변화 쪽 근거는 약합니다.",
+  "equity_implication": "성장 주도 금리 상승은 '좋은 금리' — 주식·경기민감·원화에 순풍, 금·듀레이션에 역풍."
  },
  "recent_releases_and_policy": [
   {
@@ -490,27 +655,27 @@
   }
  ],
  "oil": {
-  "regime": "Geopolitical Premium — UNCONFIRMED",
-  "headline": "지금 유가는 지정학 프리미엄 쪽 증거가 가장 크다(+28, MODERATE) — 거시·유동성 (위험회피) -10 보다 18 앞선다. 상태 미확인: 유가가 평탄하다(–) — 이 driver 의 방향이 가격에 아직 안 찍혔다.",
-  "implication": "긴장 뉴스가 유가에 프리미엄을 얹는 국면 — 뉴스가 가격으로 확인되는지가 전부다.",
+  "regime": "Macro / Liquidity Risk-Off — UNCONFIRMED",
+  "headline": "지금 유가는 거시·유동성 (위험회피) 쪽 증거가 가장 크다(-41, MODERATE) — 수요 (경기) -40 보다 1 앞선다. 상태 미확인: 유가가 평탄하다(–) — 이 driver 의 방향이 가격에 아직 안 찍혔다.",
+  "implication": "유가는 원유 고유 재료가 아니라 위험자산 전반의 매도(유동성 경색)에 끌려간다 — 공급 뉴스보다 신용·변동성 지표가 먼저다.",
   "brent_z": null,
   "wti_z": null
  },
  "ai_theme": {
-  "regime": "UNKNOWN",
-  "subtitle": "UNKNOWN / FUNDAMENTALS WEAK",
+  "regime": "LEADERSHIP NARROWING",
+  "subtitle": "LEADERSHIP NARROWING / FUNDAMENTALS WEAK",
   "status": [
    "Narrative: NEGATIVE",
-   "AI Relative Strength: –",
-   "Price: –",
+   "AI Relative Strength: NEUTRAL",
+   "Price: STRONG",
    "Semiconductor Confirm.: WEAK",
-   "AI Infra: –",
+   "AI Infra: MIXED",
    "Software: –",
    "Breadth: NARROWING",
-   "Macro: –",
+   "Macro: TAILWIND",
    "Fundamental Confirmation: WEAK"
   ],
-  "rel_vs_nasdaq_5d_pp": null,
+  "rel_vs_nasdaq_5d_pp": -0.2,
   "fundamental_confirmation": "WEAK",
   "theme_view_headline": "",
   "theme_view_summary": "",
@@ -522,8 +687,8 @@
    },
    {
     "group": "Memory",
-    "rel_5d": null,
-    "ret_21d": null
+    "rel_5d": -0.2,
+    "ret_21d": 0.2
    },
    {
     "group": "Hyperscalers",
@@ -548,13 +713,13 @@
    {
     "group": "Korea AI Supply Chain",
     "rel_5d": -4.2,
-    "ret_21d": 6.3
+    "ret_21d": 6.5
    }
   ]
  },
  "semiconductor_cycle": {
   "regime": "UPSWING",
-  "composite": 30.6,
+  "composite": 31.2,
   "components": [
    {
     "component": "Memory Pricing",
@@ -586,7 +751,7 @@
    },
    {
     "component": "Equity",
-    "score": -4.0
+    "score": 2.0
    },
    {
     "component": "Supply / Inventory News",
@@ -648,7 +813,7 @@
     "evidence": [
      {
       "component": "Equity",
-      "score": -4.0
+      "score": 2.0
      }
     ],
     "unavailable": []
@@ -657,12 +822,6 @@
   "read": "범용 DRAM 현물이 계약가(Oct-2026 기준)보다 높은 STRONG PREMIUM 구간이고, 프리미엄 방향은 COMPRESSING 이다. 수출은 10월 1~20일 기준 전년 대비 증가가 이어지고 있어 가격 강세가 달러 매출로 넘어가는 신호와 맞는다."
  },
  "news": [
-  {
-   "headline": "[속보] 뉴욕증시, 고물가·긴축 우려에 일제히 약 3% 급락",
-   "tag": "Inflation / Rates",
-   "impact": "Inflation ↑ · Rates ↑",
-   "why": "높은 물가와 긴축 우려에 뉴욕 3대 지수가 일제히 약 3% 급락했다(제목)."
-  },
   {
    "headline": "엔스케일 AI 데이터센터 건설 중단 충격…엔비디아 연중 최저가 근접 [월가 업&다운]",
    "tag": "AI / Semiconductor",
@@ -676,10 +835,10 @@
    "why": "데이터센터 공사 중단 소식에 미국 반도체지수가 4.69% 급락했다(제목)."
   },
   {
-   "headline": "브로드컴, 매출 전망 시장 예상 상회…AI 반도체 약진",
-   "tag": "AI / Semiconductor",
-   "impact": "AI ↑ · Semiconductor ↑",
-   "why": "브로드컴의 매출 가이던스가 시장 예상을 웃돌아 AI 반도체의 강세가 확인됐다(제목)."
+   "headline": "[속보] 뉴욕증시, 고물가·긴축 우려에 일제히 약 3% 급락",
+   "tag": "Inflation / Rates",
+   "impact": "Inflation ↑ · Rates ↑",
+   "why": "높은 물가와 긴축 우려에 뉴욕 3대 지수가 일제히 약 3% 급락했다(제목)."
   },
   {
    "headline": "AI 투자 제동에 고금리까지…다우 1400P 급락 전환 [월가 업&다운]",
@@ -688,57 +847,80 @@
    "why": "AI 투자 제동과 고금리 우려가 겹치며 다우가 1400포인트 급락으로 돌아섰다(제목)."
   },
   {
-   "headline": "Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang’s pay",
+   "headline": "브로드컴, 매출 전망 시장 예상 상회…AI 반도체 약진",
    "tag": "AI / Semiconductor",
-   "impact": "AI ↑ · Semiconductor ↑ · Nvidia ↑",
-   "why": "엔비디아가 늦어졌던 분기보고서를 제출했고 젠슨 황 CEO 의 보수를 깎은 뒤 주가가 올랐다(제목)."
+   "impact": "AI ↑ · Semiconductor ↑",
+   "why": "브로드컴의 매출 가이던스가 시장 예상을 웃돌아 AI 반도체의 강세가 확인됐다(제목)."
   },
   {
-   "headline": "[속보] 코스피 3.10% 오른 5424.35 개장",
-   "tag": "Semiconductor",
-   "impact": "Semiconductor ↑",
-   "why": "코스피가 3.10% 오른 5424.35에 개장했다(제목)."
+   "headline": "Nvidia flags probes, lawsuits, possible export penalties in delayed filing",
+   "tag": "AI / Semiconductor",
+   "impact": "AI ↓ · Semiconductor ↓ · Nvidia ↓",
+   "why": "엔비디아가 늦게 낸 보고서에서 조사 · 소송과 수출 관련 제재 가능성을 밝혔다(제목)."
   },
   {
-   "headline": "한숨 돌린 개미들…삼성전자 4%·SK하이닉스 6% 동반 급등",
+   "headline": "'반도체 고점론' 반영하는 증권가...삼전닉스 내후년 실적 전망치 낮췄다",
    "tag": "Semiconductor",
-   "impact": "Semiconductor ↑ · 삼성전자 ↑ · SK하이닉스 ↑",
-   "why": "삼성전자가 4%, SK하이닉스가 6% 함께 급등했다(제목)."
+   "impact": "Semiconductor ↓ · 삼성전자 ↓ · SK하이닉스 ↓",
+   "why": "증권가가 반도체 고점론을 반영해 삼성전자 · SK하이닉스의 내후년 실적 추정치를 낮췄다(제목)."
+  },
+  {
+   "headline": "MS 주가 반년 만에 최대 낙폭…'알짜' 클라우드에 EU 규제",
+   "tag": "AI",
+   "impact": "AI ↓",
+   "why": "EU 의 클라우드 규제로 MS 주가가 반년 만에 가장 크게 내렸다(제목)."
   }
  ],
  "sector_names": [
+  "AI",
+  "Airlines",
   "Banks",
+  "China",
   "Consumer",
+  "Consumer Discretionary",
+  "Defense",
   "Duration (장기채)",
   "Energy",
+  "Financials",
+  "Geopolitical Risk",
   "Gold",
   "Growth / Tech",
   "Hyperscalers",
+  "Information Technology",
   "KOSPI",
   "KRW",
   "Korea AI Supply Chain",
   "Memory",
   "Networking / Infrastructure",
+  "Oil",
   "Power / Data Center",
+  "Semiconductor",
   "Semiconductors / Compute",
   "Software / Application",
-  "USD"
+  "USD",
+  "Utilities"
  ],
  "leadership_names": [
+  "AI",
+  "Airlines",
   "Auto",
   "Banks",
   "Battery",
   "Chemicals",
+  "China",
   "Consumer",
+  "Consumer Discretionary",
   "Defense",
   "Duration (장기채)",
   "Electrical",
   "Energy",
   "Financials",
+  "Geopolitical Risk",
   "Gold",
   "Growth / Tech",
   "Healthcare",
   "Hyperscalers",
+  "Information Technology",
   "Internet",
   "KOSPI",
   "KRW",
@@ -746,6 +928,7 @@
   "Memory",
   "Metals",
   "Networking / Infrastructure",
+  "Oil",
   "Power / Data Center",
   "Semiconductor",
   "Semiconductors / Compute",
@@ -763,7 +946,8 @@
  "displayed_elsewhere": {
   "numbers": [
    4.92,
-   30.6
+   -0.2,
+   31.2
   ],
   "note": "다른 칸에 이미 보이는 숫자 — 다시 나열하지 않는다"
  }

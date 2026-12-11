@@ -2,10 +2,16 @@
  "day": "2026-12-11",
  "cutoff": "2026-12-11T07:30:00+09:00",
  "origin": "partial_snapshot",
- "input_drop": {},
+ "input_drop": {
+  "base": [
+   "CHINEXT",
+   "CSI300_ETF",
+   "HSTECH"
+  ]
+ },
  "series": {
-  "base": 17,
-  "universe": 43,
+  "base": 41,
+  "universe": 53,
   "basket": 9
  },
  "news": {
@@ -15,14 +21,14 @@
  },
  "market": {
   "state": "POLICY_DRIVEN",
-  "confidence": 83.0,
-  "coverage": "17/60",
-  "thermo": -8
+  "confidence": 41.2,
+  "coverage": "41/60",
+  "thermo": -37
  },
  "regime_select": null,
  "ai": {
-  "regime": "UNKNOWN",
-  "sentiment": 47,
+  "regime": "LEADERSHIP NARROWING",
+  "sentiment": 46,
   "theme_view": [
    "none",
    "unavailable",
@@ -30,7 +36,7 @@
   ]
  },
  "rates": {
-  "regime": "LONG-END RATE / TERM PREMIUM SHOCK — Inflation Repricing Not Confirmed",
+  "regime": "GROWTH-LED RATES — Inflation Repricing Not Confirmed",
   "market_read": [
    "rule",
    "none",
@@ -43,7 +49,7 @@
   ]
  },
  "oil": {
-  "regime": "Geopolitical Premium — UNCONFIRMED"
+  "regime": "Macro / Liquidity Risk-Off — UNCONFIRMED"
  },
  "cockpit": {
   "now": "POLICY DRIVEN"
@@ -55,7 +61,7 @@
  ],
  "semiconductor_cycle": {
   "regime": "UPSWING",
-  "composite": 30.6,
+  "composite": 31.2,
   "market_read": "rule/none"
  },
  "vintage": {
