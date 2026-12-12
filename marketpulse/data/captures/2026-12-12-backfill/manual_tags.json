@@ -1,0 +1,509 @@
+{
+ "note": "수기 태깅(extractor=manual) — 이 세션의 Claude 가 cutoff(12/12 07:30 KST) 이전 발행 기사만 태깅했다. API 호출 아님. 창: 12/11 07:30 ~ 12/12 07:30 KST. RSS(12/12 수집분)를 썼다. 본문이 없는 기사는 제목만으로 태깅하고 이유 끝에 (제목) 을 붙였다.",
+ "tags": {
+  "31874bd8f995e207": {
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -35,
+    "ai": -30
+   },
+   "theme_direction": {
+    "semiconductor": "down",
+    "ai": "down"
+   },
+   "sentiment": -40,
+   "impact": 65,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "미국 증시 급락 여파로 코스피가 3.95% 내린 채 출발했다(제목)."
+  },
+  "10ffa13787e2fbf6": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -40
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": -45,
+   "impact": 65,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "코스피가 4%대 급락해 5100선으로 밀렸고 삼성전자 · SK하이닉스가 5~6%대 내렸다(제목)."
+  },
+  "a593caafbf23883b": {
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "ai": -30,
+    "semiconductor": -30
+   },
+   "theme_direction": {
+    "ai": "down",
+    "semiconductor": "down"
+   },
+   "sentiment": -35,
+   "impact": 55,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "엔비디아 관련 우려가 현실화하며 AI 관련 종목이 줄줄이 내렸다(제목)."
+  },
+  "52c4ed5d0cde32ce": {
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "ai": -35,
+    "semiconductor": -35
+   },
+   "theme_direction": {
+    "ai": "down",
+    "semiconductor": "down"
+   },
+   "sentiment": -45,
+   "impact": 70,
+   "novelty": 50,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "엔스케일 리스크에 코스피가 4% 내리며 프로그램 거래 제한 장치가 발동했다(제목)."
+  },
+  "df2fe0497069fc3a": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 15
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 5,
+   "impact": 35,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "이미 알려진 악재라며 일부 고수익 개인 투자자가 반도체 대형주 · 장비주를 사들였다(제목)."
+  },
+  "d8365df37e71a2fa": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -30
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": -35,
+   "impact": 55,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "외국인이 오전에만 코스피에서 1.6조원어치를 팔았고 로봇주는 강했다(제목)."
+  },
+  "0d05a59eecbae29e": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -25
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": -30,
+   "impact": 55,
+   "novelty": 45,
+   "horizon": "medium",
+   "event_type": "flow",
+   "reason": "외국인이 한국 증시에서 누적 237조원을 빼 가며 이탈이 역대급이라는 집계가 나왔다(제목)."
+  },
+  "cb495624d90cccbd": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -30
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": -40,
+   "impact": 60,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "개인이 1.9조원어치를 사들였지만 코스피가 5100선 아래로 밀렸다(제목)."
+  },
+  "c661d3839c8ec30c": {
+   "themes": [
+    "inflation",
+    "rates",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "inflation": 20,
+    "rates": 30,
+    "ai": -30
+   },
+   "theme_direction": {
+    "inflation": "up",
+    "rates": "up",
+    "ai": "down"
+   },
+   "sentiment": -50,
+   "impact": 75,
+   "novelty": 50,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "고물가에 따른 추가 금리 인상 우려와 AI 인프라 투자 불안이 겹쳐 뉴욕 3대 지수가 약 3% 급락했다."
+  },
+  "28d49938b8c22eaf": {
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -45,
+    "ai": -35
+   },
+   "theme_direction": {
+    "semiconductor": "down",
+    "ai": "down"
+   },
+   "sentiment": -55,
+   "impact": 80,
+   "novelty": 55,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "코스피가 5.36% 급락한 5064.32 로 마감했다(제목)."
+  },
+  "8e64d516d1c08c2d": {
+   "themes": [
+    "energy",
+    "geopolitical_risk"
+   ],
+   "theme_sentiment": {
+    "energy": 30,
+    "geopolitical_risk": 25
+   },
+   "theme_direction": {
+    "energy": "up",
+    "geopolitical_risk": "up"
+   },
+   "sentiment": -15,
+   "impact": 50,
+   "novelty": 50,
+   "horizon": "medium",
+   "event_type": "supply",
+   "reason": "이란 전쟁 장기화로 글로벌 천연가스 공급난이 커지며 관련 레버리지 상품이 급등했다(제목)."
+  },
+  "61ff3e6aeb8bff93": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -35
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": -40,
+   "impact": 65,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "외국인이 3조원어치를 내놓자 코스피와 함께 대만 · 일본 증시도 내렸다(제목)."
+  },
+  "b9c8e55b4be0e657": {
+   "themes": [
+    "ai",
+    "rates"
+   ],
+   "theme_sentiment": {
+    "ai": -30,
+    "rates": 25
+   },
+   "theme_direction": {
+    "ai": "down",
+    "rates": "up"
+   },
+   "sentiment": -35,
+   "impact": 60,
+   "novelty": 45,
+   "horizon": "medium",
+   "event_type": "macro",
+   "reason": "연준 인상 다음 날 뉴욕 증시가 급락했고 고금리가 AI 투자 자금에 부담을 준다는 소식이 잇따랐다."
+  },
+  "617a64ab0bcf41d1": {
+   "themes": [
+    "ai",
+    "rates"
+   ],
+   "theme_sentiment": {
+    "ai": -40,
+    "rates": 20
+   },
+   "theme_direction": {
+    "ai": "down",
+    "rates": "up"
+   },
+   "sentiment": -40,
+   "impact": 70,
+   "novelty": 60,
+   "horizon": "medium",
+   "event_type": "supply",
+   "reason": "자금 조달이 막혀 AI 인프라를 짓지 못하는 신용 경색이 퍼지고 있다는 분석이다(제목)."
+  },
+  "a3f5b5d4bfae5650": {
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "ai": -35,
+    "semiconductor": -40
+   },
+   "theme_direction": {
+    "ai": "down",
+    "semiconductor": "down"
+   },
+   "sentiment": -45,
+   "impact": 70,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "미국 AI 자금난 우려에 코스피가 4%대 급락했고 삼성전자 4% · SK하이닉스 6% 내렸다(제목)."
+  },
+  "bb7a04aad9efed0e": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -30
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": -35,
+   "impact": 60,
+   "novelty": 50,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "12월 초 반도체 수출이 크게 늘었는데도 삼성전자 · SK하이닉스 시가총액이 장중 100조원 넘게 줄며 이달 상승분을 반납했다."
+  },
+  "aa5f2e377cf8c999": {
+   "themes": [
+    "inflation",
+    "rates",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "inflation": 20,
+    "rates": 25,
+    "ai": -25
+   },
+   "theme_direction": {
+    "inflation": "up",
+    "rates": "up",
+    "ai": "down"
+   },
+   "sentiment": -30,
+   "impact": 60,
+   "novelty": 45,
+   "horizon": "medium",
+   "event_type": "macro",
+   "reason": "미국 물가가 잡히지 않으면서 AI 투자 자금 경색 우려가 다시 커졌고, 23일 PCE 가 다음 확인점으로 꼽혔다."
+  },
+  "4dff58adb1c53130": {
+   "themes": [
+    "semiconductor",
+    "energy"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -10,
+    "energy": 15
+   },
+   "theme_direction": {
+    "semiconductor": "down",
+    "energy": "up"
+   },
+   "sentiment": 0,
+   "impact": 35,
+   "novelty": 40,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "KKR 이 한국 증시의 반도체 쏠림을 경계하고 아시아 에너지에서 기회를 본다고 했다."
+  },
+  "074cd7ac6ae26415": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -15
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -25,
+   "impact": 45,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "웰스파고가 S&P500 이 7400선을 넘기 전까지 주식을 파는 흐름이 이어질 것이라고 했다(제목)."
+  },
+  "fd8915883f740179": {
+   "themes": [
+    "oil"
+   ],
+   "theme_sentiment": {
+    "oil": -40
+   },
+   "theme_direction": {
+    "oil": "down"
+   },
+   "sentiment": -10,
+   "impact": 60,
+   "novelty": 50,
+   "horizon": "short",
+   "event_type": "supply",
+   "reason": "수요 둔화와 중동 공급 확대가 겹쳐 국제유가가 6% 급락했다(제목)."
+  },
+  "6aa896a6d69abadf": {
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "ai": -35,
+    "semiconductor": -35
+   },
+   "theme_direction": {
+    "ai": "down",
+    "semiconductor": "down"
+   },
+   "sentiment": -45,
+   "impact": 65,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "AI 투자 불안에 코스피가 5%대 폭락하며 5000선도 위태로워졌다(제목)."
+  },
+  "de3e5135fef80fa1": {
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -40,
+    "ai": -30
+   },
+   "theme_direction": {
+    "semiconductor": "down",
+    "ai": "down"
+   },
+   "sentiment": -40,
+   "impact": 65,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "AI 순환금융 우려에 삼성전자가 5.89% 내렸고 외국인이 반도체를 5주 만에 가장 많이 내다 팔았다."
+  },
+  "81efbc0e70cd92e1": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -40
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -40,
+   "impact": 70,
+   "novelty": 55,
+   "horizon": "medium",
+   "event_type": "supply",
+   "reason": "엔스케일이 자금난으로 앤트로픽용 미국 데이터센터 건설을 멈추는 등 AI 성장의 자금 조달 구조가 흔들린다."
+  },
+  "f81e9087fac8ec6b": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 5
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 0,
+   "impact": 45,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "급락 다음 날 미국 증시는 혼조로 마감했고 다우는 0.32% 내렸다(제목)."
+  },
+  "6a2f1395999ba946": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 15
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 10,
+   "impact": 30,
+   "novelty": 35,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "TD Cowen 이 AI 수요를 근거로 스노우플레이크를 2027년 최선호 소프트웨어주로 꼽았다(제목)."
+  },
+  "bbf21ec39604b082": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 15
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 10,
+   "impact": 40,
+   "novelty": 55,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "OpenAI 가 앤트로픽과의 경쟁 속에 새 모델 GPT-6.3 Astra 를 공개했다(제목)."
+  },
+  "1957ab2dd32c624a": {
+   "themes": [
+    "defense"
+   ],
+   "theme_sentiment": {
+    "defense": 15
+   },
+   "theme_direction": {
+    "defense": "up"
+   },
+   "sentiment": 10,
+   "impact": 30,
+   "novelty": 40,
+   "horizon": "medium",
+   "event_type": "policy",
+   "reason": "미국 전략 상선 수주 길이 열리며 조선주가 올랐다(제목)."
+  }
+ }
+}
