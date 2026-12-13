@@ -1288,5 +1288,5 @@ bb16287 feat(P0): Market Pulse AI 데이터 계약·MOCK 파이프라인·API·C
 - 세션본은 날짜마다 8종(전환 이유 포함)이고 모두 검증을 통과했다. history 7개 파일은 날짜마다 +1행(기존 변화 0)이고, regime_state/2026-12-10.json · 2026-12-11.json 이 생겼다. 전체 pytest 통과.
 - 배포:
   - 자산 12/11 375,545 B(v3 — PARTIAL 두 번 뒤 확정), 12/12 371,761 B(v2).
-  - build_id 043e1fcacc225fbc.
+  - build_id 043e1fcacc225fbc, 게시 V146. 게시 뒤 latest · manifest · index sha256 이 로컬과 같고, 두 자산을 다시 읽어 sha256 이 같음을 확인했다.
   - prepare 가 10/22 하나에 '화면용 내용이 등록본과 다르다' 고 알렸다. 원인은 파생값 `market_state_history.temperature_second_half` 의 소수점 15번째 자리 차이(부동소수점 계산 순서 — 새 컨테이너)뿐이고, 빌더는 등록본을 그대로 쓴다. 원본 · 자산은 바꾸지 않았다.
