@@ -6149,6 +6149,95 @@
     "merged": []
    },
    "corrections": []
+  },
+  {
+   "snapshot_date": "2026-12-11",
+   "tab_id": "market_regime",
+   "state": "NEUTRAL",
+   "state_label": "Neutral / Mixed",
+   "state_label_ko": "",
+   "state_score": -8.895399637619132,
+   "confidence": 38.0,
+   "component_scores": {
+    "RiskAppetite": 32.395627880709895,
+    "Volatility": 7.992092737209444,
+    "Growth": -24.109350367759784,
+    "Credit": -52.328747085120284,
+    "KoreaFlow": null,
+    "news": -24.50926393052021,
+    "factor:Growth": -0.492,
+    "factor:Inflation": -1.171,
+    "factor:Rates": 0.086,
+    "factor:USD": -0.417,
+    "factor:Liquidity": -0.849,
+    "factor:RiskAppetite": 0.672,
+    "factor:Credit": 1.162,
+    "factor:Volatility": -0.16,
+    "factor:China": -0.229
+   },
+   "key_drivers": [
+    "Energy -3.2σ",
+    "Airlines +3.1σ",
+    "Utilities -2.7σ"
+   ],
+   "data_coverage": 0.7833333333333333,
+   "data_asof": "2026-12-11T22:30:00Z",
+   "missing_components": [
+    "KoreaFlow"
+   ],
+   "history_source": "RECORDED",
+   "calculated_at": "2026-12-13T23:43:40.702987Z",
+   "model_version": "market_regime_v0.1.0",
+   "logic_version": "rules_f647efd0",
+   "is_final": true,
+   "is_locked": true,
+   "is_backfilled": false,
+   "finalization": "daily_close",
+   "summary": "NEUTRAL 38% · 온도 -9",
+   "payload": {
+    "date": "2026-12-11",
+    "as_of": "2026-12-11T22:30:00Z",
+    "label": "NEUTRAL",
+    "secondary_label": null,
+    "confidence": 38.0,
+    "price_temperature": 1.5138432243149207,
+    "news_temperature": -24.50926393052021,
+    "composite": -8.895399637619132,
+    "news_events": 27,
+    "thermo_confidence": 92.39768928451649,
+    "components": {
+     "RiskAppetite": 32.395627880709895,
+     "Volatility": 7.992092737209444,
+     "Growth": -24.109350367759784,
+     "Credit": -52.328747085120284,
+     "KoreaFlow": null,
+     "news": -24.50926393052021
+    },
+    "band": "neutral",
+    "band_label": "중립",
+    "coverage": 0.7833333333333333,
+    "factors": {
+     "Growth": -0.492,
+     "Inflation": -1.171,
+     "Rates": 0.086,
+     "USD": -0.417,
+     "Liquidity": -0.849,
+     "RiskAppetite": 0.672,
+     "Credit": 1.162,
+     "Volatility": -0.16,
+     "China": -0.229
+    },
+    "hypotheses": {},
+    "drivers": [
+     "Energy -3.2σ",
+     "Airlines +3.1σ",
+     "Utilities -2.7σ"
+    ],
+    "market_date": null,
+    "storage_date": null,
+    "merged": []
+   },
+   "corrections": []
   }
  ]
 }
