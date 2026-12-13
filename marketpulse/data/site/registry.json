@@ -573,6 +573,32 @@
     "source_sha256": "dd7e3f2530f8cddc121a2ece7d7623e835eb51125e4f22f8c6862b4cfcbcb93b",
     "registered_at": "2026-12-10T01:09:07Z"
    }
+  ],
+  "2026-12-11": [
+   {
+    "data_version": 3,
+    "asset_id": "1a416496e07fb7a1fc5e63eda69416c7",
+    "url": "/_blob/1a416496e07fb7a1fc5e63eda69416c7",
+    "file_sha256": "66ba460531c73ce9c6b62e93a7b8ef1aae0aae1cdc8be5368d49824baff1a025",
+    "file_bytes": 375545,
+    "text_sha256": "83a4ed2c6cfd978bdbe274cd0f8e3dd98699f1611a92b9f233e96542a6b7a227",
+    "text_bytes": 1672851,
+    "source_sha256": "83a4ed2c6cfd978bdbe274cd0f8e3dd98699f1611a92b9f233e96542a6b7a227",
+    "registered_at": "2026-12-13T23:48:43Z"
+   }
+  ],
+  "2026-12-12": [
+   {
+    "data_version": 2,
+    "asset_id": "283be0c6f6dd5137847e8e4d52af195c",
+    "url": "/_blob/283be0c6f6dd5137847e8e4d52af195c",
+    "file_sha256": "c05558342feffdc1b4756a5ffb57dafb839f6b4b0cb65e6d536b16c1b94ef108",
+    "file_bytes": 371761,
+    "text_sha256": "9b551a1c9953db52f556ce8b42c5c5195c5570d37cb9e0e3bc88fb7f28e59c33",
+    "text_bytes": 1668649,
+    "source_sha256": "9b551a1c9953db52f556ce8b42c5c5195c5570d37cb9e0e3bc88fb7f28e59c33",
+    "registered_at": "2026-12-13T23:48:43Z"
+   }
   ]
  }
 }

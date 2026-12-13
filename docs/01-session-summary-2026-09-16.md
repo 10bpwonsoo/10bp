@@ -1264,3 +1264,29 @@ bb16287 feat(P0): Market Pulse AI 데이터 계약·MOCK 파이프라인·API·C
 - 반도체 사이클: UPSWING 32.0(신뢰도 58).
 - 세션본 7종 검증 통과(공식 regime 이 바뀌지 않아 전환 이유는 없다). history 7개 파일 +1행(기존 변화 0).
 - 배포: 그날 자산 363,185 B, build_id c599e3e2698493bf.
+
+## 2026-12-11 · 12-12 — Daily Snapshot 확정 (12/14 아침에 함께 처리)
+
+- 경과: 12/11(금)·12/12(토) 정기 실행은 Yahoo 429 로 두 날짜 모두 PARTIAL 로만 저장했다.
+  - 12/11: 핵심 93%, universe 52%, basket 17%.
+  - 12/12: 핵심 64%, USDKRW STALE, universe 6%, basket 0%. 이날 Yahoo 회로가 네 번 열렸다.
+  - 사용자 요청("11,12일 업데이트")으로 12/14 08:28 KST 에 다시 받았다.
+- 입력:
+  - `collector run --date 2026-12-12 --retry-stale` 한 번으로 FULL 이 됐다(Yahoo 173개 성공, 429 12회). base 47/60(빠진 13개는 늘 빠지는 KRX 계열), universe 93/101, basket 52/52.
+  - 12/11 은 `collector adopt --date 2026-12-11 --from inputs/2026-12-12` 로 가져와 FULL(핵심 100%)이 됐다. 기준 시각 뒤의 봉은 재구성이 잘랐다.
+  - 컨테이너 교체로 12/11 수집 폴더의 RSS 원본이 없어졌다. 그래서 12/11 PARTIAL 저장 때 남긴 창 안 기사 109건(`captures/2026-12-11-partial/news_live.json`, 원본 그대로)과 12/12 RSS 를 id 로 합쳤다. rss_in_window 는 PARTIAL 때와 같은 109건이다.
+  - 단위 점검은 VIX(11/5, 실제 급등이라 그대로 둠)뿐이었고, 2거래일 넘게 비는 계열은 없다.
+- 12/11(미국 12/10 종가):
+  - CPI 는 예상에 부합했지만 추가 긴축 우려와 AI 데이터센터 공사 중단 소식에 S&P −2.91% · 나스닥100 −3.25% · SOXX −5.02%, 달러는 +0.97% 였다. 한국은 급락 전에 장이 끝나 반도체 반등으로 올랐다.
+  - 선택 RISK_OFF(확신 55, TENTATIVE)로 공식 regime 이 Neutral / Mixed → Liquidity Stress / Risk-Off 로 바뀌었다(전환 이유 작성).
+  - AI MACRO-DRAGGED AI WEAKNESS(센티 26), 금리 GROWTH-LED RATES, 유가 Macro / Liquidity Risk-Off(미확인), 반도체 사이클 UPSWING 30.7(신뢰도 52).
+- 12/12(미국 12/11 종가):
+  - 기술주 · 반도체가 반등하고(나스닥100 +1.28%, SOXX +3.89%) VIX 는 −11.36% 였다. 브렌트는 −6% 로 급락했다. 코스피는 12/11 에 −5.36% 였다.
+  - 선택 NEUTRAL(자격 후보 없음, 확신 38)로 공식 regime 이 Liquidity Stress / Risk-Off → Neutral / Mixed 로 돌아갔다(전환 이유 작성).
+  - AI MACRO-DRAGGED AI WEAKNESS(센티 34), 금리 LONG-END RATE / TERM PREMIUM SHOCK, 유가 Supply CONFIRMED.
+  - 반도체 사이클은 UPSWING 에서 EARLY RECOVERY 24.3 으로 내려왔다. 메모리 3사 한 달 주가가 모두 마이너스가 돼 Equity 가 제약으로 돌아섰다.
+- 세션본은 날짜마다 8종(전환 이유 포함)이고 모두 검증을 통과했다. history 7개 파일은 날짜마다 +1행(기존 변화 0)이고, regime_state/2026-12-10.json · 2026-12-11.json 이 생겼다. 전체 pytest 통과.
+- 배포:
+  - 자산 12/11 375,545 B(v3 — PARTIAL 두 번 뒤 확정), 12/12 371,761 B(v2).
+  - build_id 043e1fcacc225fbc.
+  - prepare 가 10/22 하나에 '화면용 내용이 등록본과 다르다' 고 알렸다. 원인은 파생값 `market_state_history.temperature_second_half` 의 소수점 15번째 자리 차이(부동소수점 계산 순서 — 새 컨테이너)뿐이고, 빌더는 등록본을 그대로 쓴다. 원본 · 자산은 바꾸지 않았다.
