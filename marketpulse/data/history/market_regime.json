@@ -6057,6 +6057,98 @@
     "merged": []
    },
    "corrections": []
+  },
+  {
+   "snapshot_date": "2026-12-10",
+   "tab_id": "market_regime",
+   "state": "RISK_OFF",
+   "state_label": "Risk-Off",
+   "state_label_ko": "",
+   "state_score": -37.13634797707964,
+   "confidence": 55.0,
+   "component_scores": {
+    "RiskAppetite": -61.303895121891884,
+    "Volatility": -38.02573234153191,
+    "Growth": -42.977653906066685,
+    "Credit": -21.729701757538734,
+    "KoreaFlow": null,
+    "news": -23.26435133314856,
+    "factor:Growth": -0.919,
+    "factor:Inflation": -0.212,
+    "factor:Rates": -1.261,
+    "factor:USD": 2.033,
+    "factor:Liquidity": -0.046,
+    "factor:RiskAppetite": -1.428,
+    "factor:Credit": 0.442,
+    "factor:Volatility": 0.801,
+    "factor:China": -0.391
+   },
+   "key_drivers": [
+    "달러 인덱스 +2.9σ",
+    "Financials -2.5σ",
+    "천연가스 +2.4σ"
+   ],
+   "data_coverage": 0.7833333333333333,
+   "data_asof": "2026-12-10T22:30:00Z",
+   "missing_components": [
+    "KoreaFlow"
+   ],
+   "history_source": "RECORDED",
+   "calculated_at": "2026-12-13T23:40:53.066887Z",
+   "model_version": "market_regime_v0.1.0",
+   "logic_version": "rules_f647efd0",
+   "is_final": true,
+   "is_locked": true,
+   "is_backfilled": false,
+   "finalization": "daily_close",
+   "summary": "RISK_OFF 55% · 온도 -37",
+   "payload": {
+    "date": "2026-12-10",
+    "as_of": "2026-12-10T22:30:00Z",
+    "label": "RISK_OFF",
+    "secondary_label": "RISK_OFF",
+    "confidence": 55.0,
+    "price_temperature": -46.38434573970036,
+    "news_temperature": -23.26435133314856,
+    "composite": -37.13634797707964,
+    "news_events": 28,
+    "thermo_confidence": 92.68800055934481,
+    "components": {
+     "RiskAppetite": -61.303895121891884,
+     "Volatility": -38.02573234153191,
+     "Growth": -42.977653906066685,
+     "Credit": -21.729701757538734,
+     "KoreaFlow": null,
+     "news": -23.26435133314856
+    },
+    "band": "cool",
+    "band_label": "냉각",
+    "coverage": 0.7833333333333333,
+    "factors": {
+     "Growth": -0.919,
+     "Inflation": -0.212,
+     "Rates": -1.261,
+     "USD": 2.033,
+     "Liquidity": -0.046,
+     "RiskAppetite": -1.428,
+     "Credit": 0.442,
+     "Volatility": 0.801,
+     "China": -0.391
+    },
+    "hypotheses": {
+     "POLICY_DRIVEN": 0.85,
+     "RISK_OFF": 0.833
+    },
+    "drivers": [
+     "달러 인덱스 +2.9σ",
+     "Financials -2.5σ",
+     "천연가스 +2.4σ"
+    ],
+    "market_date": null,
+    "storage_date": null,
+    "merged": []
+   },
+   "corrections": []
   }
  ]
 }

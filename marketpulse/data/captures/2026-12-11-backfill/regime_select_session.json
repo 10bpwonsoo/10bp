@@ -1,0 +1,19 @@
+{
+ "selected_regime": "RISK_OFF",
+ "regime_confidence": 55,
+ "selection_status": "TENTATIVE",
+ "primary_reason": "위험선호 factor 가 -1.43 으로 RISK-OFF 의 주요 Trigger(-0.8)를 넘었고, 미국 주식이 대형주 · 기술주 · 소형주 모두 크게 밀려 확인됐다.",
+ "alternative_candidates": [
+  {
+   "regime": "POLICY_DRIVEN",
+   "reason": "금리 factor 가 Trigger 를 겨우 넘었지만 그 미국채 관측은 FOMC 당일 것이라 목요일 주식 급락과 같은 날 반응이 아니고, 정책 이벤트에 맞는 업종 rotation 도 부분적이다"
+  }
+ ],
+ "us_equity_confirmation": "CONFIRMED",
+ "korea_equity_confirmation": "CONTRADICTED",
+ "global_equity_confirmation": "MIXED",
+ "persistence_assessment": "직전 Daily Snapshot 의 공식 regime 은 Neutral / Mixed 다. 확인 일수를 두지 않는 규칙이라 오늘 RISK-OFF 를 고르면 공식 regime 은 오늘 바로 Liquidity Stress / Risk-Off 로 바뀐다. 한국은 미국 급락 전에 장이 끝나 그 반응이 다음 장에 나타난다.",
+ "data_coverage": 80,
+ "selection_rationale": "RISK-OFF 는 변동성과 달러 조건을 통과했고 신용은 기준에 조금 못 미친다. POLICY DRIVEN 도 금리 factor 로 Trigger 를 넘었지만 미국채 관측이 하루 앞선 FOMC 당일 것이라 목요일 위험회피와 묶을 수 없고 주식 확인도 부분적이다. 한국이 CONTRADICTED 로 나온 것은 미국 급락 전에 장이 끝나 반도체가 반등했기 때문이라 시차 문제로 본다. 한국 확인이 없고 미국채가 하루 늦은 점을 반영해 확신은 정량값보다 낮게 둔다.",
+ "commentary": "목요일 미국 주식은 소비자물가가 예상에 부합했는데도 추가 긴축 우려와 AI 데이터센터 공사 중단 소식이 겹쳐 3대 지수가 일제히 크게 밀렸다. VIX 와 달러가 함께 뛰어 위험회피가 뚜렷하다. 한국은 급락 전에 장이 끝나 반도체 반등으로 올랐기 때문에, 미국 충격은 다음 장에 반영된다."
+}

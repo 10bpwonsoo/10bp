@@ -1,6 +1,6 @@
 {
  "schema_version": "1",
- "latest": "2026-12-10",
+ "latest": "2026-12-11",
  "dates": [
   "2026-10-12",
   "2026-10-13",
@@ -45,9 +45,23 @@
   "2026-12-05",
   "2026-12-08",
   "2026-12-09",
-  "2026-12-10"
+  "2026-12-10",
+  "2026-12-11"
  ],
  "entries": [
+  {
+   "date": "2026-12-11",
+   "weekday": "Fri",
+   "archive_status": "COMPLETE",
+   "cutoff": "2026-12-11T07:30:00+09:00",
+   "archive_origin": "historical_backfill",
+   "schema_version": "1",
+   "generated_at": "2026-12-13T23:40:53.332321Z",
+   "source_asof": "2026-12-10T22:30:00Z",
+   "data_mode": "DELAYED",
+   "created_by": "historical_backfill",
+   "missing": []
+  },
   {
    "date": "2026-12-10",
    "weekday": "Thu",
