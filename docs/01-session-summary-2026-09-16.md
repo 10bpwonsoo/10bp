@@ -1290,3 +1290,18 @@ bb16287 feat(P0): Market Pulse AI 데이터 계약·MOCK 파이프라인·API·C
   - 자산 12/11 375,545 B(v3 — PARTIAL 두 번 뒤 확정), 12/12 371,761 B(v2).
   - build_id 043e1fcacc225fbc, 게시 V146. 게시 뒤 latest · manifest · index sha256 이 로컬과 같고, 두 자산을 다시 읽어 sha256 이 같음을 확인했다.
   - prepare 가 10/22 하나에 '화면용 내용이 등록본과 다르다' 고 알렸다. 원인은 파생값 `market_state_history.temperature_second_half` 의 소수점 15번째 자리 차이(부동소수점 계산 순서 — 새 컨테이너)뿐이고, 빌더는 등록본을 그대로 쓴다. 원본 · 자산은 바꾸지 않았다.
+
+## 2026-12-15 — Daily Snapshot 확정 (정기 루틴)
+
+- 수집:
+  - 1회째(00:01Z)는 Yahoo 429 가 이어졌고, 중간에 컨테이너가 재시작돼 수집기가 멈췄다. 체크포인트에서 이어 돌렸고 PARTIAL(universe 46%, basket 0%)로 끝났다.
+  - 2회째 `--retry-stale` 는 FULL 이었다(Yahoo 185개 성공, 429 13회). base 41/60, universe 81/101, basket 52/52.
+  - 유가 · 금 · 구리 · 천연가스 등 원자재 선물과 USD/KRW 는 마지막 관측이 12/11 이라 STALE 로 계산에서 빠졌다. 메우지 않았다.
+  - RSS 는 12/15 수집분과 12/12 수집분을 id 로 합쳤다. 창(12/12 07:30 ~ 12/15 07:30 KST) 안 기사는 143건이고, 그중 38건을 태깅했다.
+- 결과(미국 12/14 종가):
+  - 오라클 · 마이크론 실적을 앞둔 AI 불안에 SOXX −3.28%, S&P −1.15%, 나스닥100 −1.37% 였다. 한국은 12/14 에 코스피 +1.32%, 코스닥 +3.71% 였다.
+  - 선택 NEUTRAL(자격 후보 없음, 확신 40)로 공식 regime 은 Neutral / Mixed 그대로다. 전환이 없어 전환 이유는 쓰지 않았다.
+  - 주식 확인은 미국 CONTRADICTED, 한국 CONFIRMED 이다.
+  - AI TRADE MIXED(센티 44), 금리 INFLATION REPRICING(미확인), 유가 Supply(미확인), 반도체 사이클 EARLY RECOVERY 22.9 유지.
+- 세션본 7종은 모두 검증을 통과했다. history 7개 파일은 +1행(기존 변화 0)이고, regime_state/2026-12-14.json 이 생겼다. 전체 pytest 통과.
+- 배포: 자산 12/15 379,369 B(v1), build_id 2fb0f7cc21e9e5f2, 게시 V147. prepare 의 10/22 알림은 12/14 와 같은 부동소수점 차이다.
