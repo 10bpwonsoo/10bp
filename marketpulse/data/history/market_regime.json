@@ -6238,6 +6238,95 @@
     "merged": []
    },
    "corrections": []
+  },
+  {
+   "snapshot_date": "2026-12-14",
+   "tab_id": "market_regime",
+   "state": "NEUTRAL",
+   "state_label": "Neutral / Mixed",
+   "state_label_ko": "",
+   "state_score": -12.768953810652956,
+   "confidence": 40.0,
+   "component_scores": {
+    "RiskAppetite": -25.67630867497041,
+    "Volatility": -14.297180475056823,
+    "Growth": -10.99857493783465,
+    "Credit": -13.545167392276205,
+    "KoreaFlow": null,
+    "news": -4.739010239371883,
+    "factor:Growth": -0.221,
+    "factor:Inflation": -1.72,
+    "factor:Rates": -0.761,
+    "factor:USD": 1.089,
+    "factor:Liquidity": -0.55,
+    "factor:RiskAppetite": -0.525,
+    "factor:Credit": 0.273,
+    "factor:Volatility": 0.288,
+    "factor:China": 0.314
+   },
+   "key_drivers": [
+    "EUR/USD -3.7σ",
+    "US 10Y Breakeven -1.7σ",
+    "US 5Y Breakeven -1.6σ"
+   ],
+   "data_coverage": 0.6833333333333333,
+   "data_asof": "2026-12-14T22:30:00Z",
+   "missing_components": [
+    "KoreaFlow"
+   ],
+   "history_source": "RECORDED",
+   "calculated_at": "2026-12-15T01:02:04.292544Z",
+   "model_version": "market_regime_v0.1.0",
+   "logic_version": "rules_f647efd0",
+   "is_final": true,
+   "is_locked": true,
+   "is_backfilled": false,
+   "finalization": "daily_close",
+   "summary": "NEUTRAL 40% · 온도 -13",
+   "payload": {
+    "date": "2026-12-14",
+    "as_of": "2026-12-14T22:30:00Z",
+    "label": "NEUTRAL",
+    "secondary_label": null,
+    "confidence": 40.0,
+    "price_temperature": -18.12224952484034,
+    "news_temperature": -4.739010239371883,
+    "composite": -12.768953810652956,
+    "news_events": 38,
+    "thermo_confidence": 89.91167607145314,
+    "components": {
+     "RiskAppetite": -25.67630867497041,
+     "Volatility": -14.297180475056823,
+     "Growth": -10.99857493783465,
+     "Credit": -13.545167392276205,
+     "KoreaFlow": null,
+     "news": -4.739010239371883
+    },
+    "band": "neutral",
+    "band_label": "중립",
+    "coverage": 0.6833333333333333,
+    "factors": {
+     "Growth": -0.221,
+     "Inflation": -1.72,
+     "Rates": -0.761,
+     "USD": 1.089,
+     "Liquidity": -0.55,
+     "RiskAppetite": -0.525,
+     "Credit": 0.273,
+     "Volatility": 0.288,
+     "China": 0.314
+    },
+    "hypotheses": {},
+    "drivers": [
+     "EUR/USD -3.7σ",
+     "US 10Y Breakeven -1.7σ",
+     "US 5Y Breakeven -1.6σ"
+    ],
+    "market_date": null,
+    "storage_date": null,
+    "merged": []
+   },
+   "corrections": []
   }
  ]
 }
