@@ -5292,6 +5292,80 @@
     "stress": "MODERATE"
    },
    "corrections": []
+  },
+  {
+   "snapshot_date": "2026-12-15",
+   "tab_id": "ai_regime",
+   "state": "mixed",
+   "state_label": "AI TRADE MIXED",
+   "state_label_ko": "AI 혼조",
+   "state_score": 54.4,
+   "confidence": 54.4,
+   "component_scores": {
+    "basket_z_5d": -0.2,
+    "rel_ndx_5d": 0.42,
+    "rel_ndx_z_5d": 0.44,
+    "breadth_ma20": 38.0,
+    "news_tone": -28.4,
+    "driver:macro_rates": 26.2,
+    "driver:broad_risk_off": -54.4,
+    "driver:semi_cycle": 5.3,
+    "driver:ai_narrative": -54.4,
+    "driver:ai_fundamental_stress": 53.4
+   },
+   "key_drivers": [
+    "Broad Risk-Off -54 UNCONFIRMED",
+    "AI Narrative -54 UNCONFIRMED",
+    "AI-specific Fundamental Stress +53 UNCONFIRMED"
+   ],
+   "data_coverage": 1.0,
+   "data_asof": "2026-12-15T22:30:00Z",
+   "missing_components": [],
+   "history_source": "RECORDED",
+   "calculated_at": "2026-12-16T04:24:38.467502Z",
+   "model_version": "ai_regime_v0.1.0",
+   "logic_version": "rules_5be636bd",
+   "is_final": true,
+   "is_locked": true,
+   "is_backfilled": false,
+   "finalization": "daily_close",
+   "summary": "AI 혼조. AI 바스켓 절대 보합(-0.2σ·5일, 5일 -3.2%) · Nasdaq 100 대비 시장과 같은 걸음(5일 +0.4%p, 상대 z +0.4σ) 가장 큰 driver 는 시장 전반 위험회피(-54, AI 바스켓이 평탄하다(-0.2σ) — 방향이 아직 가격에 안 찍혔다.) breadth 38%(stable). 뉴스×가격 UNCLEAR. AI 고유 스트레스 MODERATE.",
+   "payload": {
+    "leadership": [
+     "compute",
+     "networking",
+     "hyperscalers",
+     "power"
+    ],
+    "lagging": [
+     "equipment",
+     "foundry",
+     "software"
+    ],
+    "leader_1w": "semis_compute",
+    "breadth_trend": "stable",
+    "breadth_ma20": 38.0,
+    "price_confirmation": "FLAT",
+    "fundamental_confirmation": "WEAK",
+    "narrative": "unclear",
+    "ai_vs_market": "inline",
+    "abs_direction": "flat",
+    "dominant": "broad_risk_off",
+    "status_strip": {
+     "narrative": "NEGATIVE",
+     "relative": "NEUTRAL",
+     "price": "FLAT",
+     "semi": "WEAK",
+     "infra": "MIXED",
+     "software": "WEAK",
+     "breadth": "STABLE",
+     "macro": "NEUTRAL",
+     "fundamental": "WEAK"
+    },
+    "subtitle": "AI TRADE MIXED / FUNDAMENTALS WEAK",
+    "stress": "MODERATE"
+   },
+   "corrections": []
   }
  ]
 }

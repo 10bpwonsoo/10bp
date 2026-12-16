@@ -1,0 +1,37 @@
+{
+ "_note": "API 호출 실패(인증) — 같은 컨텍스트(semiconductor_cycle_read_context.json, 12/16 07:30 KST 기준) · 같은 프롬프트 · 같은 검증으로 세션에서 생성. 그 시점 이후 정보는 쓰지 않았다. 화면에는 '세션 생성' 으로 표시된다.",
+ "read": "composite 가 한 주 사이 크게 내려 EARLY RECOVERY 하단 쪽으로 밀렸습니다. 계약가가 오래돼 지지가 절반으로 줄었고, 메모리 대형주 주가가 다시 모두 내리면서 범용 현물 약세와 함께 제약이 커졌습니다. HBM 과 수출, Spot Premium 이 아직 받치지만 NEUTRAL 경계와의 거리는 좁아졌습니다.",
+ "verdict": "계약가 지지 약화와 주가 약세로 초기 회복 하단까지 후퇴",
+ "support": [
+  {
+   "key": "contract",
+   "note": "계약가 오름세지만 오래됨"
+  },
+  {
+   "key": "hbm",
+   "note": "HBM 계약가 앵커 강세"
+  },
+  {
+   "key": "export",
+   "note": "수출 증가 폭 크지만 둔화"
+  },
+  {
+   "key": "spot_premium",
+   "note": "프리미엄 높지만 축소 중"
+  }
+ ],
+ "constraint": [
+  {
+   "key": "memory_pricing",
+   "note": "범용 현물 약세 지속"
+  },
+  {
+   "key": "premium_breadth",
+   "note": "오르는 표준 제품 없음"
+  },
+  {
+   "key": "equity",
+   "note": "메모리 대형주 동반 하락"
+  }
+ ]
+}
