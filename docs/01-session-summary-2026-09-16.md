@@ -1305,3 +1305,19 @@ bb16287 feat(P0): Market Pulse AI 데이터 계약·MOCK 파이프라인·API·C
   - AI TRADE MIXED(센티 44), 금리 INFLATION REPRICING(미확인), 유가 Supply(미확인), 반도체 사이클 EARLY RECOVERY 22.9 유지.
 - 세션본 7종은 모두 검증을 통과했다. history 7개 파일은 +1행(기존 변화 0)이고, regime_state/2026-12-14.json 이 생겼다. 전체 pytest 통과.
 - 배포: 자산 12/15 379,369 B(v1), build_id 2fb0f7cc21e9e5f2, 게시 V147. prepare 의 10/22 알림은 12/14 와 같은 부동소수점 차이다.
+
+## 2026-12-16 — Daily Snapshot (아침 PARTIAL → 사용자 요청으로 확정)
+
+- 아침 정기 실행:
+  - 1회째(00:01~00:24Z)는 Yahoo 429 가 132회 나왔고 회로가 열렸다. 2회째 `--retry-stale`(00:27~00:56Z)는 429 가 72회였다.
+  - base · universe 는 기준을 넘었지만 basket 이 19/52(36%)라 PARTIAL 로 저장했다(c3faae6). 배포는 하지 않았다.
+- 사용자 요청("16일 업데이트해")으로 04:07Z(13:07 KST)에 `--retry-stale` 를 한 번 더 돌렸다:
+  - FULL 이 됐다(429 42회, 회로는 닫힘). base 46/60, universe 93/101, basket 52/52. 아침에 STALE 이던 원자재도 12/15 값으로 들어왔다. STALE 은 니케이 하나다.
+  - 뉴스는 12/15 · 12/16 RSS 를 합쳤다. 창 안 기사 114건 중 32건을 태깅했다.
+- 결과(미국 12/15 종가):
+  - S&P −1.30%, 소형주 −1.34%, 금융 −1.58% 였다. 다우와 나스닥은 올해 상승분을 반납했다. 한국 12/15 코스피는 −2.36%(외국인 순유출)였다.
+  - 선택 NEUTRAL(자격 후보 없음, 확신 40)이고 공식 regime 은 Neutral / Mixed 그대로다. 주식 확인은 미국 CONTRADICTED, 한국 PARTIAL 이다.
+  - AI TRADE MIXED(센티 37), 금리 GROWTH-LED RATES, 유가 Supply CONFIRMED, 반도체 사이클 EARLY RECOVERY 14.0.
+  - 반도체 사이클이 낮아진 이유: 계약가가 STALE 이라 점수를 절반만 반영했고, 메모리 3사 주가가 다시 모두 내렸다.
+- 세션본 7종 검증 통과. history 7개 파일 +1행(기존 변화 0), regime_state/2026-12-15.json 생성, PARTIAL 은 superseded/ 로. 전체 pytest 통과.
+- 배포: 자산 12/16 372,769 B, build_id 409d72df54b01120, 게시 V148.
