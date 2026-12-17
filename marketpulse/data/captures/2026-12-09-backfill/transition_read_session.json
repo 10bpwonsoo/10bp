@@ -1,0 +1,4 @@
+{
+ "_note": "API 호출 실패(인증 401) — 같은 컨텍스트(transition_read_context.json, 12/9 07:30 KST 기준) · 같은 프롬프트 · 같은 검증으로 세션에서 생성. 그 시점 이후 정보는 쓰지 않았다.",
+ "why": "월요일 미국채 금리가 거의 움직이지 않아 금리 factor 가 -1.24 에서 -0.08 로 돌아오면서 Policy-Driven Trigger 아래로 내려왔습니다. 위험선호 factor 는 -0.77 에서 +0.34 로 올랐지만 Risk-On 기준에는 못 미쳐, 자격을 갖춘 후보가 없습니다. 그래서 공식 레짐은 Policy Driven 에서 벗어나 Neutral / Mixed 로 돌아갔습니다."
+}

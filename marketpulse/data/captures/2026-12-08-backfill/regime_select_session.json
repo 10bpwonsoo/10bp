@@ -1,0 +1,14 @@
+{
+ "selected_regime": "POLICY_DRIVEN",
+ "regime_confidence": 40,
+ "selection_status": "LOW_CONFIDENCE",
+ "primary_reason": "금리 factor 가 기준을 근소하게 넘었고 달러 · 변동성 · 물가 보조 조건이 통과했다. 11월 고용 감소 뒤 미국채 금리와 달러가 함께 내려 정책 경로 재평가가 나타났지만, 주식 확인은 부분적이고 성장 둔화와 위험 회피 신호도 섞여 있다.",
+ "alternative_candidates": [],
+ "us_equity_confirmation": "PARTIAL",
+ "korea_equity_confirmation": "PARTIAL",
+ "global_equity_confirmation": "PARTIAL",
+ "persistence_assessment": "직전 Daily Snapshot 의 공식 regime 은 Liquidity Stress / Risk-Off 다. 확인 일수를 두지 않는 규칙이라 오늘 선택한 Policy-Driven 이 곧 공식 regime 이 된다. FOMC 를 하루 앞두고 있어 결정 뒤 바로 바뀔 수 있다.",
+ "data_coverage": 89,
+ "selection_rationale": "자격 후보는 Policy-Driven 하나다(|Rates| 1.24, 기준 1.2). 보조 조건 가운데 달러 · 변동성 · 물가는 통과했고 성장 안정 조건은 통과하지 못했다 — 고용 감소로 성장 factor 도 크게 내려갔기 때문이다. Risk-Off 는 RiskAppetite -0.77 로 기준 -0.8 에 조금 못 미쳐 후보가 아니지만, 미국 주식은 월요일에 반도체와 소형주가 크게 내려 위험 회피 쪽에 가깝다. 금리 재평가에 따른 업종 순환 확인은 미국 · 한국 모두 부분적이다. 금리와 달러가 함께 내린 것은 정책 경로 재평가와 맞지만, 성장 둔화와 위험 회피 신호가 섞여 있고 Trigger 여유도 작아, 확신은 정량값보다 낮게, 상태는 낮은 확신으로 둔다.",
+ "commentary": "미국 11월 고용이 예상과 달리 줄면서 금요일 미국채 금리와 달러가 함께 내려, 다음 날 FOMC 를 앞두고 정책 경로 재평가가 부각됐다. 월요일 미국 주식은 테슬라 · 엔비디아 급락에 반도체와 소형주가 크게 내렸고, 한국은 소폭 약세로 마감했다. 유일한 자격 후보인 정책 주도 환경으로 보지만, 성장 둔화와 위험 회피 신호가 섞여 확신은 낮다."
+}

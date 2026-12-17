@@ -1,0 +1,930 @@
+{
+ "as_of_utc": "2026-12-15 22:30",
+ "data_status": {
+  "stale": [],
+  "missing": [
+   "BRENT",
+   "COPPER",
+   "GOLD",
+   "WTI"
+  ],
+  "timing_note": "미국채 마지막 관측 2026-12-14, 미국 주식 마지막 관측 2026-12-15 — 같은 날 반응으로 묶지 않는다",
+  "note": "STALE = 마지막 관측이 오래됨, MISSING = 계열 없음(0 아님). 변화 단위: level 계열은 bp, 가격 계열은 %."
+ },
+ "rates": {
+  "tenors": [
+   {
+    "id": "US2Y",
+    "label": "US2Y",
+    "status": "OK",
+    "last_obs": "2026-12-14",
+    "level": 4.72,
+    "chg_unit": "bp",
+    "chg_1d": -2.0,
+    "chg_5d": -7.0,
+    "chg_20d": -16.0,
+    "z_1d": -0.3,
+    "z_5d": -0.6
+   },
+   {
+    "id": "US5Y",
+    "label": "US5Y",
+    "status": "OK",
+    "last_obs": "2026-12-14",
+    "level": 4.7,
+    "chg_unit": "bp",
+    "chg_1d": -3.0,
+    "chg_5d": -14.0,
+    "chg_20d": -28.0,
+    "z_1d": -0.4,
+    "z_5d": -1.0
+   },
+   {
+    "id": "US10Y",
+    "label": "US10Y",
+    "status": "OK",
+    "last_obs": "2026-12-14",
+    "level": 4.86,
+    "chg_unit": "bp",
+    "chg_1d": -2.0,
+    "chg_5d": -15.0,
+    "chg_20d": -29.0,
+    "z_1d": -0.3,
+    "z_5d": -1.1
+   },
+   {
+    "id": "US30Y",
+    "label": "US30Y",
+    "status": "OK",
+    "last_obs": "2026-12-14",
+    "level": 5.24,
+    "chg_unit": "bp",
+    "chg_1d": -2.0,
+    "chg_5d": -13.0,
+    "chg_20d": -23.0,
+    "z_1d": -0.4,
+    "z_5d": -1.0
+   }
+  ],
+  "curve": {
+   "2s10s": {
+    "level_bp": 14.0,
+    "last_obs": "2026-12-14",
+    "chg_1d_bp": 0.0,
+    "chg_5d_bp": -8.0
+   },
+   "5s30s": {
+    "level_bp": 54.0,
+    "last_obs": "2026-12-14",
+    "chg_1d_bp": 1.0,
+    "chg_5d_bp": 1.0
+   }
+  },
+  "real_yield": [
+   {
+    "id": "TIPS10Y",
+    "label": "TIPS10Y",
+    "status": "OK",
+    "last_obs": "2026-12-14",
+    "level": 2.78,
+    "chg_unit": "bp",
+    "chg_1d": -1.0,
+    "chg_5d": -11.0,
+    "chg_20d": -13.0,
+    "z_1d": -0.2,
+    "z_5d": -1.0
+   },
+   {
+    "id": "TIPS5Y",
+    "label": "TIPS5Y",
+    "status": "OK",
+    "last_obs": "2026-12-14",
+    "level": 2.63,
+    "chg_unit": "bp",
+    "chg_1d": -1.0,
+    "chg_5d": -10.0,
+    "chg_20d": -5.0,
+    "z_1d": -0.2,
+    "z_5d": -0.9
+   }
+  ],
+  "breakeven": [
+   {
+    "id": "BE10Y",
+    "label": "BE10Y",
+    "status": "OK",
+    "last_obs": "2026-12-14",
+    "level": 2.08,
+    "chg_unit": "bp",
+    "chg_1d": -1.0,
+    "chg_5d": -4.0,
+    "chg_20d": -16.0,
+    "z_1d": -0.2,
+    "z_5d": -0.5
+   },
+   {
+    "id": "BE5Y",
+    "label": "BE5Y",
+    "status": "OK",
+    "last_obs": "2026-12-14",
+    "level": 2.07,
+    "chg_unit": "bp",
+    "chg_1d": -2.0,
+    "chg_5d": -4.0,
+    "chg_20d": -23.0,
+    "z_1d": -0.5,
+    "z_5d": -0.2
+   }
+  ],
+  "term_premium_proxy": {
+   "model_score": -35.0,
+   "status": "CONFIRMED",
+   "note": "엔진 driver 점수(−100 하락 압력 … +100 상승 압력). 기간 프리미엄 직접 추정치가 아니다."
+  },
+  "decomposition": [
+   {
+    "tenor": "10Y",
+    "window_days": 5,
+    "nominal_bp": -15.0,
+    "breakeven_bp": -4.0,
+    "real_measured_bp": -11.0
+   },
+   {
+    "tenor": "5Y",
+    "window_days": 5,
+    "nominal_bp": -14.0,
+    "breakeven_bp": -4.0,
+    "real_measured_bp": -10.0
+   }
+  ]
+ },
+ "regime_model": {
+  "label": "GROWTH-LED RATES — Inflation Repricing Not Confirmed",
+  "headline": "금리를 움직이는 증거는 성장 쪽이 가장 크다(-62, STRONG) — 위험·유동성 -50 보다 13 앞선다. 물가 리프라이싱은 미확인(-8). 상태: driver 방향(하락)과 10년 금리(-1.1σ)가 같다.",
+  "rate_direction": "down",
+  "signal_strength": "STRONG",
+  "inflation_status": "UNCONFIRMED",
+  "curve_shape": "bull_flattening",
+  "curve_lead": "parallel",
+  "drivers": [
+   {
+    "id": "inflation_repricing",
+    "label": "Inflation Repricing",
+    "score": -8.0,
+    "status": "UNCONFIRMED"
+   },
+   {
+    "id": "fed_policy",
+    "label": "Fed Policy",
+    "score": -10.0,
+    "status": "UNCONFIRMED"
+   },
+   {
+    "id": "growth",
+    "label": "Growth",
+    "score": -62.0,
+    "status": "CONFIRMED"
+   },
+   {
+    "id": "term_premium",
+    "label": "Term Premium / Supply",
+    "score": -35.0,
+    "status": "CONFIRMED"
+   },
+   {
+    "id": "risk_liquidity",
+    "label": "Risk / Liquidity",
+    "score": -50.0,
+    "status": "CONFIRMED"
+   }
+  ],
+  "dominant": "growth",
+  "margin_vs_second": 13.0,
+  "confirmations": [
+   {
+    "label": "Breakeven (기대인플레)",
+    "status": "MIXED",
+    "note": "움직임이 작다(|z| < 0.5)"
+   },
+   {
+    "label": "Oil",
+    "status": "MISSING",
+    "note": "결측"
+   },
+   {
+    "label": "Commodities (구리)",
+    "status": "MISSING",
+    "note": "결측"
+   },
+   {
+    "label": "USD",
+    "status": "MIXED",
+    "note": "Growth 과 직접 관련 없는 줄"
+   },
+   {
+    "label": "Rates — 2Y",
+    "status": "NOT_CONFIRMED",
+    "note": "Growth 아래서는 + 여야 하는데 반대다"
+   },
+   {
+    "label": "Rates — 10Y / 30Y",
+    "status": "NOT_CONFIRMED",
+    "note": "Growth 아래서는 + 여야 하는데 반대다"
+   },
+   {
+    "label": "Equities (S&P)",
+    "status": "NOT_CONFIRMED",
+    "note": "Growth 아래서는 + 여야 하는데 반대다"
+   },
+   {
+    "label": "Growth / Tech (Nasdaq)",
+    "status": "NOT_CONFIRMED",
+    "note": "Growth 아래서는 + 여야 하는데 반대다"
+   },
+   {
+    "label": "Banks (XLF)",
+    "status": "NOT_CONFIRMED",
+    "note": "Growth 아래서는 + 여야 하는데 반대다"
+   },
+   {
+    "label": "HY OAS",
+    "status": "NOT_CONFIRMED",
+    "note": "Growth 아래서는 − 여야 하는데 반대다"
+   },
+   {
+    "label": "VIX",
+    "status": "NOT_CONFIRMED",
+    "note": "Growth 아래서는 − 여야 하는데 반대다"
+   },
+   {
+    "label": "Gold",
+    "status": "MISSING",
+    "note": "결측"
+   }
+  ],
+  "divergences": []
+ },
+ "macro": {
+  "releases": [
+   {
+    "name": "US CPI",
+    "period": "2026-11",
+    "date": "2026-12-10",
+    "surprise": "INLINE",
+    "actuals": [
+     {
+      "label": "CPI YoY",
+      "actual": 3.7,
+      "consensus": 3.7,
+      "prior": null,
+      "unit": "%"
+     },
+     {
+      "label": "CPI MoM",
+      "actual": -0.1,
+      "consensus": -0.1,
+      "prior": 0.4,
+      "unit": "%"
+     },
+     {
+      "label": "Core MoM",
+      "actual": 0.2,
+      "consensus": null,
+      "prior": 0.3,
+      "unit": "%"
+     },
+     {
+      "label": "Core YoY",
+      "actual": 2.9,
+      "consensus": 2.9,
+      "prior": null,
+      "unit": "%"
+     }
+    ],
+    "rates_reaction_bp": {
+     "US2Y": 0.0,
+     "US10Y": 1.0,
+     "date": "2026-12-10"
+    }
+   },
+   {
+    "name": "Nonfarm Payrolls",
+    "period": "2026-11",
+    "date": "2026-12-04",
+    "surprise": "MIXED",
+    "actuals": [
+     {
+      "label": "Payrolls",
+      "actual": -6.0,
+      "consensus": 90.0,
+      "prior": null,
+      "unit": "k"
+     },
+     {
+      "label": "Unemployment",
+      "actual": 4.0,
+      "consensus": 4.1,
+      "prior": 4.1,
+      "unit": "%"
+     },
+     {
+      "label": "Avg Hourly Earnings",
+      "actual": 0.2,
+      "consensus": null,
+      "prior": null,
+      "unit": "%"
+     }
+    ],
+    "rates_reaction_bp": {
+     "US2Y": -7.0,
+     "US10Y": -7.0,
+     "date": "2026-12-04"
+    }
+   },
+   {
+    "name": "US PCE",
+    "period": "2026-10",
+    "date": "2026-11-25",
+    "surprise": "HOT",
+    "actuals": [
+     {
+      "label": "PCE YoY",
+      "actual": 3.8,
+      "consensus": 3.8,
+      "prior": null,
+      "unit": "%"
+     },
+     {
+      "label": "PCE MoM",
+      "actual": 0.3,
+      "consensus": 0.3,
+      "prior": null,
+      "unit": "%"
+     },
+     {
+      "label": "Core PCE MoM",
+      "actual": 0.3,
+      "consensus": 0.3,
+      "prior": null,
+      "unit": "%"
+     },
+     {
+      "label": "Core PCE YoY",
+      "actual": 3.3,
+      "consensus": 3.2,
+      "prior": 3.1,
+      "unit": "%"
+     }
+    ],
+    "rates_reaction_bp": {
+     "US2Y": -2.0,
+     "US10Y": -6.0,
+     "date": "2026-11-25"
+    }
+   },
+   {
+    "name": "US CPI",
+    "period": "2026-10",
+    "date": "2026-11-10",
+    "surprise": "HOT",
+    "actuals": [
+     {
+      "label": "CPI MoM",
+      "actual": 0.4,
+      "consensus": 0.3,
+      "prior": 0.6,
+      "unit": "%"
+     },
+     {
+      "label": "Core MoM",
+      "actual": 0.3,
+      "consensus": 0.2,
+      "prior": 0.3,
+      "unit": "%"
+     }
+    ],
+    "rates_reaction_bp": {
+     "US2Y": 17.0,
+     "US10Y": 10.0,
+     "date": "2026-11-10"
+    }
+   },
+   {
+    "name": "Nonfarm Payrolls",
+    "period": "2026-10",
+    "date": "2026-11-06",
+    "surprise": "STRONG",
+    "actuals": [
+     {
+      "label": "Payrolls",
+      "actual": 165.0,
+      "consensus": 59.0,
+      "prior": 60.0,
+      "unit": "k"
+     },
+     {
+      "label": "Unemployment",
+      "actual": 4.1,
+      "consensus": 4.2,
+      "prior": 4.2,
+      "unit": "%"
+     },
+     {
+      "label": "Avg Hourly Earnings",
+      "actual": 0.4,
+      "consensus": 0.3,
+      "prior": null,
+      "unit": "%"
+     }
+    ],
+    "rates_reaction_bp": {
+     "US2Y": 5.0,
+     "US10Y": 2.0,
+     "date": "2026-11-06"
+    }
+   }
+  ],
+  "policy": [
+   {
+    "bank": "FED",
+    "date": "2026-12-09",
+    "decision": "HIKE +25bp",
+    "tone": "HAWKISH",
+    "rate": "4.00–4.25%",
+    "line": "25bp 인상 · 만장일치, 2027년 추가 인상 시사",
+    "next_meeting": "2027-01-27"
+   },
+   {
+    "bank": "ECB",
+    "date": "2026-10-29",
+    "decision": "HOLD",
+    "tone": "NEUTRAL",
+    "rate": "2.50%",
+    "line": "두 차례 인상 뒤 동결 · 인상 논의는 이어짐",
+    "next_meeting": "2026-12-17"
+   },
+   {
+    "bank": "BOJ",
+    "date": "2026-10-30",
+    "decision": "HOLD",
+    "tone": "NEUTRAL",
+    "rate": "1.25%",
+    "line": "동결 · 기조 물가 2% 도달 판단, 인상 쪽 반대 1표",
+    "next_meeting": "2026-12-18"
+   },
+   {
+    "bank": "BOK",
+    "date": "2026-11-26",
+    "decision": "HIKE +25bp",
+    "tone": "HAWKISH",
+    "rate": "3.25%",
+    "line": "석 달 만에 0.25%p 인상 · 5대2 · 추가 인상 여지",
+    "next_meeting": "2027-01-14"
+   }
+  ],
+  "upcoming": [
+   {
+    "date": "2026-12-17",
+    "name": "ECB 통화정책회의",
+    "importance": "MED",
+    "days_ahead": 2
+   },
+   {
+    "date": "2026-12-18",
+    "name": "BOJ 금융정책결정회의",
+    "importance": "MED",
+    "days_ahead": 3
+   },
+   {
+    "date": "2026-12-23",
+    "name": "US PCE (11월) · GDP 3분기 확정치",
+    "importance": "HIGH",
+    "days_ahead": 8
+   },
+   {
+    "date": "2027-01-14",
+    "name": "BOK 금통위",
+    "importance": "MED",
+    "days_ahead": 30
+   },
+   {
+    "date": "2027-01-27",
+    "name": "FOMC",
+    "importance": "HIGH",
+    "days_ahead": 43
+   }
+  ],
+  "missing": [
+   "ECB 표결",
+   "Nonfarm Payrolls Avg Hourly Earnings",
+   "US CPI CPI YoY",
+   "US CPI Core YoY"
+  ]
+ },
+ "cross_asset": [
+  {
+   "id": "SPX",
+   "label": "S&P 500",
+   "status": "OK",
+   "last_obs": "2026-12-15",
+   "level": 6893.46,
+   "chg_unit": "%",
+   "chg_1d": -1.3,
+   "chg_5d": -5.01,
+   "chg_20d": -7.05,
+   "z_1d": -0.9,
+   "z_5d": -1.9
+  },
+  {
+   "id": "NDX",
+   "label": "Nasdaq 100",
+   "status": "OK",
+   "last_obs": "2026-12-15",
+   "level": 25728.48,
+   "chg_unit": "%",
+   "chg_1d": -0.86,
+   "chg_5d": -3.61,
+   "chg_20d": -5.4,
+   "z_1d": -0.3,
+   "z_5d": -0.7
+  },
+  {
+   "id": "SOXX",
+   "label": "Semis (SOXX)",
+   "status": "OK",
+   "last_obs": "2026-12-15",
+   "level": 128.4,
+   "chg_unit": "%",
+   "chg_1d": -0.74,
+   "chg_5d": -1.95,
+   "chg_20d": -9.08,
+   "z_1d": -0.0,
+   "z_5d": 0.0
+  },
+  {
+   "id": "XLF",
+   "label": "Banks/Financials (XLF)",
+   "status": "OK",
+   "last_obs": "2026-12-15",
+   "level": 52.81,
+   "chg_unit": "%",
+   "chg_1d": -1.58,
+   "chg_5d": -6.32,
+   "chg_20d": -9.23,
+   "z_1d": -1.3,
+   "z_5d": -2.6
+  },
+  {
+   "id": "CYC_DEF",
+   "label": "Cyclicals vs Defensives",
+   "status": "OK",
+   "last_obs": "2026-12-15",
+   "level": 2.71,
+   "chg_unit": "%",
+   "chg_1d": -0.92,
+   "chg_5d": 1.22,
+   "chg_20d": 1.32,
+   "z_1d": -0.7,
+   "z_5d": 0.6
+  },
+  {
+   "id": "RUT",
+   "label": "Russell 2000",
+   "status": "OK",
+   "last_obs": "2026-12-15",
+   "level": 2585.55,
+   "chg_unit": "%",
+   "chg_1d": -1.34,
+   "chg_5d": -4.82,
+   "chg_20d": -5.74,
+   "z_1d": -0.9,
+   "z_5d": -1.7
+  },
+  {
+   "id": "DXY",
+   "label": "DXY",
+   "status": "OK",
+   "last_obs": "2026-12-15",
+   "level": 105.81,
+   "chg_unit": "%",
+   "chg_1d": -0.11,
+   "chg_5d": 1.02,
+   "chg_20d": 2.18,
+   "z_1d": -0.6,
+   "z_5d": 1.0
+  },
+  {
+   "id": "USDKRW",
+   "label": "USD/KRW",
+   "status": "OK",
+   "last_obs": "2026-12-14",
+   "level": 1323.32,
+   "chg_unit": "%",
+   "chg_1d": -0.2,
+   "chg_5d": 0.56,
+   "chg_20d": -0.74,
+   "z_1d": -0.2,
+   "z_5d": 0.8
+  },
+  {
+   "id": "USDJPY",
+   "label": "USD/JPY",
+   "status": "OK",
+   "last_obs": "2026-12-14",
+   "level": 161.41,
+   "chg_unit": "%",
+   "chg_1d": -0.09,
+   "chg_5d": 0.42,
+   "chg_20d": 1.02,
+   "z_1d": -0.5,
+   "z_5d": 0.2
+  },
+  {
+   "id": "GOLD",
+   "label": "Gold",
+   "status": "MISSING"
+  },
+  {
+   "id": "BRENT",
+   "label": "Brent",
+   "status": "MISSING"
+  },
+  {
+   "id": "WTI",
+   "label": "WTI",
+   "status": "MISSING"
+  },
+  {
+   "id": "COPPER",
+   "label": "Copper",
+   "status": "MISSING"
+  },
+  {
+   "id": "VIX",
+   "label": "VIX",
+   "status": "OK",
+   "last_obs": "2026-12-15",
+   "level": 25.4,
+   "chg_unit": "%",
+   "chg_1d": 3.21,
+   "chg_5d": 16.35,
+   "chg_20d": -0.24,
+   "z_1d": 0.2,
+   "z_5d": 0.6
+  },
+  {
+   "id": "MOVE",
+   "label": "MOVE",
+   "status": "OK",
+   "last_obs": "2026-12-15",
+   "level": 92.6,
+   "chg_unit": "%",
+   "chg_1d": 0.26,
+   "chg_5d": -0.97,
+   "chg_20d": -8.57,
+   "z_1d": 0.0,
+   "z_5d": -0.2
+  },
+  {
+   "id": "US_HY_OAS",
+   "label": "US HY OAS",
+   "status": "OK",
+   "last_obs": "2026-12-14",
+   "level": 385.0,
+   "chg_unit": "bp",
+   "chg_1d": 5.0,
+   "chg_5d": 22.0,
+   "chg_20d": 51.0,
+   "z_1d": 0.4,
+   "z_5d": 0.7
+  },
+  {
+   "id": "growth_vs_broad",
+   "label": "Growth vs broad (NDX − SPX)",
+   "status": "OK",
+   "chg_unit": "%p",
+   "chg_1d": 0.44,
+   "chg_5d": 1.4
+  }
+ ],
+ "headlines": [
+  {
+   "time_utc": "2026-12-15 19:53",
+   "source": "한국경제 마켓",
+   "title": "뉴욕연은 총재 “AI發 인플레 장기화…내년 추가 금리 인상 필요”",
+   "summary": "뉴욕연은 총재가 AI 발 인플레이션이 길어져 내년 추가 금리 인상이 필요하다고 했다(제목).",
+   "themes": [
+    "rates",
+    "inflation",
+    "ai"
+   ]
+  },
+  {
+   "time_utc": "2026-12-15 09:58",
+   "source": "매일경제 증권",
+   "title": "AI 투자 둔화 우려에…골드만삭스, 내년 美 성장률 2.3%→2.0% 하향",
+   "summary": "골드만삭스가 AI 투자 둔화 우려와 연준 인상 여파를 반영해 내년 미국 성장률 예상치를 2.3%에서 2.0%로 낮췄다.",
+   "themes": [
+    "ai",
+    "rates"
+   ]
+  },
+  {
+   "time_utc": "2026-12-15 11:32",
+   "source": "매일경제 증권",
+   "title": "하이닉스 자사주 매입 약발 끝 … 18일 日 금리인상도 추가 악재",
+   "summary": "하이닉스 자사주 효과가 끝났고 18일 일본 금리 인상이 추가 부담이라는 시황이다. 코스피는 AI 자금 조달 우려와 침체 가능성에 장중 5000선 아래로 내려갔다.",
+   "themes": [
+    "semiconductor",
+    "rates"
+   ]
+  },
+  {
+   "time_utc": "2026-12-15 00:09",
+   "source": "한국경제 마켓",
+   "title": "코스피, 장 초반 5000선 사수 안간힘…AI 불안·금리인상 여파",
+   "summary": "코스피가 AI 불안과 금리 인상 여파로 장 초반 5000선을 지키려 애썼다(제목).",
+   "themes": [
+    "ai",
+    "rates"
+   ]
+  },
+  {
+   "time_utc": "2026-12-15 13:00",
+   "source": "한국경제 마켓",
+   "title": "'악명 높은 침체 신호' 가동 직전…'무서운 경고' 나왔다 [분석+]",
+   "summary": "악명 높은 경기 침체 신호가 켜지기 직전이라는 경고가 나왔다(제목).",
+   "themes": []
+  },
+  {
+   "time_utc": "2026-12-15 00:30",
+   "source": "Investing.com",
+   "title": "Trump signs trade deal with India, says it is worth $500 billion",
+   "summary": "트럼프 대통령이 5000억 달러 규모라는 인도 무역 협정에 서명했다(제목).",
+   "themes": [
+    "consumer"
+   ]
+  },
+  {
+   "time_utc": "2026-12-15 11:18",
+   "source": "매일경제 증권",
+   "title": "한은, 13년 만에 금 사들였다 … 사상 첫 ‘국내산’ 매입, 왜 지금?",
+   "summary": "한국은행이 13년 만에 국내산 실물 금 350kg 을 사들였다.",
+   "themes": [
+    "usd"
+   ]
+  }
+ ],
+ "displayed_elsewhere": {
+  "numbers": [
+   -62.0,
+   -50.0,
+   -35.0,
+   -15.0,
+   -10.0,
+   -8.0,
+   4.86,
+   13.0,
+   62.0
+  ],
+  "note": "화면 상단에 이미 보이는 숫자 — MARKET READ 에서 반복하지 않는다"
+ },
+ "inflation_map": {
+  "signal": "MIXED",
+  "signal_ko": "압력이 엇갈림",
+  "confirmation": "PARTIAL",
+  "confirmation_ko": "부분 확인",
+  "available_components": 4,
+  "total_components": 5,
+  "score_scale": "점수 −100 강한 물가 하락 압력 · 0 중립 · +100 강한 물가 상승 압력 — 결측은 0 이 아니라 계산에서 빠진다",
+  "official_components": 3,
+  "proxy_components": 1,
+  "news_components": 1,
+  "unavailable_components": 1,
+  "components": [
+   {
+    "label": "Realized Inflation",
+    "label_ko": "실제 물가",
+    "state": "PRESSURE",
+    "state_ko": "상승 압력",
+    "score": 25.5,
+    "source_class": "PRIMARY",
+    "source": "BLS / BEA via FRED",
+    "is_original_data": true,
+    "proxy_components": null,
+    "fallback_reason": null,
+    "stale": false,
+    "in_signal": true,
+    "evidence": null,
+    "values": [
+     "CPI 3.73% YoY · 3M 연율 3.7% [PRIMARY]",
+     "Core CPI 2.93% YoY · 3M 연율 3.6% [PRIMARY]",
+     "PCE 3.84% YoY · 3M 연율 4.7% [PRIMARY]",
+     "Core PCE 3.26% YoY · 3M 연율 3.6% [PRIMARY]"
+    ],
+    "comment": null,
+    "missing": null
+   },
+   {
+    "label": "Market-Implied Inflation",
+    "label_ko": "시장 기대인플레이션",
+    "state": "MILD EASING",
+    "state_ko": "약한 하락 압력",
+    "score": -23.7,
+    "source_class": "PRIMARY",
+    "source": "MARKET",
+    "is_original_data": true,
+    "proxy_components": null,
+    "fallback_reason": null,
+    "stale": false,
+    "in_signal": true,
+    "evidence": "5Y BE -0.5σ · 10Y BE -0.5σ",
+    "values": null,
+    "comment": null,
+    "missing": null
+   },
+   {
+    "label": "Energy / Commodity Inputs",
+    "label_ko": "에너지·원자재",
+    "state": "DATA UNAVAILABLE",
+    "state_ko": "데이터 없음",
+    "score": null,
+    "source_class": "UNAVAILABLE",
+    "source": "",
+    "is_original_data": false,
+    "proxy_components": null,
+    "fallback_reason": "데이터 미연결",
+    "stale": false,
+    "in_signal": false,
+    "evidence": null,
+    "values": null,
+    "comment": null,
+    "missing": "데이터 미연결"
+   },
+   {
+    "label": "Wage / Services",
+    "label_ko": "임금·서비스",
+    "state": "STICKY",
+    "state_ko": "끈적한 상승 압력",
+    "score": 36.0,
+    "source_class": "PROXY",
+    "source": "AHE · ECI · Services CPI · Core Services PCE",
+    "is_original_data": false,
+    "proxy_components": [
+     "AHE",
+     "ECI",
+     "Services CPI",
+     "Core Services PCE"
+    ],
+    "fallback_reason": "실제 Wage / Services 단일 원데이터 미연결",
+    "stale": false,
+    "in_signal": true,
+    "evidence": null,
+    "values": [
+     "AHE +0.2% MoM · 3M 연율 3.6% [PRIMARY]",
+     "ECI +0.8% QoQ · 1Q 연율 3.1% [PRIMARY]",
+     "Services CPI +0.3% MoM · 3M 연율 4.3% [PRIMARY]",
+     "Core Services PCE +0.3% MoM · 3M 연율 4.2% [PRIMARY]"
+    ],
+    "comment": "임금·서비스와 전체 물가가 비슷한 속도로 움직임",
+    "missing": null
+   },
+   {
+    "label": "FX Pass-through",
+    "label_ko": "환율 전가",
+    "state": "NEUTRAL",
+    "state_ko": "중립",
+    "score": 9.0,
+    "source_class": "PRIMARY",
+    "source": "MARKET",
+    "is_original_data": true,
+    "proxy_components": null,
+    "fallback_reason": null,
+    "stale": false,
+    "in_signal": true,
+    "evidence": "USD/KRW +0.8σ · DXY +1.0σ",
+    "values": null,
+    "comment": null,
+    "missing": null
+   },
+   {
+    "label": "Inflation News Pulse",
+    "label_ko": "뉴스 흐름",
+    "state": "MILD UPWARD",
+    "state_ko": "약한 상방 서사",
+    "score": 30.0,
+    "source_class": "NEWS",
+    "source": "뉴스 톤(테마)",
+    "is_original_data": false,
+    "proxy_components": null,
+    "fallback_reason": null,
+    "stale": false,
+    "in_signal": false,
+    "evidence": "Inflation commentary ↑ · 기사 1건",
+    "values": null,
+    "comment": "최근 뉴스 흐름은 물가 상방 쪽이지만 공식 CPI/PCE 에서 재가속 확인이 필요",
+    "missing": null
+   }
+  ]
+ }
+}

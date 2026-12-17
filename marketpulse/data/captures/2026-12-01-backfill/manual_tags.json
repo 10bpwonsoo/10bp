@@ -1,0 +1,96 @@
+{
+ "note": "수기 태깅(extractor=manual) — 이 세션의 Claude 가 cutoff(2026-12-01 07:30 KST) 이전 발행 기사만 태깅했다. API 호출 아님. 12/1~12/3 은 예약 실행이 멈춰 당일 RSS 를 받지 못했다 — RSS 는 11/28 · 12/3 에 받은 것을 id 로 합쳐 창에 드는 것만 쓰고, 나머지는 발행 시각(또는 발행일)이 확인된 웹 기사를 extra_news.json 에 넣었다. 날짜만 확인된 기사는 그날 23:59 KST 로 두어 기준 시각 전이 확실한 것만 넣었다.",
+ "tags": {
+  "78c066cb09c5359d": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -25
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": -25,
+   "impact": 45,
+   "novelty": 45,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "삼성전자 주가가 4만원까지 내려갈 수 있다는 전문가 진단이 나왔다(제목)."
+  },
+  "78a13e5b581da029": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 10
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 5,
+   "impact": 40,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "뚜렷한 촉매 없이 나온 기술주 반등을 두고 저가 쇼핑인지, 승부는 다음 주라는 분석(제목)."
+  },
+  "544212329a2b3871": {
+   "themes": [
+    "rates",
+    "inflation"
+   ],
+   "theme_sentiment": {
+    "rates": 25,
+    "inflation": 15
+   },
+   "theme_direction": {
+    "rates": "up",
+    "inflation": "up"
+   },
+   "sentiment": -15,
+   "impact": 45,
+   "novelty": 50,
+   "horizon": "medium",
+   "event_type": "policy",
+   "reason": "ECB 위원들이 물가가 높게 유지되고 있다며 추가 금리 인상 신호를 보냈다(제목)."
+  },
+  "8decdd21a7f37b09": {
+   "themes": [
+    "korea_governance",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "korea_governance": 15,
+    "semiconductor": 10
+   },
+   "theme_direction": {
+    "korea_governance": "up",
+    "semiconductor": "up"
+   },
+   "sentiment": 10,
+   "impact": 40,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "other",
+   "reason": "다음 주 코스피 변수로 증시안정펀드와 젠슨 황 일정이 꼽혔다(제목)."
+  },
+  "a38c75237cda3d73": {
+   "themes": [
+    "consumer"
+   ],
+   "theme_sentiment": {
+    "consumer": 20
+   },
+   "theme_direction": {
+    "consumer": "up"
+   },
+   "sentiment": 15,
+   "impact": 35,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "macro",
+   "reason": "어도비는 미국 블랙프라이데이 온라인 매출이 130억달러를 넘을 것으로 봤다(제목)."
+  }
+ }
+}

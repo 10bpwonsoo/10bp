@@ -1,0 +1,4 @@
+{
+ "_note": "API 호출 실패(인증) — 같은 컨텍스트(transition_read_context.json, 12/12 07:30 KST 기준) · 같은 프롬프트 · 같은 검증으로 세션에서 생성. 그 시점 이후 정보는 쓰지 않았다. 화면에는 '세션 생성' 으로 표시된다.",
+ "why": "금요일 미국 기술주가 반등하면서 위험선호 factor 가 -1.43 에서 +0.67 로 올라 RISK-OFF Trigger 에서 벗어났습니다. 유동성 factor 는 -0.85 로 내려왔지만 Liquidity Stress 기준에는 못 미쳐 자격을 갖춘 후보가 없습니다. 그래서 공식 레짐은 Liquidity Stress / Risk-Off 에서 벗어나 Neutral / Mixed 로 돌아갔습니다."
+}

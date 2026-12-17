@@ -1,0 +1,374 @@
+{
+ "snapshot_date": "2026-12-02",
+ "market_date": "2026-12-01",
+ "cutoff": "2026-12-02T07:30:00+09:00",
+ "transition": {
+  "kind": "entry",
+  "from": "Policy Driven",
+  "to": "Risk-On",
+  "exit_streak": 0,
+  "exit_required": 1,
+  "entry_streak": 1,
+  "entry_required": 1,
+  "support_today": "NA",
+  "support_reasons": [
+   "그날 선택이 곧 공식 regime 이다 — 이탈 · 진입 확인 일수를 두지 않는다(2026-11-20 Daily Snapshot~)"
+  ]
+ },
+ "recent_daily_states": [
+  {
+   "date": "2026-11-25",
+   "candidate": "Geopolitical",
+   "official": "Geopolitical",
+   "support": "NA"
+  },
+  {
+   "date": "2026-11-26",
+   "candidate": "Neutral / Mixed",
+   "official": "Neutral / Mixed",
+   "support": "NA"
+  },
+  {
+   "date": "2026-11-27",
+   "candidate": "Risk-On",
+   "official": "Risk-On",
+   "support": "NA"
+  },
+  {
+   "date": "2026-11-30",
+   "candidate": "Policy Driven",
+   "official": "Policy Driven",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-01",
+   "candidate": "Risk-On",
+   "official": "Risk-On",
+   "support": "NA"
+  }
+ ],
+ "factors_prev_vs_today": {
+  "RiskAppetite": {
+   "prev": 0.75,
+   "today": 0.85
+  },
+  "Liquidity": {
+   "prev": 0.97,
+   "today": 1.08
+  },
+  "Rates": {
+   "prev": 1.4,
+   "today": 0.17
+  },
+  "Inflation": {
+   "prev": 0.2,
+   "today": 0.46
+  },
+  "Credit": {
+   "prev": -1.39,
+   "today": -1.22
+  }
+ },
+ "today_drivers": [
+  {
+   "label": "CREDIT STRESS",
+   "direction": "down",
+   "strength": -0.72,
+   "why": "신용여건 완화가 위험자산을 지지한다.",
+   "evidence": [
+    {
+     "label": "US HY OAS",
+     "z": -1.2,
+     "display": "-8.0bp"
+    },
+    {
+     "label": "VIX",
+     "z": -1.9,
+     "display": "-12.30% (5일)"
+    },
+    {
+     "label": "S&P 500",
+     "z": 1.3,
+     "display": "(5일)"
+    }
+   ]
+  },
+  {
+   "label": "VOLATILITY",
+   "direction": "down",
+   "strength": -0.86,
+   "why": "변동성이 가라앉으며 위험 감수 여력이 회복된다.",
+   "evidence": [
+    {
+     "label": "VIX",
+     "z": -1.9,
+     "display": "-12.30% (5일)"
+    },
+    {
+     "label": "MOVE 채권변동성",
+     "z": -1.4,
+     "display": "(5일)"
+    },
+    {
+     "label": "VIX − S&P 실현변동성",
+     "z": -4.0,
+     "display": "(5일)"
+    }
+   ]
+  },
+  {
+   "label": "EQUITY DIRECTION",
+   "direction": "up",
+   "strength": 0.66,
+   "why": "지수가 넓게 오른다 — 위험선호가 주식으로 들어온다.",
+   "evidence": [
+    {
+     "label": "S&P 500",
+     "z": 1.3,
+     "display": "(5일)"
+    },
+    {
+     "label": "Nasdaq 100",
+     "z": 1.0,
+     "display": "+1.69% (5일)"
+    },
+    {
+     "label": "Russell 2000",
+     "z": 1.8,
+     "display": "(5일)"
+    },
+    {
+     "label": "KOSPI",
+     "z": 1.3,
+     "display": "(5일)"
+    }
+   ]
+  },
+  {
+   "label": "KOREA",
+   "direction": "up",
+   "strength": 0.73,
+   "why": "국내 지수·원화가 같이 강하다.",
+   "evidence": [
+    {
+     "label": "KOSPI",
+     "z": 1.3,
+     "display": "(5일)"
+    },
+    {
+     "label": "KOSDAQ",
+     "z": 1.8,
+     "display": "(5일)"
+    },
+    {
+     "label": "USD/KRW",
+     "z": -1.4,
+     "display": "-0.90%"
+    }
+   ]
+  },
+  {
+   "label": "OIL",
+   "direction": "up",
+   "strength": 0.64,
+   "why": "유가 상승이 물가 기대와 에너지 주식으로 번진다.",
+   "evidence": [
+    {
+     "label": "브렌트 원유",
+     "z": 0.9,
+     "display": "(5일)"
+    },
+    {
+     "label": "WTI 원유",
+     "z": 1.7,
+     "display": "+4.87%"
+    },
+    {
+     "label": "Energy",
+     "z": 1.4,
+     "display": "+1.40% (5일)"
+    }
+   ]
+  }
+ ],
+ "key_variables": [
+  {
+   "label": "US HY OAS",
+   "z": -1.2,
+   "change": "-8.0bp"
+  },
+  {
+   "label": "VIX",
+   "z": -1.1,
+   "change": "-12.30%"
+  },
+  {
+   "label": "Nasdaq 100",
+   "z": 0.9,
+   "change": "+1.69%"
+  },
+  {
+   "label": "S&P 500",
+   "z": 0.7,
+   "change": ""
+  }
+ ],
+ "cross_asset_z": [
+  {
+   "asset": "Equity",
+   "instrument": "S&P 500",
+   "z": 1.3,
+   "arrow": "↑"
+  },
+  {
+   "asset": "Rates",
+   "instrument": "US 10Y Yield",
+   "z": -0.2,
+   "arrow": "→"
+  },
+  {
+   "asset": "Credit",
+   "instrument": "US HY OAS",
+   "z": -1.2,
+   "arrow": "↓"
+  },
+  {
+   "asset": "Volatility",
+   "instrument": "VIX",
+   "z": -1.9,
+   "arrow": "↓"
+  },
+  {
+   "asset": "USD",
+   "instrument": "달러 인덱스",
+   "z": 0.7,
+   "arrow": "→"
+  },
+  {
+   "asset": "Oil",
+   "instrument": "브렌트 원유",
+   "z": 0.9,
+   "arrow": "↑"
+  },
+  {
+   "asset": "Gold",
+   "instrument": "금",
+   "z": -0.4,
+   "arrow": "→"
+  }
+ ],
+ "equity_broad_risk_on_basis": {
+  "us": {
+   "status": "CONFIRMED",
+   "score": 0.48
+  },
+  "kr": {
+   "status": "CONFIRMED",
+   "score": 0.26
+  }
+ },
+ "selection_today": {
+  "selected": "RISK_ON",
+  "commentary": "화요일 미국 주식은 반도체가 크게 오르며 대형주와 소형주가 함께 올랐고, 변동성은 더 내려가고 신용 스프레드도 좁혀졌다. 한국은 외국인 자금이 들어와 코스피가 올랐고 11월 수출이 반도체 덕에 사상 최대를 기록했다. 위험 선호 환경으로 보지만, Trigger 를 근소하게 넘었고 금리가 다시 오를 조짐이 있어 잠정으로 본다.",
+  "primary_reason": "위험선호 factor 가 기준을 넘었고 변동성 · 신용 조건이 통과했다. 미국에서는 대형주 · 기술주 · 소형주 · 반도체가 함께 올랐고 한국도 코스피가 올라 두 시장의 주식 확인이 모두 이루어졌다."
+ },
+ "events": [
+  {
+   "date": "2026-11-25",
+   "title": "PCE",
+   "result": "HOT"
+  },
+  {
+   "date": "2026-11-10",
+   "title": "CPI",
+   "result": "HOT"
+  },
+  {
+   "date": "2026-11-06",
+   "title": "NFP",
+   "result": "STRONG"
+  },
+  {
+   "date": "2026-10-29",
+   "title": "PCE",
+   "result": "COOL"
+  },
+  {
+   "date": "2026-10-28",
+   "bank": "FED",
+   "decision": "HOLD",
+   "tone": "NEUTRAL"
+  },
+  {
+   "date": "2026-10-29",
+   "bank": "ECB",
+   "decision": "HOLD",
+   "tone": "NEUTRAL"
+  },
+  {
+   "date": "2026-10-30",
+   "bank": "BOJ",
+   "decision": "HOLD",
+   "tone": "NEUTRAL"
+  },
+  {
+   "date": "2026-11-26",
+   "bank": "BOK",
+   "decision": "HIKE",
+   "tone": "HAWKISH"
+  }
+ ],
+ "news": [
+  {
+   "title": "11월 수출 1216억달러 '역대 최대'…반도체 265% 늘어(상보)",
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "sentiment": 50,
+   "summary": "11월 수출이 1216억달러로 월간 최대 — 반도체 수출이 265% 늘어 전체의 절반을 넘었다(산업통상부 잠정치)."
+  },
+  {
+   "title": "\"트럼프, 엔비디아 지분 정부 취득 진지하게 검토\"",
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "sentiment": 20,
+   "summary": "트럼프 행정부가 미국 정부의 엔비디아 지분 취득을 검토한다는 보도 — 아직 엔비디아에 제안하지는 않았다."
+  },
+  {
+   "title": "[마감시황] 코스피, 외국인 1조원대 순매수에 1.2% 상승…코스닥은 하락",
+   "themes": [
+    "semiconductor"
+   ],
+   "sentiment": 30,
+   "summary": "외국인 1조원대 유입에 코스피가 1.2% 오르고 코스닥은 내렸다(마감시황, 제목)."
+  },
+  {
+   "title": "美 국채금리 일제히 상승…10년물 4.98%로 5% 눈앞",
+   "themes": [
+    "rates"
+   ],
+   "sentiment": -25,
+   "summary": "미국 국채금리가 일제히 올라 10년물이 4.98% 로 5% 에 다가섰다(제목)."
+  },
+  {
+   "title": "[속보] 뉴욕증시, 상승⋯나스닥 1.45% ↑",
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "sentiment": 25,
+   "summary": "11/30(현지) 뉴욕증시가 오르고 나스닥이 1.45% 상승(속보, 제목)."
+  },
+  {
+   "title": "\"18년 만에 꺼낸 '증안펀드', 코스피 방파제 될까\"",
+   "themes": [
+    "korea_governance"
+   ],
+   "sentiment": 10,
+   "summary": "18년 만에 가동되는 증시안정펀드가 코스피를 받칠 수 있을지 짚은 기사(제목)."
+  }
+ ]
+}

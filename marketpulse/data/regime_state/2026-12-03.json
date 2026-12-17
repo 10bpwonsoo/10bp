@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-03",
+ "snapshot_date": "2026-12-04",
+ "logic_version": "same_day_v1",
+ "observation": {
+  "candidate": "neutral",
+  "candidate_state": "NEUTRAL",
+  "raw_signal": "NEUTRAL",
+  "factors": {
+   "Growth": -0.283,
+   "Inflation": -0.956,
+   "Rates": 0.135,
+   "USD": 0.387,
+   "Liquidity": 0.097,
+   "RiskAppetite": 0.104,
+   "Credit": -0.542,
+   "Volatility": 0.146,
+   "China": -0.211
+  },
+  "equity_broad": {
+   "us": 0.282,
+   "kr": 0.629
+  }
+ },
+ "state": {
+  "logic_version": "same_day_v1",
+  "snapshot_date": "2026-12-04",
+  "date": "2026-12-03",
+  "official": "neutral",
+  "previous_official": "policy",
+  "candidate": "neutral",
+  "candidate_state": "NEUTRAL",
+  "raw_signal": "NEUTRAL",
+  "support": "NA",
+  "support_reasons": [
+   "그날 선택이 곧 공식 regime 이다 — 이탈 · 진입 확인 일수를 두지 않는다(2026-11-20 Daily Snapshot~)"
+  ],
+  "equity": null,
+  "exit_streak": 1,
+  "exit_required": 1,
+  "exit_confirmed": true,
+  "exited_regime": "policy",
+  "entry_regime": null,
+  "entry_streak": 0,
+  "entry_required": 1,
+  "entry_confirmed": false,
+  "changed": true,
+  "change_kind": "exit",
+  "counted": true
+ },
+ "transition_comment": {
+  "text": "수요일 미국채 금리가 거의 움직이지 않으면서 금리 factor 가 1.90 에서 0.14 로 내려와 Policy-Driven 은 자격을 잃었습니다. 반도체와 한국 증시가 크게 올랐지만 위험선호 factor 는 0.10 에 머물러 Risk-On Trigger 에 멀었고, 다른 환경도 기준에 닿지 않았습니다. 오늘 선택이 NEUTRAL 이 되어 공식 레짐은 Policy Driven 에서 Neutral / Mixed 로 돌아갔습니다.",
+  "source": "session",
+  "generated_at": "2026-12-04T02:09:55.401737+00:00",
+  "reason": "API 호출 실패(LLM 사용 불가) — 같은 컨텍스트·프롬프트·검증으로 세션 생성"
+ },
+ "written_at": "2026-12-04T02:09:55.401782+00:00"
+}

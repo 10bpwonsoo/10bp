@@ -1,0 +1,51 @@
+[
+ {
+  "title": "코스피, 17.61P 내린 5223.94 마감(0.34%↓)",
+  "url": "https://view.asiae.co.kr/article/2026120715340458620",
+  "published_at": "2026-12-07T15:34:04+09:00",
+  "publisher": "아시아경제",
+  "language": "ko",
+  "timestamp_quality": "EXACT",
+  "themes": [
+   "semiconductor"
+  ],
+  "theme_sentiment": {
+   "semiconductor": -15
+  },
+  "theme_direction": {
+   "semiconductor": "down"
+  },
+  "sentiment": -15,
+  "impact": 60,
+  "novelty": 40,
+  "horizon": "short",
+  "event_type": "flow",
+  "reason": "코스피가 장 초반 반등분을 반납하고 0.34% 내린 5223.94 로 마감(아시아경제 · 12/7 15:34)."
+ },
+ {
+  "title": "[뉴욕증시 마감] 테슬라·엔비디아 급락에 일제히 하락…나스닥 1.49%↓",
+  "url": "https://www.ajunews.com/view/20261208071532101",
+  "published_at": "2026-12-08T07:15:32+09:00",
+  "publisher": "아주경제",
+  "language": "ko",
+  "timestamp_quality": "EXACT",
+  "themes": [
+   "ai",
+   "semiconductor"
+  ],
+  "theme_sentiment": {
+   "ai": -30,
+   "semiconductor": -25
+  },
+  "theme_direction": {
+   "ai": "down",
+   "semiconductor": "down"
+  },
+  "sentiment": -35,
+  "impact": 75,
+  "novelty": 55,
+  "horizon": "short",
+  "event_type": "flow",
+  "reason": "12/7(현지) 테슬라 · 엔비디아 급락에 뉴욕증시가 일제히 하락, 나스닥 1.49% 하락(아주경제 · 12/8 07:15)."
+ }
+]

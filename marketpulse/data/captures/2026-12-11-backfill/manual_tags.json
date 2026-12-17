@@ -1,0 +1,520 @@
+{
+ "note": "수기 태깅(extractor=manual) — 이 세션의 Claude 가 cutoff(12/11 07:30 KST) 이전 발행 기사만 태깅했다. API 호출 아님. 창: 12/10 07:30 ~ 12/11 07:30 KST. RSS(12/10 · 12/11 수집분)를 id 로 합쳤다. 본문이 없는 기사는 제목만으로 태깅하고 이유 끝에 (제목) 을 붙였다.",
+ "tags": {
+  "304ad7fb20ffba04": {
+   "themes": [
+    "rates",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "rates": 30,
+    "semiconductor": 25
+   },
+   "theme_direction": {
+    "rates": "up",
+    "semiconductor": "up"
+   },
+   "sentiment": 10,
+   "impact": 50,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "연준이 매파적이었지만 반도체주가 반격에 나섰다(제목)."
+  },
+  "cff198d260b3e832": {
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "ai": 35,
+    "semiconductor": 30
+   },
+   "theme_direction": {
+    "ai": "up",
+    "semiconductor": "up"
+   },
+   "sentiment": 30,
+   "impact": 65,
+   "novelty": 60,
+   "horizon": "medium",
+   "event_type": "earnings",
+   "reason": "브로드컴의 매출 가이던스가 시장 예상을 웃돌아 AI 반도체의 강세가 확인됐다(제목)."
+  },
+  "456373ce0ff14443": {
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "ai": 20,
+    "semiconductor": 15
+   },
+   "theme_direction": {
+    "ai": "up",
+    "semiconductor": "up"
+   },
+   "sentiment": 15,
+   "impact": 60,
+   "novelty": 60,
+   "horizon": "short",
+   "event_type": "other",
+   "reason": "엔비디아가 늦어졌던 분기보고서를 제출했고 젠슨 황 CEO 의 보수를 깎은 뒤 주가가 올랐다(제목)."
+  },
+  "568f88f39c6c2f8d": {
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "ai": -20,
+    "semiconductor": -15
+   },
+   "theme_direction": {
+    "ai": "down",
+    "semiconductor": "down"
+   },
+   "sentiment": -20,
+   "impact": 55,
+   "novelty": 55,
+   "horizon": "medium",
+   "event_type": "regulation",
+   "reason": "엔비디아가 늦게 낸 보고서에서 조사 · 소송과 수출 관련 제재 가능성을 밝혔다(제목)."
+  },
+  "de0b8b2f6b5ec10c": {
+   "themes": [
+    "rates"
+   ],
+   "theme_sentiment": {
+    "rates": 25
+   },
+   "theme_direction": {
+    "rates": "up"
+   },
+   "sentiment": 10,
+   "impact": 55,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "policy",
+   "reason": "연준 인상이 예상 범위 안의 매파적 결정이라 뉴욕증시가 안도했다(제목)."
+  },
+  "de269891c4f2a9a1": {
+   "themes": [
+    "rates",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "rates": 30,
+    "semiconductor": 30
+   },
+   "theme_direction": {
+    "rates": "up",
+    "semiconductor": "up"
+   },
+   "sentiment": 15,
+   "impact": 55,
+   "novelty": 50,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "점도표는 강하게 매파적이었지만 워시 의장 발언에 증시가 상승 전환했고 자사주 매입을 발표한 마이크론이 급등했다(제목)."
+  },
+  "30e838037aaf439a": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 35
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 35,
+   "impact": 60,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "코스피가 3.10% 오른 5424.35에 개장했다(제목)."
+  },
+  "71fe9119e7285765": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 40
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 35,
+   "impact": 60,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "삼성전자가 4%, SK하이닉스가 6% 함께 급등했다(제목)."
+  },
+  "21a9ecc6ba84456e": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -25
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": -20,
+   "impact": 50,
+   "novelty": 50,
+   "horizon": "medium",
+   "event_type": "earnings",
+   "reason": "증권가가 반도체 고점론을 반영해 삼성전자 · SK하이닉스의 내후년 실적 추정치를 낮췄다(제목)."
+  },
+  "1633e01ac2b57630": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 25
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 25,
+   "impact": 55,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "반도체 강세에 코스피가 1%대 올라 5350선에서 마감했다(제목)."
+  },
+  "35b8a9abb3463a8d": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -20
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -20,
+   "impact": 50,
+   "novelty": 55,
+   "horizon": "short",
+   "event_type": "regulation",
+   "reason": "EU 의 클라우드 규제로 MS 주가가 반년 만에 가장 크게 내렸다(제목)."
+  },
+  "1ee986d8844a6f87": {
+   "themes": [
+    "rates",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "rates": 15,
+    "ai": 15
+   },
+   "theme_direction": {
+    "rates": "up",
+    "ai": "up"
+   },
+   "sentiment": 20,
+   "impact": 55,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "FOMC 와 엔비디아 분기보고서라는 고비를 넘기며 코스피가 올랐다(제목)."
+  },
+  "b67831cd78c9680b": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -25
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -20,
+   "impact": 45,
+   "novelty": 50,
+   "horizon": "short",
+   "event_type": "earnings",
+   "reason": "어도비가 예상에 못 미치는 매출 가이던스와 AI 경쟁 심화로 급락했다(제목)."
+  },
+  "4ac260788de17c73": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -20
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": -15,
+   "impact": 45,
+   "novelty": 45,
+   "horizon": "long",
+   "event_type": "earnings",
+   "reason": "삼성전자 · SK하이닉스의 순이익 증가세가 2028년에 빠르게 둔화한다는 분석이 나왔다(제목)."
+  },
+  "17b1051cf4c2683b": {
+   "themes": [
+    "rates"
+   ],
+   "theme_sentiment": {
+    "rates": 35
+   },
+   "theme_direction": {
+    "rates": "up"
+   },
+   "sentiment": -5,
+   "impact": 55,
+   "novelty": 50,
+   "horizon": "medium",
+   "event_type": "policy",
+   "reason": "FOMC 는 예정대로 25bp 를 올렸고 점도표는 내년 3회 인상을 시사해 예상보다 강했지만 시장은 크게 흔들리지 않았다."
+  },
+  "7ca68de770260733": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 15
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 5,
+   "impact": 45,
+   "novelty": 50,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "삼성전자가 미국 공조 업체 모덱서스 솔루션스를 144억6000만달러에 전액 현금 인수한다."
+  },
+  "749ff2766df7d84a": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 35
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 35,
+   "impact": 55,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "미국 반도체 강세와 외국인 · 기관 동반 자금 유입에 코스피가 장 초반 3% 넘게 올라 5400선을 되찾았다."
+  },
+  "7b4546089e8b4b7d": {
+   "themes": [
+    "semiconductor",
+    "rates"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 30,
+    "rates": 15
+   },
+   "theme_direction": {
+    "semiconductor": "up",
+    "rates": "up"
+   },
+   "sentiment": 25,
+   "impact": 50,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "연준 인상이 예상한 수준이어서 불확실성이 풀리며 마이크론발 반도체 랠리가 나타났다."
+  },
+  "a921eb603f7065c8": {
+   "themes": [
+    "inflation",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "inflation": 15,
+    "ai": 15
+   },
+   "theme_direction": {
+    "inflation": "up",
+    "ai": "up"
+   },
+   "sentiment": 10,
+   "impact": 50,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "macro",
+   "reason": "미국 물가가 3.7%로 나왔지만 기술주가 반등해 나스닥이 상승 전환했다(제목)."
+  },
+  "65636e81f778499e": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 15
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 15,
+   "impact": 50,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "코스피는 미국 반도체 강세에 1%대 올랐지만 장 초반 3% 넘던 상승폭은 외국인 자금 유출에 줄었다."
+  },
+  "8372811ca8110931": {
+   "themes": [
+    "ai",
+    "rates"
+   ],
+   "theme_sentiment": {
+    "ai": -35,
+    "rates": 20
+   },
+   "theme_direction": {
+    "ai": "down",
+    "rates": "up"
+   },
+   "sentiment": -35,
+   "impact": 65,
+   "novelty": 55,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "AI 투자 제동과 고금리 우려가 겹치며 다우가 1400포인트 급락으로 돌아섰다(제목)."
+  },
+  "87e72d17c2150d8c": {
+   "themes": [
+    "inflation",
+    "rates"
+   ],
+   "theme_sentiment": {
+    "inflation": 20,
+    "rates": 30
+   },
+   "theme_direction": {
+    "inflation": "up",
+    "rates": "up"
+   },
+   "sentiment": -50,
+   "impact": 80,
+   "novelty": 60,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "높은 물가와 긴축 우려에 뉴욕 3대 지수가 일제히 약 3% 급락했다(제목)."
+  },
+  "562fc97b2130b7ce": {
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "ai": -45,
+    "semiconductor": -35
+   },
+   "theme_direction": {
+    "ai": "down",
+    "semiconductor": "down"
+   },
+   "sentiment": -45,
+   "impact": 75,
+   "novelty": 70,
+   "horizon": "short",
+   "event_type": "supply",
+   "reason": "엔스케일의 AI 데이터센터 건설 중단 충격에 엔비디아가 연중 최저가에 가까워졌다(제목)."
+  },
+  "f86e04a61f17c231": {
+   "themes": [
+    "ai",
+    "rates"
+   ],
+   "theme_sentiment": {
+    "ai": -40,
+    "rates": 25
+   },
+   "theme_direction": {
+    "ai": "down",
+    "rates": "up"
+   },
+   "sentiment": -45,
+   "impact": 75,
+   "novelty": 55,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "AI 투자 불안과 추가 긴축 우려에 나스닥이 3.03% 밀렸다(제목)."
+  },
+  "6a69aacd03c1d1c4": {
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -45,
+    "ai": -35
+   },
+   "theme_direction": {
+    "semiconductor": "down",
+    "ai": "down"
+   },
+   "sentiment": -45,
+   "impact": 75,
+   "novelty": 60,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "데이터센터 공사 중단 소식에 미국 반도체지수가 4.69% 급락했다(제목)."
+  },
+  "097c207179f95eec": {
+   "themes": [
+    "korea_governance"
+   ],
+   "theme_sentiment": {
+    "korea_governance": 15
+   },
+   "theme_direction": {
+    "korea_governance": "up"
+   },
+   "sentiment": 10,
+   "impact": 35,
+   "novelty": 40,
+   "horizon": "medium",
+   "event_type": "policy",
+   "reason": "이재명 대통령이 한국 증시가 여전히 저평가돼 있다며 자본시장 정상화를 핵심 경제 정책으로 꼽았다."
+  },
+  "09deb938b074a2ee": {
+   "themes": [
+    "shareholder_return"
+   ],
+   "theme_sentiment": {
+    "shareholder_return": 20
+   },
+   "theme_direction": {
+    "shareholder_return": "up"
+   },
+   "sentiment": 10,
+   "impact": 35,
+   "novelty": 40,
+   "horizon": "medium",
+   "event_type": "regulation",
+   "reason": "주가 누르기 방지법의 실제 수혜는 배당을 늘리는 기업이라는 분석이 나왔다(제목)."
+  },
+  "d65f667ae9ae3f68": {
+   "themes": [
+    "rates"
+   ],
+   "theme_sentiment": {
+    "rates": 20
+   },
+   "theme_direction": {
+    "rates": "up"
+   },
+   "sentiment": 0,
+   "impact": 30,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "macro",
+   "reason": "미국 금리 인상에 단기채가 주목받고 있다(제목)."
+  }
+ }
+}

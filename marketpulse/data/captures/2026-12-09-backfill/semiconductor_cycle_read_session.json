@@ -1,0 +1,33 @@
+{
+ "_note": "API 호출 실패(인증 401) — 같은 컨텍스트(semiconductor_cycle_read_context.json, 12/9 07:30 KST 기준) · 같은 프롬프트 · 같은 검증으로 세션에서 생성. 그 시점 이후 정보는 쓰지 않았다. 화면에는 '세션 생성' 으로 표시된다.",
+ "read": "계약가와 HBM 계약가, Spot Premium, 수출이 계속 지지해 composite 가 UPSWING 경계 위를 지켰습니다. 범용 현물 가격은 모든 표준 제품에서 내려 가격 쪽 제약은 그대로 무겁고, 메모리 대형주의 한 달 성과는 플러스지만 폭이 크지 않아 주가 지지는 약합니다. 증거 방향이 크게 바뀌지 않아 신뢰도는 60 으로 비슷한 수준입니다.",
+ "verdict": "계약가·HBM 지지로 상승 국면 유지, 현물 약세는 계속",
+ "support": [
+  {
+   "key": "contract",
+   "note": "계약가 상승세 유지"
+  },
+  {
+   "key": "hbm",
+   "note": "HBM 계약가 앵커 강세"
+  },
+  {
+   "key": "export",
+   "note": "수출 증가 폭 크지만 둔화"
+  },
+  {
+   "key": "spot_premium",
+   "note": "프리미엄 수준은 높지만 축소 중"
+  }
+ ],
+ "constraint": [
+  {
+   "key": "premium_breadth",
+   "note": "오르는 표준 제품 없음"
+  },
+  {
+   "key": "memory_pricing",
+   "note": "범용 현물 낙폭 확대"
+  }
+ ]
+}
