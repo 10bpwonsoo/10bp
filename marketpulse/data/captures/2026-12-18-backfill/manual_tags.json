@@ -1,0 +1,502 @@
+{
+ "note": "수기 태깅(extractor=manual) — 이 세션의 Claude 가 cutoff(12/18 07:30 KST) 이전 발행 기사만 태깅했다. API 호출 아님. 창: 12/17 07:30 ~ 12/18 07:30 KST. RSS(12/17·12/18 수집분 병합)를 썼다. 본문이 없는 기사는 제목만으로 태깅하고 이유 끝에 (제목) 을 붙였다.",
+ "tags": {
+  "5061be321fd9d996": {
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "ai": 20,
+    "semiconductor": 20
+   },
+   "theme_direction": {
+    "ai": "up",
+    "semiconductor": "up"
+   },
+   "sentiment": 15,
+   "impact": 50,
+   "novelty": 55,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "앤트로픽이 엔비디아 칩 구입을 위해 170억 달러 자금 조달을 협의 중이다(제목)."
+  },
+  "330598529cb90c65": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 35
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 30,
+   "impact": 55,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "미국 반도체 급등에 코스피가 5100선으로 올랐고 SK하이닉스가 4%대 상승했다(제목)."
+  },
+  "3b3b1eba91474975": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 5
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 0,
+   "impact": 35,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "other",
+   "reason": "반등을 이끈 마이클 버리를 두고 약세장 속 반등인지 묻는 분석이다(제목)."
+  },
+  "aa39c13d74a57d4d": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 20
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 15,
+   "impact": 45,
+   "novelty": 35,
+   "horizon": "long",
+   "event_type": "supply",
+   "reason": "TSMC 가 텍사스에 226억 달러 규모 새 공장을 확정했다(제목)."
+  },
+  "061c83215aca113e": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -25
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": -20,
+   "impact": 45,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "외국인이 9일 동안 대표 종목을 6조 원 순유출했다(제목)."
+  },
+  "a3387fe5513a2738": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 35
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 30,
+   "impact": 55,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "코스피가 2%대 올라 5100선이 됐고 SK하이닉스가 4% 올랐다(제목)."
+  },
+  "09dcd8bcaa435f4e": {
+   "themes": [
+    "china",
+    "consumer"
+   ],
+   "theme_sentiment": {
+    "china": -25,
+    "consumer": -5
+   },
+   "theme_direction": {
+    "china": "down",
+    "consumer": "down"
+   },
+   "sentiment": -10,
+   "impact": 40,
+   "novelty": 50,
+   "horizon": "long",
+   "event_type": "regulation",
+   "reason": "미국 상원이 중국산 자동차 금지를 최소 2042년까지 이어 가는 법안을 통과시켰다(제목)."
+  },
+  "9c9b7c2a4265216e": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 30
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 30,
+   "impact": 60,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "코스피가 2.3% 올라 5153 에서 마감하며 이틀 연속 상승했다(제목)."
+  },
+  "034b976d5fa96a48": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 25
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 25,
+   "impact": 50,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "반도체 · 보험 · 보안주가 코스피 상승을 이끌었다(제목)."
+  },
+  "105a47b34e33d573": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 5,
+   "impact": 40,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "외국인 5000억 원 순유출에 코스피 오름폭이 줄었고 보험 · 보안주는 강세였다(제목)."
+  },
+  "9ceaee7bc7c2c30b": {
+   "themes": [
+    "china",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "china": 15,
+    "semiconductor": 15
+   },
+   "theme_direction": {
+    "china": "up",
+    "semiconductor": "up"
+   },
+   "sentiment": 10,
+   "impact": 45,
+   "novelty": 50,
+   "horizon": "medium",
+   "event_type": "policy",
+   "reason": "트럼프 대통령이 중국에 반도체를 더 수출할 용의가 있다고 밝혔다(제목)."
+  },
+  "797f5bbd75333f2f": {
+   "themes": [
+    "korea_governance",
+    "shareholder_return"
+   ],
+   "theme_sentiment": {
+    "korea_governance": 20,
+    "shareholder_return": 25
+   },
+   "theme_direction": {
+    "korea_governance": "up",
+    "shareholder_return": "up"
+   },
+   "sentiment": 20,
+   "impact": 45,
+   "novelty": 50,
+   "horizon": "medium",
+   "event_type": "regulation",
+   "reason": "금융당국이 해약환급금준비금 제도 개선을 연내 추진한다는 소식에 보험주가 일제히 급등했다."
+  },
+  "2c03d2651b2a9ea5": {
+   "themes": [
+    "korea_governance"
+   ],
+   "theme_sentiment": {
+    "korea_governance": 15
+   },
+   "theme_direction": {
+    "korea_governance": "up"
+   },
+   "sentiment": 15,
+   "impact": 45,
+   "novelty": 55,
+   "horizon": "medium",
+   "event_type": "policy",
+   "reason": "201조 원 규모 미래기금이 출범해 주식에 19조6000억 원을 투자한다."
+  },
+  "74be9eeb1c131a0d": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 30
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 25,
+   "impact": 50,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "미국발 반도체 강세에 코스피가 이틀 연속 올랐다."
+  },
+  "6f8c802e5a9bf26f": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 20
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 20,
+   "impact": 40,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "빌 애크먼이 미국 주식이 지나치게 싸다고 했고 기술주로 저가 자금이 몰렸다(제목)."
+  },
+  "3b2b5119666a1825": {
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 50,
+    "ai": 40
+   },
+   "theme_direction": {
+    "semiconductor": "up",
+    "ai": "up"
+   },
+   "sentiment": 40,
+   "impact": 70,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "마이크론 실적을 앞두고 나스닥이 4%, 엔비디아가 11%, AMD 가 10% 급등했다(제목)."
+  },
+  "95cc41796a23e94b": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": -25,
+   "impact": 45,
+   "novelty": 40,
+   "horizon": "medium",
+   "event_type": "flow",
+   "reason": "외국인이 11월 한국 주식을 20조 원 순유출해 석 달째 순유출이다(제목)."
+  },
+  "6769fe61623b48f3": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -20
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": -10,
+   "impact": 55,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "earnings",
+   "reason": "뉴욕 증시가 급등했지만 기대에 못 미친 마이크론 실적 가이던스가 부담이 될 수 있다(제목)."
+  },
+  "890b39fa79c81d03": {
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -20,
+    "ai": -10
+   },
+   "theme_direction": {
+    "semiconductor": "down",
+    "ai": "down"
+   },
+   "sentiment": -15,
+   "impact": 60,
+   "novelty": 55,
+   "horizon": "short",
+   "event_type": "earnings",
+   "reason": "마이크론이 깜짝 실적을 냈지만 700억 달러를 기대한 시장 눈높이에 못 미쳐 주가는 하락했다(제목)."
+  },
+  "ed91e271093d516c": {
+   "themes": [
+    "semiconductor",
+    "ai",
+    "china"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 45,
+    "ai": 40,
+    "china": 10
+   },
+   "theme_direction": {
+    "semiconductor": "up",
+    "ai": "up",
+    "china": "up"
+   },
+   "sentiment": 35,
+   "impact": 65,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "AI 반도체가 이틀째 급등했고 상무장관 옹호 발언에 엔비디아가 12% 올랐다(제목)."
+  },
+  "a78bc81dc9c7379b": {
+   "themes": [
+    "oil",
+    "geopolitical_risk"
+   ],
+   "theme_sentiment": {
+    "oil": 45,
+    "geopolitical_risk": 40
+   },
+   "theme_direction": {
+    "oil": "up",
+    "geopolitical_risk": "up"
+   },
+   "sentiment": -15,
+   "impact": 60,
+   "novelty": 55,
+   "horizon": "short",
+   "event_type": "supply",
+   "reason": "중동에서 유조선이 피격돼 국제유가가 4% 넘게 급등했다(제목)."
+  },
+  "d1dc237e137915c8": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 30
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 25,
+   "impact": 50,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "미국 반도체지수 5.99% 상승 영향으로 열흘째 이어진 외국인 순유출에도 코스피가 2.26% 올라 5153 에서 마감했다."
+  },
+  "10d2b043169008f1": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 10
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 5,
+   "impact": 35,
+   "novelty": 35,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "삼성전자 · SK하이닉스 호황이 2년 뒤 끝난다는 우려에 대한 반박이 나왔다(제목)."
+  },
+  "1258b77dd440e4d8": {
+   "themes": [
+    "semiconductor",
+    "shareholder_return"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -5,
+    "shareholder_return": 25
+   },
+   "theme_direction": {
+    "semiconductor": "down",
+    "shareholder_return": "up"
+   },
+   "sentiment": 10,
+   "impact": 40,
+   "novelty": 40,
+   "horizon": "medium",
+   "event_type": "earnings",
+   "reason": "하나증권이 삼성전자 4분기 영업이익 예상치를 낮추면서도 올해 주주환원이 100조 원을 넘을 것으로 봤다."
+  },
+  "ce57408bdd4e8a44": {
+   "themes": [
+    "shareholder_return",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "shareholder_return": 20,
+    "semiconductor": 5
+   },
+   "theme_direction": {
+    "shareholder_return": "up",
+    "semiconductor": "up"
+   },
+   "sentiment": 5,
+   "impact": 35,
+   "novelty": 40,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "SK하이닉스의 내년 추가 자사주 매입 시나리오를 짚었다(제목)."
+  },
+  "c168b277bd906418": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": -15,
+   "impact": 40,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "이달 두 차례 5%대 급락 뒤 반등이 하루 만에 꺾이길 반복했고 외국인은 9거래일 연속 순유출했다."
+  },
+  "dbb13bb3a4248f29": {
+   "themes": [
+    "china",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "china": -10,
+    "semiconductor": -5
+   },
+   "theme_direction": {
+    "china": "down",
+    "semiconductor": "down"
+   },
+   "sentiment": -5,
+   "impact": 35,
+   "novelty": 50,
+   "horizon": "short",
+   "event_type": "regulation",
+   "reason": "러트닉 상무장관이 앨리스 황이 곧 기소된다고 말했다(제목)."
+  },
+  "a04e04a3840ddec4": {
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "ai": 10,
+    "semiconductor": 15
+   },
+   "theme_direction": {
+    "ai": "up",
+    "semiconductor": "up"
+   },
+   "sentiment": 10,
+   "impact": 30,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "미국 주식 상위 투자자들이 엔비디아를 대거 사들였다(제목)."
+  }
+ }
+}
