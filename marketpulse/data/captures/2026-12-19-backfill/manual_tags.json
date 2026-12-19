@@ -499,7 +499,7 @@
         "semiconductor": 0
       },
       "theme_direction": {
-        "semiconductor": "flat"
+        "semiconductor": "neutral"
       },
       "sentiment": 0,
       "impact": 25,
@@ -518,7 +518,7 @@
         "ai": 10
       },
       "theme_direction": {
-        "semiconductor": "flat",
+        "semiconductor": "neutral",
         "ai": "up"
       },
       "sentiment": 0,
@@ -553,7 +553,7 @@
         "korea_governance": 0
       },
       "theme_direction": {
-        "korea_governance": "flat"
+        "korea_governance": "neutral"
       },
       "sentiment": 0,
       "impact": 25,
@@ -664,7 +664,7 @@
         "rates": 0
       },
       "theme_direction": {
-        "rates": "flat"
+        "rates": "neutral"
       },
       "sentiment": -10,
       "impact": 30,
