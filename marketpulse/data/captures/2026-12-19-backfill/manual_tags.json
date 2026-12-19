@@ -1,0 +1,677 @@
+{
+  "note": "수기 태깅(extractor=manual) — 이 세션의 Claude 가 cutoff(12/19 07:30 KST) 이전 발행 기사만 태깅했다. API 호출 아님. 창: 12/18 07:30 ~ 12/19 07:30 KST. RSS(12/18·12/19 수집분 병합)를 썼다. 본문이 없는 기사는 제목만으로 태깅하고 이유 끝에 (제목) 을 붙였다.",
+  "tags": {
+    "d5369eda18a034d9": {
+      "themes": [
+        "semiconductor",
+        "ai"
+      ],
+      "theme_sentiment": {
+        "semiconductor": 35,
+        "ai": 25
+      },
+      "theme_direction": {
+        "semiconductor": "up",
+        "ai": "up"
+      },
+      "sentiment": 30,
+      "impact": 60,
+      "novelty": 50,
+      "horizon": "medium",
+      "event_type": "earnings",
+      "reason": "마이크론 매출이 역대 최대였고 내년 HBM 물량이 모두 팔렸다고 밝혔다(제목)."
+    },
+    "b77b554c1d46e29b": {
+      "themes": [
+        "semiconductor"
+      ],
+      "theme_sentiment": {
+        "semiconductor": -10
+      },
+      "theme_direction": {
+        "semiconductor": "down"
+      },
+      "sentiment": -10,
+      "impact": 40,
+      "novelty": 35,
+      "horizon": "short",
+      "event_type": "flow",
+      "reason": "미국 반도체 랠리에도 코스피가 따라가지 못했고 역대 최대 옵션 만기를 앞뒀다(제목)."
+    },
+    "2c79537809f89aa6": {
+      "themes": [
+        "china",
+        "geopolitical_risk"
+      ],
+      "theme_sentiment": {
+        "china": -20,
+        "geopolitical_risk": -15
+      },
+      "theme_direction": {
+        "china": "down",
+        "geopolitical_risk": "down"
+      },
+      "sentiment": -15,
+      "impact": 40,
+      "novelty": 50,
+      "horizon": "medium",
+      "event_type": "regulation",
+      "reason": "미 하원이 중국산 자동차 금지 법안을 통과시켜 대통령에게 넘겼다(제목)."
+    },
+    "210134a3d7bebc9b": {
+      "themes": [
+        "china",
+        "semiconductor",
+        "ai"
+      ],
+      "theme_sentiment": {
+        "china": -15,
+        "semiconductor": -10,
+        "ai": -5
+      },
+      "theme_direction": {
+        "china": "down",
+        "semiconductor": "down",
+        "ai": "down"
+      },
+      "sentiment": -10,
+      "impact": 40,
+      "novelty": 35,
+      "horizon": "medium",
+      "event_type": "regulation",
+      "reason": "중국 기업들이 미국 수출 통제 속에서 AI 칩 확보 경로를 찾고 있다(제목)."
+    },
+    "f45d1c333e3e2b26": {
+      "themes": [
+        "semiconductor",
+        "china",
+        "ai"
+      ],
+      "theme_sentiment": {
+        "semiconductor": 10,
+        "china": 5,
+        "ai": 10
+      },
+      "theme_direction": {
+        "semiconductor": "up",
+        "china": "up",
+        "ai": "up"
+      },
+      "sentiment": 10,
+      "impact": 50,
+      "novelty": 50,
+      "horizon": "medium",
+      "event_type": "regulation",
+      "reason": "베선트 장관이 H200 이 중국에 팔 수 있는 최상위 칩이지만 한도는 오를 것이라고 말했다(제목)."
+    },
+    "d491e70969feea6f": {
+      "themes": [
+        "semiconductor"
+      ],
+      "theme_sentiment": {
+        "semiconductor": -5
+      },
+      "theme_direction": {
+        "semiconductor": "down"
+      },
+      "sentiment": -5,
+      "impact": 35,
+      "novelty": 30,
+      "horizon": "short",
+      "event_type": "flow",
+      "reason": "미국 반도체 급등에도 코스피가 주춤하며 사흘째 상승을 시험했다(제목)."
+    },
+    "37b571007e30ae05": {
+      "themes": [
+        "semiconductor",
+        "china"
+      ],
+      "theme_sentiment": {
+        "semiconductor": -30,
+        "china": -20
+      },
+      "theme_direction": {
+        "semiconductor": "down",
+        "china": "down"
+      },
+      "sentiment": -25,
+      "impact": 55,
+      "novelty": 55,
+      "horizon": "medium",
+      "event_type": "earnings",
+      "reason": "마이크론이 수출 통제와 중국 약세가 칩 수요를 누른다고 밝혔다(제목)."
+    },
+    "cdf99930f465e9e9": {
+      "themes": [
+        "energy"
+      ],
+      "theme_sentiment": {
+        "energy": -15
+      },
+      "theme_direction": {
+        "energy": "down"
+      },
+      "sentiment": -15,
+      "impact": 30,
+      "novelty": 40,
+      "horizon": "medium",
+      "event_type": "other",
+      "reason": "원전 본계약 지연을 이유로 증권가가 두산에너빌리티·현대건설 적정가 제시치를 낮췄다(제목)."
+    },
+    "573b33f1085546e8": {
+      "themes": [
+        "consumer",
+        "china"
+      ],
+      "theme_sentiment": {
+        "consumer": -30,
+        "china": -25
+      },
+      "theme_direction": {
+        "consumer": "down",
+        "china": "down"
+      },
+      "sentiment": -25,
+      "impact": 40,
+      "novelty": 45,
+      "horizon": "short",
+      "event_type": "earnings",
+      "reason": "나이키 매출이 예상치를 밑돌았고 중국 부진이 기록적이었다(제목)."
+    },
+    "7c7fc52eb4b8b26a": {
+      "themes": [
+        "semiconductor"
+      ],
+      "theme_sentiment": {
+        "semiconductor": 5
+      },
+      "theme_direction": {
+        "semiconductor": "up"
+      },
+      "sentiment": 5,
+      "impact": 35,
+      "novelty": 30,
+      "horizon": "short",
+      "event_type": "flow",
+      "reason": "산타 랠리와 숏커버 사이 해석이 갈렸고 마이크론 실적은 좋았지만 반응은 엇갈렸다(제목)."
+    },
+    "e45b1fe008fcdf69": {
+      "themes": [
+        "semiconductor",
+        "shareholder_return"
+      ],
+      "theme_sentiment": {
+        "semiconductor": -20,
+        "shareholder_return": -15
+      },
+      "theme_direction": {
+        "semiconductor": "down",
+        "shareholder_return": "down"
+      },
+      "sentiment": -20,
+      "impact": 45,
+      "novelty": 45,
+      "horizon": "short",
+      "event_type": "flow",
+      "reason": "마이크론 주주환원 실망에 코스피가 보합권이었고 삼성전자·SK하이닉스가 1%대 내렸다(제목)."
+    },
+    "208167a510e75f9b": {
+      "themes": [
+        "semiconductor"
+      ],
+      "theme_sentiment": {
+        "semiconductor": -15
+      },
+      "theme_direction": {
+        "semiconductor": "down"
+      },
+      "sentiment": -15,
+      "impact": 40,
+      "novelty": 35,
+      "horizon": "short",
+      "event_type": "flow",
+      "reason": "미국 반도체주 급등에도 삼성전자·SK하이닉스 주가가 주춤한 이유를 짚었다(제목)."
+    },
+    "77f779c4eb56cf0c": {
+      "themes": [
+        "semiconductor"
+      ],
+      "theme_sentiment": {
+        "semiconductor": 15
+      },
+      "theme_direction": {
+        "semiconductor": "up"
+      },
+      "sentiment": 15,
+      "impact": 40,
+      "novelty": 30,
+      "horizon": "short",
+      "event_type": "flow",
+      "reason": "반도체가 상승 전환하며 코스피가 장 초반 5200을 회복했다(제목)."
+    },
+    "c27f750d9bdbb84a": {
+      "themes": [
+        "shareholder_return",
+        "korea_governance"
+      ],
+      "theme_sentiment": {
+        "shareholder_return": 30,
+        "korea_governance": 15
+      },
+      "theme_direction": {
+        "shareholder_return": "up",
+        "korea_governance": "up"
+      },
+      "sentiment": 25,
+      "impact": 40,
+      "novelty": 50,
+      "horizon": "medium",
+      "event_type": "other",
+      "reason": "현대모비스가 램프사업 매각 추진 과정에서 대규모 주주환원으로 이어졌다(제목)."
+    },
+    "6f8c03607f80c760": {
+      "themes": [
+        "semiconductor"
+      ],
+      "theme_sentiment": {
+        "semiconductor": -20
+      },
+      "theme_direction": {
+        "semiconductor": "down"
+      },
+      "sentiment": -15,
+      "impact": 50,
+      "novelty": 40,
+      "horizon": "short",
+      "event_type": "flow",
+      "reason": "외국인이 반도체 6.7조원을 순유출시키고 12월 다른 업종을 담았다(제목)."
+    },
+    "4512b592dd8461f0": {
+      "themes": [
+        "semiconductor"
+      ],
+      "theme_sentiment": {
+        "semiconductor": 10
+      },
+      "theme_direction": {
+        "semiconductor": "up"
+      },
+      "sentiment": 10,
+      "impact": 35,
+      "novelty": 30,
+      "horizon": "medium",
+      "event_type": "other",
+      "reason": "증시 핵심 변수는 실적 신뢰이며 삼성전자·SK하이닉스가 내년 1분기 전후 반등할 수 있다는 의견(제목)."
+    },
+    "ecb19a807a6fbc46": {
+      "themes": [
+        "semiconductor"
+      ],
+      "theme_sentiment": {
+        "semiconductor": -10
+      },
+      "theme_direction": {
+        "semiconductor": "down"
+      },
+      "sentiment": -10,
+      "impact": 40,
+      "novelty": 30,
+      "horizon": "short",
+      "event_type": "flow",
+      "reason": "오후 시황: 미국 반도체 랠리를 코스피가 따라가지 못했다(제목)."
+    },
+    "021d7a4a45cf8d8f": {
+      "themes": [
+        "semiconductor"
+      ],
+      "theme_sentiment": {
+        "semiconductor": -20
+      },
+      "theme_direction": {
+        "semiconductor": "down"
+      },
+      "sentiment": -25,
+      "impact": 55,
+      "novelty": 40,
+      "horizon": "medium",
+      "event_type": "flow",
+      "reason": "외국인이 11월 국내 주식을 20조원 가까이 순유출해 3개월 연속 이어졌고 보유 비중이 33% 로 내려갔다."
+    },
+    "eb51fd6adf8e004a": {
+      "themes": [
+        "semiconductor"
+      ],
+      "theme_sentiment": {
+        "semiconductor": -25
+      },
+      "theme_direction": {
+        "semiconductor": "down"
+      },
+      "sentiment": -20,
+      "impact": 50,
+      "novelty": 40,
+      "horizon": "short",
+      "event_type": "flow",
+      "reason": "마이크론발 악재에 코스피가 등락을 거듭한 끝에 약보합으로 마감했다(제목)."
+    },
+    "8b5e2dcadc2b7028": {
+      "themes": [
+        "defense"
+      ],
+      "theme_sentiment": {
+        "defense": 25
+      },
+      "theme_direction": {
+        "defense": "up"
+      },
+      "sentiment": 20,
+      "impact": 35,
+      "novelty": 40,
+      "horizon": "short",
+      "event_type": "flow",
+      "reason": "페루 협력과 미국 조선 협력 기대에 조선주가 급등했다(제목)."
+    },
+    "6747a4cc29ca04ad": {
+      "themes": [
+        "semiconductor"
+      ],
+      "theme_sentiment": {
+        "semiconductor": -25
+      },
+      "theme_direction": {
+        "semiconductor": "down"
+      },
+      "sentiment": -20,
+      "impact": 45,
+      "novelty": 35,
+      "horizon": "short",
+      "event_type": "flow",
+      "reason": "미국 증시 반등에도 마이크론 차익 실현에 코스피 상승 탄력이 꺾였다(제목)."
+    },
+    "0958935c9475367e": {
+      "themes": [
+        "semiconductor"
+      ],
+      "theme_sentiment": {
+        "semiconductor": 10
+      },
+      "theme_direction": {
+        "semiconductor": "up"
+      },
+      "sentiment": 5,
+      "impact": 30,
+      "novelty": 35,
+      "horizon": "medium",
+      "event_type": "flow",
+      "reason": "반도체 공장 수주 여부가 건설주 희비를 갈랐다(제목)."
+    },
+    "7d458e7f2649d2b4": {
+      "themes": [
+        "ai",
+        "shareholder_return"
+      ],
+      "theme_sentiment": {
+        "ai": 15,
+        "shareholder_return": 10
+      },
+      "theme_direction": {
+        "ai": "up",
+        "shareholder_return": "up"
+      },
+      "sentiment": 15,
+      "impact": 30,
+      "novelty": 40,
+      "horizon": "medium",
+      "event_type": "flow",
+      "reason": "현대모비스가 로봇주로 재평가되며 기아 시총을 추격했다(제목)."
+    },
+    "3405f7af11fcae85": {
+      "themes": [
+        "semiconductor",
+        "ai",
+        "rates",
+        "oil"
+      ],
+      "theme_sentiment": {
+        "semiconductor": 35,
+        "ai": 30,
+        "rates": -20,
+        "oil": -15
+      },
+      "theme_direction": {
+        "semiconductor": "up",
+        "ai": "up",
+        "rates": "down",
+        "oil": "down"
+      },
+      "sentiment": 20,
+      "impact": 60,
+      "novelty": 50,
+      "horizon": "short",
+      "event_type": "flow",
+      "reason": "미 10년물이 장중 4.994% 까지 올랐고 유가가 80달러를 넘었는데도 나스닥이 4% 넘게 올랐고 엔비디아가 12% 반등했다."
+    },
+    "5775f8c7059f63f6": {
+      "themes": [
+        "ai",
+        "semiconductor"
+      ],
+      "theme_sentiment": {
+        "ai": 10,
+        "semiconductor": 10
+      },
+      "theme_direction": {
+        "ai": "up",
+        "semiconductor": "up"
+      },
+      "sentiment": 10,
+      "impact": 30,
+      "novelty": 40,
+      "horizon": "medium",
+      "event_type": "other",
+      "reason": "SK스퀘어가 비핵심 계열사를 정리하고 AI·반도체 투자에 집중한다(제목)."
+    },
+    "b6cb0ac0d10d498c": {
+      "themes": [
+        "korea_governance",
+        "shareholder_return"
+      ],
+      "theme_sentiment": {
+        "korea_governance": 10,
+        "shareholder_return": 15
+      },
+      "theme_direction": {
+        "korea_governance": "up",
+        "shareholder_return": "up"
+      },
+      "sentiment": 10,
+      "impact": 35,
+      "novelty": 50,
+      "horizon": "medium",
+      "event_type": "other",
+      "reason": "현대모비스가 주주들의 지분 반환 청구 1.6조원에도 램프사업 분할을 유지하기로 했다."
+    },
+    "85258368a464ebd7": {
+      "themes": [
+        "semiconductor"
+      ],
+      "theme_sentiment": {
+        "semiconductor": 0
+      },
+      "theme_direction": {
+        "semiconductor": "flat"
+      },
+      "sentiment": 0,
+      "impact": 25,
+      "novelty": 25,
+      "horizon": "short",
+      "event_type": "flow",
+      "reason": "상위 투자자들이 18일 오전 SK하이닉스를 담고 삼성전자를 줄였다."
+    },
+    "fce9660f55dfbaa4": {
+      "themes": [
+        "semiconductor",
+        "ai"
+      ],
+      "theme_sentiment": {
+        "semiconductor": 0,
+        "ai": 10
+      },
+      "theme_direction": {
+        "semiconductor": "flat",
+        "ai": "up"
+      },
+      "sentiment": 0,
+      "impact": 40,
+      "novelty": 35,
+      "horizon": "short",
+      "event_type": "flow",
+      "reason": "미국 증시가 엔비디아 중심으로 반등했지만 국내 증시는 기대만큼 오르지 못했다는 진단."
+    },
+    "5a4d3f1a7f653e05": {
+      "themes": [
+        "semiconductor"
+      ],
+      "theme_sentiment": {
+        "semiconductor": -5
+      },
+      "theme_direction": {
+        "semiconductor": "down"
+      },
+      "sentiment": -5,
+      "impact": 35,
+      "novelty": 35,
+      "horizon": "short",
+      "event_type": "flow",
+      "reason": "올해 마지막 미국 동시 만기일을 맞아 레버리지 ETF 수급이 변수로 꼽혔다."
+    },
+    "e9e62a3db5615fd0": {
+      "themes": [
+        "korea_governance"
+      ],
+      "theme_sentiment": {
+        "korea_governance": 0
+      },
+      "theme_direction": {
+        "korea_governance": "flat"
+      },
+      "sentiment": 0,
+      "impact": 25,
+      "novelty": 45,
+      "horizon": "long",
+      "event_type": "policy",
+      "reason": "국민연금 2021년 자산 배분 회의록이 공개됐고 시장 충격을 우려해 국내 주식 비중 축소를 최소화했다."
+    },
+    "de16d0224e06e1fb": {
+      "themes": [
+        "semiconductor",
+        "ai"
+      ],
+      "theme_sentiment": {
+        "semiconductor": -30,
+        "ai": -15
+      },
+      "theme_direction": {
+        "semiconductor": "down",
+        "ai": "down"
+      },
+      "sentiment": -25,
+      "impact": 55,
+      "novelty": 40,
+      "horizon": "short",
+      "event_type": "earnings",
+      "reason": "마이크론이 호실적에도 주가가 급락하며 18일 코스피에도 부담이 됐다."
+    },
+    "3151726ae55a5acb": {
+      "themes": [
+        "shareholder_return"
+      ],
+      "theme_sentiment": {
+        "shareholder_return": 35
+      },
+      "theme_direction": {
+        "shareholder_return": "up"
+      },
+      "sentiment": 30,
+      "impact": 40,
+      "novelty": 45,
+      "horizon": "short",
+      "event_type": "other",
+      "reason": "현대모비스가 시총 4.5% 규모 자사주 소각 소식에 5.6% 올랐다."
+    },
+    "2ae80a4e065ae4fb": {
+      "themes": [
+        "semiconductor"
+      ],
+      "theme_sentiment": {
+        "semiconductor": 20
+      },
+      "theme_direction": {
+        "semiconductor": "up"
+      },
+      "sentiment": 15,
+      "impact": 35,
+      "novelty": 35,
+      "horizon": "medium",
+      "event_type": "earnings",
+      "reason": "대형 반도체 5사 이익률을 비교했고 최고 90% 를 넘었다(제목)."
+    },
+    "14a8de98cc168fce": {
+      "themes": [
+        "semiconductor",
+        "inflation",
+        "consumer"
+      ],
+      "theme_sentiment": {
+        "semiconductor": 15,
+        "inflation": -15,
+        "consumer": -10
+      },
+      "theme_direction": {
+        "semiconductor": "up",
+        "inflation": "down",
+        "consumer": "down"
+      },
+      "sentiment": -5,
+      "impact": 35,
+      "novelty": 45,
+      "horizon": "medium",
+      "event_type": "supply",
+      "reason": "스텔란티스가 칩 가격 상승을 이유로 1월 미국 판매가를 올릴 계획이다(제목)."
+    },
+    "7b651b9f1756fdb7": {
+      "themes": [
+        "consumer"
+      ],
+      "theme_sentiment": {
+        "consumer": -20
+      },
+      "theme_direction": {
+        "consumer": "down"
+      },
+      "sentiment": -20,
+      "impact": 30,
+      "novelty": 40,
+      "horizon": "short",
+      "event_type": "earnings",
+      "reason": "스텔란티스 현금 소진이 자본 확충 우려를 키웠다(제목)."
+    },
+    "9144a0c2e21b6d54": {
+      "themes": [
+        "rates"
+      ],
+      "theme_sentiment": {
+        "rates": 0
+      },
+      "theme_direction": {
+        "rates": "flat"
+      },
+      "sentiment": -10,
+      "impact": 30,
+      "novelty": 40,
+      "horizon": "medium",
+      "event_type": "macro",
+      "reason": "서울 강남4구 아파트값이 올해 상승분을 사실상 모두 반납했다."
+    }
+  }
+}
