@@ -1,0 +1,80 @@
+{
+ "day": "2026-12-17",
+ "cutoff": "2026-12-17T07:30:00+09:00",
+ "origin": "partial_snapshot",
+ "input_drop": {},
+ "series": {
+  "base": 17,
+  "universe": 43,
+  "basket": 9
+ },
+ "news": {
+  "rss_in_window": 123,
+  "web_extra": 0,
+  "tagged_events": 32
+ },
+ "market": {
+  "state": "NEUTRAL",
+  "confidence": 21.9,
+  "coverage": "17/60",
+  "thermo": 10
+ },
+ "regime_select": null,
+ "ai": {
+  "regime": "UNKNOWN",
+  "sentiment": 52,
+  "theme_view": [
+   "none",
+   "unavailable",
+   "LLM 사용 불가"
+  ]
+ },
+ "rates": {
+  "regime": "FED POLICY REPRICING — Inflation Repricing Not Confirmed",
+  "market_read": [
+   "rule",
+   "none",
+   "API 인증 실패"
+  ],
+  "inflation_read": [
+   "rule",
+   "none",
+   "LLM 사용 불가"
+  ]
+ },
+ "oil": {
+  "regime": "Supply — UNCONFIRMED"
+ },
+ "cockpit": {
+  "now": "NEUTRAL / MIXED"
+ },
+ "market_overview": [
+  "none",
+  "unavailable",
+  "LLM 사용 불가"
+ ],
+ "semiconductor_cycle": {
+  "regime": "EARLY RECOVERY",
+  "composite": 16.6,
+  "market_read": "rule/none"
+ },
+ "vintage": {
+  "market_series": {
+   "data_vintage": "CURRENT_SERIES",
+   "vintage_guaranteed": false,
+   "note": "Yahoo 일봉(수정종가)·FRED 시장금리를 지금 받아 cutoff 에 이미 끝난 봉만 남겼다 — 사후 수정은 드물지만 vintage 가 보장되지는 않는다"
+  },
+  "macro_releases": {
+   "data_vintage": "FRED_REALTIME_AT_CUTOFF",
+   "vintage_guaranteed": true,
+   "note": "CPI·PCE·임금 등은 FRED realtime(그날 vintage)으로 받았다 — 나중 개정치를 쓰지 않는다"
+  },
+  "news": {
+   "timestamp_rule": "published_at <= cutoff",
+   "rss_window_since": "2026-12-15T22:30:00+00:00"
+  },
+  "analyst_views": {
+   "rule": "수기 확인 파일 날짜 <= 그 날짜"
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "selected_regime": "NEUTRAL",
+ "regime_confidence": 38,
+ "selection_status": "NO_ELIGIBLE",
+ "primary_reason": "어느 regime 도 주요 Trigger 를 넘지 않았다. 금요일 미국 기술주가 반등하며 위험선호 factor 가 플러스로 돌아섰고, 가장 가까운 Liquidity Stress 도 기준에 못 미친다.",
+ "alternative_candidates": [],
+ "us_equity_confirmation": "PARTIAL",
+ "korea_equity_confirmation": "CONTRADICTED",
+ "global_equity_confirmation": "PARTIAL",
+ "persistence_assessment": "직전 Daily Snapshot 의 공식 regime 은 Liquidity Stress / Risk-Off 다. 확인 일수를 두지 않는 규칙이라 오늘 NEUTRAL 을 고르면 공식 regime 은 오늘 바로 Neutral / Mixed 로 돌아간다. 신용 스프레드가 더 벌어지면 Liquidity Stress 가 다시 후보가 될 수 있다.",
+ "data_coverage": 81,
+ "selection_rationale": "가장 가까운 Liquidity Stress 는 유동성 factor -0.85 로 기준 -1.0 에 못 미치고, Risk-On 은 위험선호 +0.67 로 기준 +0.8 에 닿지 않는다. 미국은 금요일 기술주와 반도체가 반등하고 VIX 가 내렸지만 S&P 500 은 소폭 상승에 그쳐 부분 확인이고, 한국은 전날 미국 급락을 금요일에 반영해 코스피가 급락했기 때문에 중립 기준과 반대로 나온다. 하이일드 스프레드가 벌어지고 유가가 급락하는 등 신호가 엇갈려 NEUTRAL 로 두고, 확신은 정량값보다 조금 낮게 둔다.",
+ "commentary": "금요일 미국 주식은 기술주와 반도체가 반등하고 VIX 가 내렸지만, 유가 급락에 에너지주가 크게 밀려 지수는 혼조로 끝났다. 한국은 전날 미국 급락을 반영해 코스피가 5% 넘게 내렸다. 위험회피를 이어갈 근거도 위험선호로 돌아설 근거도 기준에 닿지 않아 중립으로 본다."
+}

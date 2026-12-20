@@ -1,0 +1,14 @@
+{
+ "selected_regime": "RISK_ON",
+ "regime_confidence": 55,
+ "selection_status": "TENTATIVE",
+ "primary_reason": "위험선호 factor 가 기준을 넘었고 변동성 · 신용 조건이 통과했다. 미국에서는 대형주 · 기술주 · 소형주 · 반도체가 함께 올랐고 한국도 코스피가 올라 두 시장의 주식 확인이 모두 이루어졌다.",
+ "alternative_candidates": [],
+ "us_equity_confirmation": "CONFIRMED",
+ "korea_equity_confirmation": "CONFIRMED",
+ "global_equity_confirmation": "CONFIRMED",
+ "persistence_assessment": "직전 Daily Snapshot 의 공식 regime 은 Policy Driven 이다. 확인 일수를 두지 않는 규칙이라 오늘 선택한 Risk-On 이 곧 공식 regime 이 된다. Trigger 여유가 작아 다음 거래일에 바로 바뀔 수 있다.",
+ "data_coverage": 81,
+ "selection_rationale": "자격 후보는 Risk-On 하나다(RiskAppetite +0.85, 기준 +0.8). 보조 조건 가운데 변동성과 신용은 통과했고 성장 조건은 통과하지 못했다. 전날 후보였던 Policy-Driven 은 금리 factor 가 0.17 로 내려와 자격을 잃었는데, 월요일 미국채가 장기물 중심으로 소폭 내렸기 때문이다. 주식은 미국 지수와 반도체가 함께 올랐고 한국은 외국인 유입으로 코스피가 올라 후보와 같은 방향이다. 다만 Trigger 여유가 작고, 화요일 아시아 거래에서 10년물 금리가 5% 에 다가섰다는 보도가 있어 금리 부담이 다시 커질 수 있다. 확신은 정량값 수준으로, 상태는 잠정으로 둔다.",
+ "commentary": "화요일 미국 주식은 반도체가 크게 오르며 대형주와 소형주가 함께 올랐고, 변동성은 더 내려가고 신용 스프레드도 좁혀졌다. 한국은 외국인 자금이 들어와 코스피가 올랐고 11월 수출이 반도체 덕에 사상 최대를 기록했다. 위험 선호 환경으로 보지만, Trigger 를 근소하게 넘었고 금리가 다시 오를 조짐이 있어 잠정으로 본다."
+}

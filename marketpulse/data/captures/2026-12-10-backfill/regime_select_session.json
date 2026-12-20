@@ -1,0 +1,14 @@
+{
+ "selected_regime": "NEUTRAL",
+ "regime_confidence": 38,
+ "selection_status": "NO_ELIGIBLE",
+ "primary_reason": "어느 regime 도 주요 Trigger 를 넘지 않았다. 연준은 금리를 올리고 추가 인상을 시사했지만, 미국채 관측은 결정 전 날짜라 금리 factor 에 아직 반영되지 않았고 물가 factor 도 기준에 못 미친다.",
+ "alternative_candidates": [],
+ "us_equity_confirmation": "PARTIAL",
+ "korea_equity_confirmation": "PARTIAL",
+ "global_equity_confirmation": "PARTIAL",
+ "persistence_assessment": "직전 Daily Snapshot 의 공식 regime 은 Neutral / Mixed 다. 확인 일수를 두지 않는 규칙이라 오늘 NEUTRAL 을 고르면 공식 regime 도 Neutral / Mixed 로 유지된다. 연준 결정에 대한 채권 반응이 관측에 들어오면 정책 주도 환경이 다시 후보가 될 수 있다.",
+ "data_coverage": 75,
+ "selection_rationale": "자격 후보가 없다. 가장 가까운 Inflation Shock 은 Inflation +0.66 으로 기준 +1.0 에 못 미치고, 금리 factor 는 0.19 로 Policy-Driven 기준 1.2 와 거리가 크다 — 미국채 마지막 관측이 FOMC 전날이기 때문이다. Risk-On 은 RiskAppetite +0.25 로 기준 +0.8 에 멀다. 미국은 연준 결정 뒤 반도체가 크게 반등했지만 S&P 500 은 제자리였고, 한국은 FOMC 경계로 지수가 내려 두 시장 모두 부분 확인에 그친다. 원유 · 구리 · 금이 마지막 봉이 빠져 계산에서 빠지면서 데이터 커버리지도 낮아, NEUTRAL 로 두고 확신은 정량값보다 낮게 둔다.",
+ "commentary": "연준이 기준금리를 4~4.25% 로 올리고 내년 추가 인상을 시사했다. 수요일 미국 주식은 결정 직후 내렸다가 워시 의장 발언 뒤 낙폭을 만회했고 반도체가 크게 올랐지만, 한국은 결정을 앞둔 경계와 반도체 약세로 내렸다. 채권 반응이 아직 관측에 들어오지 않아 오늘도 중립으로 본다."
+}
