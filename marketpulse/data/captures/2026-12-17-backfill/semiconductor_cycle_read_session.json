@@ -1,0 +1,33 @@
+{
+ "_note": "API 호출 실패(인증) — 같은 컨텍스트(semiconductor_cycle_read_context.json, 12/17 07:30 KST 기준) · 같은 프롬프트 · 같은 검증으로 세션에서 생성. 그 시점 이후 정보는 쓰지 않았다. 화면에는 '세션 생성' 으로 표시된다.",
+ "read": "composite 가 전날보다 조금 올라 EARLY RECOVERY 안에 머물렀지만, 한 주 전 UPSWING 에서 내려온 흐름은 그대로입니다. HBM · 수출 · Spot Premium 이 받치고 범용 현물 약세와 오르는 제품이 없는 breadth 가 제약입니다. 메모리 3사 주가가 현물과 반대로 움직여 Equity Confirm 은 DIVERGENCE 입니다.",
+ "verdict": "현물 약세 속 HBM · 수출 지지로 초기 회복 유지",
+ "support": [
+  {
+   "key": "hbm",
+   "note": "HBM 계약가 앵커 강세"
+  },
+  {
+   "key": "export",
+   "note": "수출 증가 폭 크지만 둔화"
+  },
+  {
+   "key": "spot_premium",
+   "note": "프리미엄 남았지만 축소 중"
+  },
+  {
+   "key": "contract",
+   "note": "계약가 오름세지만 오래됨"
+  }
+ ],
+ "constraint": [
+  {
+   "key": "memory_pricing",
+   "note": "범용 현물 약세 지속"
+  },
+  {
+   "key": "premium_breadth",
+   "note": "오르는 표준 제품 없음"
+  }
+ ]
+}

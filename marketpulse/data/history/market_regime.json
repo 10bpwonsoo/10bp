@@ -6416,6 +6416,97 @@
     "merged": []
    },
    "corrections": []
+  },
+  {
+   "snapshot_date": "2026-12-16",
+   "tab_id": "market_regime",
+   "state": "NEUTRAL",
+   "state_label": "Neutral / Mixed",
+   "state_label_ko": "",
+   "state_score": 15.117714409040982,
+   "confidence": 60.0,
+   "component_scores": {
+    "RiskAppetite": 25.24544006939046,
+    "Volatility": 29.46856089034837,
+    "Growth": 47.268201123580326,
+    "Credit": -24.078394385776715,
+    "KoreaFlow": null,
+    "news": 3.9816682618281414,
+    "factor:Growth": 1.027,
+    "factor:Inflation": 0.711,
+    "factor:Rates": -0.507,
+    "factor:USD": 1.459,
+    "factor:Liquidity": 0.211,
+    "factor:RiskAppetite": 0.516,
+    "factor:Credit": 0.491,
+    "factor:Volatility": -0.607,
+    "factor:China": -0.221
+   },
+   "key_drivers": [
+    "달러 인덱스 +2.4σ",
+    "금 -1.5σ",
+    "브렌트 원유 +1.3σ"
+   ],
+   "data_coverage": 0.7833333333333333,
+   "data_asof": "2026-12-16T22:30:00Z",
+   "missing_components": [
+    "KoreaFlow"
+   ],
+   "history_source": "RECORDED",
+   "calculated_at": "2026-12-21T03:08:33.850059Z",
+   "model_version": "market_regime_v0.1.0",
+   "logic_version": "rules_f647efd0",
+   "is_final": true,
+   "is_locked": true,
+   "is_backfilled": false,
+   "finalization": "daily_close",
+   "summary": "NEUTRAL 60% · 온도 +15",
+   "payload": {
+    "date": "2026-12-16",
+    "as_of": "2026-12-16T22:30:00Z",
+    "label": "NEUTRAL",
+    "secondary_label": null,
+    "confidence": 60.0,
+    "price_temperature": 22.54174517384954,
+    "news_temperature": 3.9816682618281414,
+    "composite": 15.117714409040982,
+    "news_events": 32,
+    "thermo_confidence": 93.14399230879786,
+    "components": {
+     "RiskAppetite": 25.24544006939046,
+     "Volatility": 29.46856089034837,
+     "Growth": 47.268201123580326,
+     "Credit": -24.078394385776715,
+     "KoreaFlow": null,
+     "news": 3.9816682618281414
+    },
+    "band": "neutral",
+    "band_label": "중립",
+    "coverage": 0.7833333333333333,
+    "factors": {
+     "Growth": 1.027,
+     "Inflation": 0.711,
+     "Rates": -0.507,
+     "USD": 1.459,
+     "Liquidity": 0.211,
+     "RiskAppetite": 0.516,
+     "Credit": 0.491,
+     "Volatility": -0.607,
+     "China": -0.221
+    },
+    "hypotheses": {
+     "GEOPOLITICAL_RISK": 0.6
+    },
+    "drivers": [
+     "달러 인덱스 +2.4σ",
+     "금 -1.5σ",
+     "브렌트 원유 +1.3σ"
+    ],
+    "market_date": null,
+    "storage_date": null,
+    "merged": []
+   },
+   "corrections": []
   }
  ]
 }
