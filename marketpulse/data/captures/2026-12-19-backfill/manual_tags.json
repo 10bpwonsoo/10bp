@@ -491,34 +491,14 @@
       "event_type": "other",
       "reason": "현대모비스가 주주들의 지분 반환 청구 1.6조원에도 램프사업 분할을 유지하기로 했다."
     },
-    "85258368a464ebd7": {
-      "themes": [
-        "semiconductor"
-      ],
-      "theme_sentiment": {
-        "semiconductor": 0
-      },
-      "theme_direction": {
-        "semiconductor": "neutral"
-      },
-      "sentiment": 0,
-      "impact": 25,
-      "novelty": 25,
-      "horizon": "short",
-      "event_type": "flow",
-      "reason": "상위 투자자들이 18일 오전 SK하이닉스를 담고 삼성전자를 줄였다."
-    },
     "fce9660f55dfbaa4": {
       "themes": [
-        "semiconductor",
         "ai"
       ],
       "theme_sentiment": {
-        "semiconductor": 0,
         "ai": 10
       },
       "theme_direction": {
-        "semiconductor": "neutral",
         "ai": "up"
       },
       "sentiment": 0,
@@ -544,23 +524,6 @@
       "horizon": "short",
       "event_type": "flow",
       "reason": "올해 마지막 미국 동시 만기일을 맞아 레버리지 ETF 수급이 변수로 꼽혔다."
-    },
-    "e9e62a3db5615fd0": {
-      "themes": [
-        "korea_governance"
-      ],
-      "theme_sentiment": {
-        "korea_governance": 0
-      },
-      "theme_direction": {
-        "korea_governance": "neutral"
-      },
-      "sentiment": 0,
-      "impact": 25,
-      "novelty": 45,
-      "horizon": "long",
-      "event_type": "policy",
-      "reason": "국민연금 2021년 자산 배분 회의록이 공개됐고 시장 충격을 우려해 국내 주식 비중 축소를 최소화했다."
     },
     "de16d0224e06e1fb": {
       "themes": [
@@ -655,23 +618,6 @@
       "horizon": "short",
       "event_type": "earnings",
       "reason": "스텔란티스 현금 소진이 자본 확충 우려를 키웠다(제목)."
-    },
-    "9144a0c2e21b6d54": {
-      "themes": [
-        "rates"
-      ],
-      "theme_sentiment": {
-        "rates": 0
-      },
-      "theme_direction": {
-        "rates": "neutral"
-      },
-      "sentiment": -10,
-      "impact": 30,
-      "novelty": 40,
-      "horizon": "medium",
-      "event_type": "macro",
-      "reason": "서울 강남4구 아파트값이 올해 상승분을 사실상 모두 반납했다."
     }
   }
 }
