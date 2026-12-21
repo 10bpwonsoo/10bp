@@ -5510,6 +5510,76 @@
     "stress": "LOW"
    },
    "corrections": []
+  },
+  {
+   "snapshot_date": "2026-12-18",
+   "tab_id": "ai_regime",
+   "state": "confirmed_risk_on",
+   "state_label": "CONFIRMED AI RISK-ON",
+   "state_label_ko": "AI 위험선호 확인",
+   "state_score": 82.9,
+   "confidence": 82.9,
+   "component_scores": {
+    "basket_z_5d": 2.03,
+    "rel_ndx_5d": 6.0,
+    "rel_ndx_z_5d": 2.07,
+    "breadth_ma20": 88.0,
+    "news_tone": 3.0,
+    "driver:macro_rates": -42.4,
+    "driver:broad_risk_off": 82.9,
+    "driver:semi_cycle": 38.4,
+    "driver:ai_narrative": 24.5,
+    "driver:ai_fundamental_stress": 63.9
+   },
+   "key_drivers": [
+    "Broad Risk-Off +83 CONFIRMED",
+    "AI-specific Fundamental Stress +64 CONFIRMED",
+    "Macro / Rates -42 CONTRADICTED"
+   ],
+   "data_coverage": 1.0,
+   "data_asof": "2026-12-18T22:30:00Z",
+   "missing_components": [],
+   "history_source": "RECORDED",
+   "calculated_at": "2026-12-21T03:13:45.289686Z",
+   "model_version": "ai_regime_v0.1.0",
+   "logic_version": "rules_5be636bd",
+   "is_final": true,
+   "is_locked": true,
+   "is_backfilled": false,
+   "finalization": "daily_close",
+   "summary": "AI 위험선호 확인. AI 바스켓 절대 상승(+2.0σ·5일, 5일 +12.1%) · Nasdaq 100 대비 outperform(5일 +6.0%p, 상대 z +2.1σ) 가장 큰 driver 는 시장 전반 위험회피(+83, driver 방향(상승)과 AI 바스켓(+2.0σ)이 같다.) breadth 88%(widening). 뉴스×가격 UNCLEAR. AI 고유 스트레스 LOW.",
+   "payload": {
+    "leadership": [
+     "networking",
+     "compute",
+     "software",
+     "dc_infra"
+    ],
+    "lagging": [],
+    "leader_1w": "networking_infra",
+    "breadth_trend": "widening",
+    "breadth_ma20": 88.0,
+    "price_confirmation": "STRONG",
+    "fundamental_confirmation": "STRONG",
+    "narrative": "unclear",
+    "ai_vs_market": "outperform",
+    "abs_direction": "up",
+    "dominant": "broad_risk_off",
+    "status_strip": {
+     "narrative": "NEUTRAL",
+     "relative": "STRONG",
+     "price": "STRONG",
+     "semi": "STRONG",
+     "infra": "STRONG",
+     "software": "STRONG",
+     "breadth": "WIDENING",
+     "macro": "TAILWIND",
+     "fundamental": "STRONG"
+    },
+    "subtitle": "CONFIRMED AI RISK-ON / FUNDAMENTALS CONFIRMED",
+    "stress": "LOW"
+   },
+   "corrections": []
   }
  ]
 }
