@@ -1321,3 +1321,22 @@ bb16287 feat(P0): Market Pulse AI 데이터 계약·MOCK 파이프라인·API·C
   - 반도체 사이클이 낮아진 이유: 계약가가 STALE 이라 점수를 절반만 반영했고, 메모리 3사 주가가 다시 모두 내렸다.
 - 세션본 7종 검증 통과. history 7개 파일 +1행(기존 변화 0), regime_state/2026-12-15.json 생성, PARTIAL 은 superseded/ 로. 전체 pytest 통과.
 - 배포: 자산 12/16 372,769 B, build_id 409d72df54b01120, 게시 V148.
+
+## 2026-12-17 · 12-18 · 12-19 — Daily Snapshot (아침 PARTIAL 3일 → 사용자 요청으로 12/21 확정)
+
+- 아침 정기 실행은 세 날 모두 PARTIAL 이었다(Yahoo 429 로 SPX · NDX 결측, basket 15~17%). 배포하지 않았다.
+- 사용자 요청("17,18,19 업데이트해")으로 12/21 01:26~03:05Z 에 12/19 입력을 다시 받았다:
+  - 전체 `--retry-stale` 1회 → `--only base` 2회(첫 번째는 백그라운드 시간 제한으로 중단, 남은 .lock 을 지우고 다시) → `--only universe,basket` 1회.
+  - Yahoo 회로는 01:31Z · 01:56Z · 02:17Z 에 열렸다. 최종 FULL: base 47/60, universe 93/101, basket 52/52.
+  - 12/17 · 12/18 은 `collector adopt --from inputs/2026-12-19` 로 가져와 각 07:30 KST 로 잘랐다. 둘 다 FULL(핵심 100%).
+  - 12/19 태그에서 방향 0 테마를 뺐다(규칙: up/down 만). 테마가 남지 않은 3건은 제외했다(33건).
+- 결과:
+  - 12/17(미국 12/16 수 종가): 반도체 급등에 S&P +1.17%, SOXX +6.57%. 유가 Trigger 로 Geopolitical Risk 가 유일한 후보였지만 보조 · 주식 확인이 약해 NEUTRAL(낮은 확신 60). 공식 Neutral / Mixed 유지.
+  - 12/18(미국 12/17 목 종가): 엔비디아 +12% · S&P +3.19% · 나스닥100 +4.39%, 유조선 피격에 브렌트 +4.04%. RISK_ON(잠정 70) 선택 — 공식 regime Neutral / Mixed → Risk-On 전환. 전환 이유 세션본을 썼다.
+  - 12/19(미국 12/18 금 종가): S&P +1.46%, 하이일드 스프레드 −18bp. RISK_ON(잠정 66) — 공식 Risk-On 유지.
+  - 반도체 사이클 EARLY RECOVERY 19.2 → 22.2 → 17.0. AI TRADE 세 날 모두 CONFIRMED AI RISK-ON(센티 63 · 83 · 77).
+- 정정(사용자 승인): 12/17 · 12/18 해설에 미국 거래일 요일을 하루씩 어긋나게 적었다(12/16 수 → '화요일' 등).
+  `archive correct` 로 12/17 · 12/18 과, 12/18 전환 문장이 실린 12/19 cockpit 기록을 고쳤다. 이전 파일은 superseded/ 에 있다.
+  숫자 · 판정 · history 는 그대로다. regime_state/2026-12-17.json(한 번 쓰는 로그)의 전환 문장은 고치지 않았다.
+- 세션본 검증 통과. history 7개 파일은 날짜마다 +1행(기존 변화 0). regime_state 2026-12-16 · 17 · 18 생성. 전체 pytest 통과.
+- 배포: 자산 12/17 384,925 B · 12/18 387,697 B · 12/19 379,981 B(v3), build_id 00449a68fa139e9f.
