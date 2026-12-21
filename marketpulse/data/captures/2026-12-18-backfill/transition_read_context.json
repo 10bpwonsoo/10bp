@@ -1,0 +1,397 @@
+{
+ "snapshot_date": "2026-12-18",
+ "market_date": "2026-12-17",
+ "cutoff": "2026-12-18T07:30:00+09:00",
+ "transition": {
+  "kind": "entry",
+  "from": "Neutral / Mixed",
+  "to": "Risk-On",
+  "exit_streak": 0,
+  "exit_required": 1,
+  "entry_streak": 1,
+  "entry_required": 1,
+  "support_today": "NA",
+  "support_reasons": [
+   "그날 선택이 곧 공식 regime 이다 — 이탈 · 진입 확인 일수를 두지 않는다(2026-11-20 Daily Snapshot~)"
+  ]
+ },
+ "recent_daily_states": [
+  {
+   "date": "2026-12-11",
+   "candidate": "Neutral / Mixed",
+   "official": "Neutral / Mixed",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-14",
+   "candidate": "Neutral / Mixed",
+   "official": "Neutral / Mixed",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-15",
+   "candidate": "Neutral / Mixed",
+   "official": "Neutral / Mixed",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-16",
+   "candidate": "Neutral / Mixed",
+   "official": "Neutral / Mixed",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-17",
+   "candidate": "Risk-On",
+   "official": "Risk-On",
+   "support": "NA"
+  }
+ ],
+ "factors_prev_vs_today": {
+  "RiskAppetite": {
+   "prev": 0.52,
+   "today": 1.47
+  },
+  "Liquidity": {
+   "prev": 0.21,
+   "today": 0.21
+  },
+  "Rates": {
+   "prev": -0.51,
+   "today": 0.87
+  },
+  "Inflation": {
+   "prev": 0.71,
+   "today": 1.6
+  },
+  "Credit": {
+   "prev": 0.49,
+   "today": -0.49
+  }
+ },
+ "today_drivers": [
+  {
+   "label": "EQUITY DIRECTION",
+   "direction": "up",
+   "strength": 0.84,
+   "why": "지수가 넓게 오른다 — 위험선호가 주식으로 들어온다.",
+   "evidence": [
+    {
+     "label": "S&P 500",
+     "z": 2.5,
+     "display": "+3.19%"
+    },
+    {
+     "label": "Nasdaq 100",
+     "z": 2.2,
+     "display": "+4.39%"
+    },
+    {
+     "label": "Russell 2000",
+     "z": 1.8,
+     "display": "+2.34%"
+    },
+    {
+     "label": "KOSPI",
+     "z": 0.8,
+     "display": ""
+    }
+   ]
+  },
+  {
+   "label": "OIL",
+   "direction": "up",
+   "strength": 0.76,
+   "why": "유가 상승이 물가 기대와 에너지 주식으로 번진다.",
+   "evidence": [
+    {
+     "label": "브렌트 원유",
+     "z": 1.4,
+     "display": ""
+    },
+    {
+     "label": "WTI 원유",
+     "z": 1.5,
+     "display": ""
+    },
+    {
+     "label": "Energy",
+     "z": 1.6,
+     "display": ""
+    }
+   ]
+  },
+  {
+   "label": "AI / SEMI RELATIVE",
+   "direction": "up",
+   "strength": 0.8,
+   "why": "시장 Risk-Off 에도 AI infrastructure 일부(장비·패키징)는 상대강도를 유지한다.",
+   "evidence": [
+    {
+     "label": "AI 바스켓 / Nasdaq 상대",
+     "z": 1.8,
+     "display": "(5일)"
+    },
+    {
+     "label": "Semiconductors",
+     "z": 2.1,
+     "display": "+8.73% (5일)"
+    },
+    {
+     "label": "Semiconductor Equipment / Nasdaq 상대",
+     "z": 0.9,
+     "display": "(5일)"
+    }
+   ]
+  },
+  {
+   "label": "LONG-END RATES",
+   "direction": "up",
+   "strength": 0.51,
+   "why": "기대인플레이션이 같이 올라 물가 리프라이싱 성격의 금리 상승이다.",
+   "evidence": [
+    {
+     "label": "US 10Y Yield",
+     "z": 1.0,
+     "display": ""
+    },
+    {
+     "label": "US 30Y Yield",
+     "z": 1.2,
+     "display": ""
+    },
+    {
+     "label": "US 10Y Real Yield (TIPS)",
+     "z": 0.7,
+     "display": ""
+    },
+    {
+     "label": "US 10Y Breakeven",
+     "z": 1.2,
+     "display": ""
+    }
+   ]
+  },
+  {
+   "label": "CREDIT STRESS",
+   "direction": "down",
+   "strength": -0.33,
+   "why": "신용여건 완화가 위험자산을 지지한다.",
+   "evidence": [
+    {
+     "label": "US HY OAS",
+     "z": 0.8,
+     "display": "(5일)"
+    },
+    {
+     "label": "VIX",
+     "z": -1.4,
+     "display": "(5일)"
+    },
+    {
+     "label": "S&P 500",
+     "z": 2.5,
+     "display": "+3.19%"
+    }
+   ]
+  }
+ ],
+ "key_variables": [
+  {
+   "label": "S&P 500",
+   "z": 2.5,
+   "change": "+3.19%"
+  },
+  {
+   "label": "Nasdaq 100",
+   "z": 2.2,
+   "change": "+4.39%"
+  },
+  {
+   "label": "Russell 2000",
+   "z": 1.8,
+   "change": "+2.34%"
+  },
+  {
+   "label": "VIX",
+   "z": -1.3,
+   "change": ""
+  }
+ ],
+ "cross_asset_z": [
+  {
+   "asset": "Equity",
+   "instrument": "S&P 500",
+   "z": 2.5,
+   "arrow": "↑↑"
+  },
+  {
+   "asset": "Rates",
+   "instrument": "US 10Y Yield",
+   "z": 1.0,
+   "arrow": "↑"
+  },
+  {
+   "asset": "Credit",
+   "instrument": "US HY OAS",
+   "z": 0.8,
+   "arrow": "→"
+  },
+  {
+   "asset": "Volatility",
+   "instrument": "VIX",
+   "z": -1.4,
+   "arrow": "↓"
+  },
+  {
+   "asset": "USD",
+   "instrument": "달러 인덱스",
+   "z": -1.9,
+   "arrow": "↓"
+  },
+  {
+   "asset": "Oil",
+   "instrument": "브렌트 원유",
+   "z": 1.4,
+   "arrow": "↑"
+  },
+  {
+   "asset": "Gold",
+   "instrument": "금",
+   "z": 1.8,
+   "arrow": "↑"
+  }
+ ],
+ "equity_broad_risk_on_basis": {
+  "us": {
+   "status": "STRONG",
+   "score": 0.63
+  },
+  "kr": {
+   "status": "PARTIAL",
+   "score": 0.04
+  }
+ },
+ "selection_today": {
+  "selected": "RISK_ON",
+  "commentary": "수요일 미국 주식은 엔비디아 급등을 앞세운 반도체 랠리로 S&P 500 과 Nasdaq 이 크게 올랐고, 한국도 코스피가 이틀째 올라 5153 으로 마감했다. 유가 급등과 물가 압력도 있었지만 주식은 성장주 중심의 위험선호로 반응해 Risk-On 이 시장을 가장 잘 설명한다. 다만 한국은 반도체 외 업종의 참여가 약하고 마이크론이 시간외에서 내려 확신은 잠정이다.",
+  "primary_reason": "수요일 미국 주식이 반도체 주도로 크게 오르며 위험선호 factor 가 Trigger 를 크게 넘었고, 변동성 · 성장 · 신용 보조 조건도 모두 통과했다. 미국은 강하게 확인되지만 한국은 코스피가 올랐어도 경기민감 업종과 확산이 약해 부분 확인이다."
+ },
+ "events": [
+  {
+   "date": "2026-12-10",
+   "title": "CPI",
+   "result": "INLINE"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "FOMC",
+   "result": "HAWKISH HIKE"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "NFP",
+   "result": "MIXED"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "PCE",
+   "result": "HOT"
+  },
+  {
+   "date": "2026-12-09",
+   "bank": "FED",
+   "decision": "HIKE",
+   "tone": "HAWKISH"
+  },
+  {
+   "date": "2026-12-17",
+   "bank": "ECB",
+   "decision": "HIKE",
+   "tone": "HAWKISH"
+  },
+  {
+   "date": "2026-10-30",
+   "bank": "BOJ",
+   "decision": "HOLD",
+   "tone": "NEUTRAL"
+  },
+  {
+   "date": "2026-11-26",
+   "bank": "BOK",
+   "decision": "HIKE",
+   "tone": "HAWKISH"
+  }
+ ],
+ "news": [
+  {
+   "title": "마이크론 실적발표 앞두고…나스닥 4%, 엔비디아 11%·AMD 10% 급등세 [월가 업&다운]",
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "sentiment": 40,
+   "summary": "마이크론 실적을 앞두고 나스닥이 4%, 엔비디아가 11%, AMD 가 10% 급등했다(제목)."
+  },
+  {
+   "title": "AI 반도체 이틀째 질주…상무장관 옹호에 엔비디아 12%↑ [뉴욕증시 브리핑]",
+   "themes": [
+    "semiconductor",
+    "ai",
+    "china"
+   ],
+   "sentiment": 35,
+   "summary": "AI 반도체가 이틀째 급등했고 상무장관 옹호 발언에 엔비디아가 12% 올랐다(제목)."
+  },
+  {
+   "title": "중동 유조선 피격에…국제유가 4% 넘게 급등",
+   "themes": [
+    "oil",
+    "geopolitical_risk"
+   ],
+   "sentiment": -15,
+   "summary": "중동에서 유조선이 피격돼 국제유가가 4% 넘게 급등했다(제목)."
+  },
+  {
+   "title": "700억달러 기대했는데…마이크론, 깜짝 실적에도 주가는 하락",
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "sentiment": -15,
+   "summary": "마이크론이 깜짝 실적을 냈지만 700억 달러를 기대한 시장 눈높이에 못 미쳐 주가는 하락했다(제목)."
+  },
+  {
+   "title": "[속보] 코스피, 2.3% 오른 5153 마감…이틀 연속 상승",
+   "themes": [
+    "semiconductor"
+   ],
+   "sentiment": 30,
+   "summary": "코스피가 2.3% 올라 5153 에서 마감하며 이틀 연속 상승했다(제목)."
+  },
+  {
+   "title": "뉴욕 증시 급등했지만…'기대 이하' 마이크론 실적 전망이 발목 잡나 [월가 업&다운]",
+   "themes": [
+    "semiconductor"
+   ],
+   "sentiment": -10,
+   "summary": "뉴욕 증시가 급등했지만 기대에 못 미친 마이크론 실적 가이던스가 부담이 될 수 있다(제목)."
+  },
+  {
+   "title": "코스피, 2%대 상승해 5100선…SK하이닉스 4%↑",
+   "themes": [
+    "semiconductor"
+   ],
+   "sentiment": 30,
+   "summary": "코스피가 2%대 올라 5100선이 됐고 SK하이닉스가 4% 올랐다(제목)."
+  },
+  {
+   "title": "[마켓라이브] 美 반도체 급등에 코스피 5100선...SK하이닉스 4%대 상승",
+   "themes": [
+    "semiconductor"
+   ],
+   "sentiment": 30,
+   "summary": "미국 반도체 급등에 코스피가 5100선으로 올랐고 SK하이닉스가 4%대 상승했다(제목)."
+  }
+ ]
+}

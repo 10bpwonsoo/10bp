@@ -7666,6 +7666,111 @@
     }
    },
    "corrections": []
+  },
+  {
+   "snapshot_date": "2026-12-17",
+   "tab_id": "rates_regime",
+   "state": "inflation_repricing",
+   "state_label": "INFLATION REPRICING — Inflation Repricing Confirmed",
+   "state_label_ko": "",
+   "state_score": 74.2,
+   "confidence": 74.2,
+   "component_scores": {
+    "driver:inflation_repricing": 74.2,
+    "driver:fed_policy": -8.3,
+    "driver:growth": 67.7,
+    "driver:term_premium": 35.9,
+    "driver:risk_liquidity": 23.9,
+    "rate_move_z": 1.04,
+    "rate_change_5d_bp": -2.0,
+    "inflation:realized": 25.5,
+    "inflation:implied": 68.2,
+    "inflation:energy": 56.3,
+    "inflation:wages": 36.0,
+    "inflation:fx": 97.8
+   },
+   "key_drivers": [
+    "Inflation Repricing +74 CONFIRMED",
+    "Growth +68 CONFIRMED",
+    "Term Premium / Supply +36 CONFIRMED"
+   ],
+   "data_coverage": 0.9334,
+   "data_asof": "2026-12-17T22:30:00Z",
+   "missing_components": [],
+   "history_source": "RECORDED",
+   "calculated_at": "2026-12-21T03:11:05.450416Z",
+   "model_version": "rates_regime_v0.1.0",
+   "logic_version": "rules_bfef6686",
+   "is_final": true,
+   "is_locked": true,
+   "is_backfilled": false,
+   "finalization": "daily_close",
+   "summary": "금리를 움직이는 증거는 물가 리프라이싱 쪽이 가장 크다(+74, STRONG) — 성장 +68 보다 6 앞선다. 물가 리프라이싱은 확인됨(+74). 상태: driver 방향(상승)과 10년 금리(+1.0σ)가 같다.",
+   "payload": {
+    "regime_label": "INFLATION REPRICING — Inflation Repricing Confirmed",
+    "dominant": "inflation_repricing",
+    "runner_up": "growth",
+    "margin": 6.5,
+    "signal_strength_label": "STRONG",
+    "drivers": {
+     "inflation_repricing": {
+      "label": "Inflation Repricing",
+      "score": 74.2,
+      "status": "CONFIRMED",
+      "coverage": 0.849
+     },
+     "fed_policy": {
+      "label": "Fed Policy",
+      "score": -8.3,
+      "status": "UNCONFIRMED",
+      "coverage": 0.818
+     },
+     "growth": {
+      "label": "Growth",
+      "score": 67.7,
+      "status": "CONFIRMED",
+      "coverage": 1.0
+     },
+     "term_premium": {
+      "label": "Term Premium / Supply",
+      "score": 35.9,
+      "status": "CONFIRMED",
+      "coverage": 1.0
+     },
+     "risk_liquidity": {
+      "label": "Risk / Liquidity",
+      "score": 23.9,
+      "status": "UNCONFIRMED",
+      "coverage": 1.0
+     }
+    },
+    "confirmations": {
+     "Breakeven (기대인플레)": "CONFIRMED",
+     "Oil": "CONFIRMED",
+     "Commodities (구리)": "CONFIRMED",
+     "USD": "NOT_CONFIRMED",
+     "Rates — 2Y": "CONFIRMED",
+     "Rates — 10Y / 30Y": "CONFIRMED",
+     "Equities (S&P)": "NOT_CONFIRMED",
+     "Growth / Tech (Nasdaq)": "NOT_CONFIRMED",
+     "Banks (XLF)": "MIXED",
+     "HY OAS": "MIXED",
+     "VIX": "MIXED",
+     "Gold": "CONFIRMED"
+    },
+    "implication": "기대인플레이션이 금리를 끌어올리는 국면 — 원자재·기대인플레·단기물이 같이 오른다.",
+    "inflation_status": "CONFIRMED",
+    "rate_direction": "up",
+    "curve": "bear_steepening",
+    "inflation_components": {
+     "realized": "up",
+     "implied": "up",
+     "energy": "up",
+     "wages": "up",
+     "fx": "up"
+    }
+   },
+   "corrections": []
   }
  ]
 }

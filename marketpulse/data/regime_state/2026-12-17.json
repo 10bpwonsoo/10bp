@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-17",
+ "snapshot_date": "2026-12-18",
+ "logic_version": "same_day_v1",
+ "observation": {
+  "candidate": "risk_on",
+  "candidate_state": "RISK_ON",
+  "raw_signal": "RISK_ON",
+  "factors": {
+   "Growth": 1.055,
+   "Inflation": 1.605,
+   "Rates": 0.872,
+   "USD": -0.165,
+   "Liquidity": 0.211,
+   "RiskAppetite": 1.466,
+   "Credit": -0.494,
+   "Volatility": -0.749,
+   "China": -0.027
+  },
+  "equity_broad": {
+   "us": 0.634,
+   "kr": 0.039
+  }
+ },
+ "state": {
+  "logic_version": "same_day_v1",
+  "snapshot_date": "2026-12-18",
+  "date": "2026-12-17",
+  "official": "risk_on",
+  "previous_official": "neutral",
+  "candidate": "risk_on",
+  "candidate_state": "RISK_ON",
+  "raw_signal": "RISK_ON",
+  "support": "NA",
+  "support_reasons": [
+   "그날 선택이 곧 공식 regime 이다 — 이탈 · 진입 확인 일수를 두지 않는다(2026-11-20 Daily Snapshot~)"
+  ],
+  "equity": null,
+  "exit_streak": 0,
+  "exit_required": 1,
+  "exit_confirmed": false,
+  "exited_regime": null,
+  "entry_regime": "risk_on",
+  "entry_streak": 1,
+  "entry_required": 1,
+  "entry_confirmed": true,
+  "changed": true,
+  "change_kind": "entry",
+  "counted": true
+ },
+ "transition_comment": {
+  "text": "수요일 미국 주식이 반도체 랠리로 크게 오르며 위험선호 factor 가 +0.52 에서 +1.47 로 올라 RISK-ON Trigger 를 넘었습니다. 변동성 · 성장 · 신용 보조 조건도 모두 통과했고 미국 주식 확인이 강해 오늘 선택이 Risk-On 이 됐습니다. 그래서 공식 레짐은 Neutral / Mixed 에서 Risk-On 으로 바뀌었습니다.",
+  "source": "session",
+  "generated_at": "2026-12-21T03:11:05.683527+00:00",
+  "reason": "API 호출 실패(LLM 사용 불가) — 같은 컨텍스트·프롬프트·검증으로 세션 생성"
+ },
+ "written_at": "2026-12-21T03:11:05.683577+00:00"
+}
