@@ -1340,3 +1340,17 @@ bb16287 feat(P0): Market Pulse AI 데이터 계약·MOCK 파이프라인·API·C
   숫자 · 판정 · history 는 그대로다. regime_state/2026-12-17.json(한 번 쓰는 로그)의 전환 문장은 고치지 않았다.
 - 세션본 검증 통과. history 7개 파일은 날짜마다 +1행(기존 변화 0). regime_state 2026-12-16 · 17 · 18 생성. 전체 pytest 통과.
 - 배포: 자산 12/17 384,925 B · 12/18 387,697 B · 12/19 379,981 B(v3), build_id 00449a68fa139e9f.
+
+## 2026-12-22 — Daily Snapshot (정기 실행, 확정 · 배포)
+
+- 수집 2회(첫 실행 20분 + `--retry-stale` 1회). Yahoo 는 429 가 잦았지만 회로는 열리지 않았다(성공률 98%). 판정 FULL(핵심 100%).
+  - MISSING base 13개는 KRX 403(12/19 와 같은 계열). STALE universe 11개(원자재 선물, 마지막 봉 12/18)는 계산에서 뺐다.
+  - 11월 이후 2거래일 넘게 비는 계열 없음. scan_units 는 알려진 VIX 2026-11-05 만.
+- 기사: 창 12/19 07:30 ~ 12/22 07:30 KST, RSS 173건(12/19 수집분 병합) 중 51건 수기 태깅.
+- 결과(미국 12/21 월 종가):
+  - S&P +0.66%(나흘째 상승), 나스닥100 +0.26%, SOXX −0.82%. 한국 12/21 코스피 +2.72%(기관 순유입 · 현대차 급등).
+  - 위험선호 factor 가 +1.28 → +0.38 로 내려 RISK-ON Trigger(0.8) 아래가 됐다. 자격 후보 없음 → NEUTRAL(NO_ELIGIBLE, 53).
+  - 공식 regime Risk-On → Neutral / Mixed 전환. 전환 이유 세션본을 썼다. 주식 확인은 미국 · 한국 · Global 모두 CONFIRMED.
+  - AI TRADE CONFIRMED AI RISK-ON(센티 79), 금리 RISK-OFF FLIGHT TO QUALITY(미국채 12/18 관측), 유가 Macro / Liquidity UNCONFIRMED, 반도체 사이클 EARLY RECOVERY 17.0 → UPSWING 25.0.
+- 세션본 8종 검증 통과. history 7개 파일 +1행(기존 변화 0), regime_state/2026-12-21.json 생성. 전체 pytest 통과.
+- 배포: 자산 12/22 386,817 B, build_id e531d73d9584ce22.

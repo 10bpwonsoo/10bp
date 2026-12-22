@@ -664,6 +664,19 @@
     "source_sha256": "91ba694b42c46c65383c1f0463ce73d90302092c598df66ac37ec34a5241254c",
     "registered_at": "2026-12-21T07:57:47Z"
    }
+  ],
+  "2026-12-22": [
+   {
+    "data_version": 1,
+    "asset_id": "13c438e34737ca893843541d7c02cb74",
+    "url": "/_blob/13c438e34737ca893843541d7c02cb74",
+    "file_sha256": "eb73b085c91ef61684e48290d68880ba8e8c439d763af8a21a476ea11466bae4",
+    "file_bytes": 386817,
+    "text_sha256": "127adbc4b0e173eaba78f44431f3b6de9f615b4a476e03f6a2b8bb94185a5b1e",
+    "text_bytes": 1721170,
+    "source_sha256": "127adbc4b0e173eaba78f44431f3b6de9f615b4a476e03f6a2b8bb94185a5b1e",
+    "registered_at": "2026-12-22T00:32:39Z"
+   }
   ]
  }
 }
