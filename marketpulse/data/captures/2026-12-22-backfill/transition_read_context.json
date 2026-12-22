@@ -1,0 +1,393 @@
+{
+ "snapshot_date": "2026-12-22",
+ "market_date": "2026-12-21",
+ "cutoff": "2026-12-22T07:30:00+09:00",
+ "transition": {
+  "kind": "exit",
+  "from": "Risk-On",
+  "to": "Neutral / Mixed",
+  "exit_streak": 1,
+  "exit_required": 1,
+  "entry_streak": 0,
+  "entry_required": 1,
+  "support_today": "NA",
+  "support_reasons": [
+   "그날 선택이 곧 공식 regime 이다 — 이탈 · 진입 확인 일수를 두지 않는다(2026-11-20 Daily Snapshot~)"
+  ]
+ },
+ "recent_daily_states": [
+  {
+   "date": "2026-12-15",
+   "candidate": "Neutral / Mixed",
+   "official": "Neutral / Mixed",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-16",
+   "candidate": "Neutral / Mixed",
+   "official": "Neutral / Mixed",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-17",
+   "candidate": "Risk-On",
+   "official": "Risk-On",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-18",
+   "candidate": "Risk-On",
+   "official": "Risk-On",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-21",
+   "candidate": "Neutral / Mixed",
+   "official": "Neutral / Mixed",
+   "support": "NA"
+  }
+ ],
+ "factors_prev_vs_today": {
+  "RiskAppetite": {
+   "prev": 1.28,
+   "today": 0.38
+  },
+  "Liquidity": {
+   "prev": 1.59,
+   "today": 0.57
+  },
+  "Rates": {
+   "prev": 1.59,
+   "today": -0.11
+  },
+  "Inflation": {
+   "prev": 0.21,
+   "today": 0.35
+  },
+  "Credit": {
+   "prev": -2.43,
+   "today": -0.88
+  }
+ },
+ "today_drivers": [
+  {
+   "label": "CREDIT STRESS",
+   "direction": "down",
+   "strength": -0.83,
+   "why": "신용여건 완화가 위험자산을 지지한다.",
+   "evidence": [
+    {
+     "label": "US HY OAS",
+     "z": -1.3,
+     "display": "-6.0bp (5일)"
+    },
+    {
+     "label": "VIX",
+     "z": -1.9,
+     "display": "(5일)"
+    },
+    {
+     "label": "S&P 500",
+     "z": 2.3,
+     "display": "(5일)"
+    }
+   ]
+  },
+  {
+   "label": "EQUITY DIRECTION",
+   "direction": "up",
+   "strength": 0.81,
+   "why": "지수가 넓게 오른다 — 위험선호가 주식으로 들어온다.",
+   "evidence": [
+    {
+     "label": "S&P 500",
+     "z": 2.3,
+     "display": "(5일)"
+    },
+    {
+     "label": "Nasdaq 100",
+     "z": 2.3,
+     "display": "(5일)"
+    },
+    {
+     "label": "Russell 2000",
+     "z": 1.3,
+     "display": "(5일)"
+    },
+    {
+     "label": "KOSPI",
+     "z": 1.0,
+     "display": "+2.72%"
+    }
+   ]
+  },
+  {
+   "label": "VOLATILITY",
+   "direction": "down",
+   "strength": -0.65,
+   "why": "변동성이 가라앉으며 위험 감수 여력이 회복된다.",
+   "evidence": [
+    {
+     "label": "VIX",
+     "z": -1.9,
+     "display": "(5일)"
+    },
+    {
+     "label": "MOVE 채권변동성",
+     "z": -0.7,
+     "display": "(5일)"
+    },
+    {
+     "label": "VIX − S&P 실현변동성",
+     "z": -1.2,
+     "display": "(5일)"
+    }
+   ]
+  },
+  {
+   "label": "AI / SEMI RELATIVE",
+   "direction": "up",
+   "strength": 0.73,
+   "why": "시장 Risk-Off 에도 AI infrastructure 일부(장비·패키징)는 상대강도를 유지한다.",
+   "evidence": [
+    {
+     "label": "AI 바스켓 / Nasdaq 상대",
+     "z": 1.8,
+     "display": "(5일)"
+    },
+    {
+     "label": "Semiconductors",
+     "z": 1.9,
+     "display": "(5일)"
+    },
+    {
+     "label": "Semiconductor Equipment / Nasdaq 상대",
+     "z": 0.5,
+     "display": "(5일)"
+    }
+   ]
+  },
+  {
+   "label": "US DOLLAR",
+   "direction": "down",
+   "strength": -0.62,
+   "why": "달러 약세 — 신흥국·원화 자산에 순풍.",
+   "evidence": [
+    {
+     "label": "달러 인덱스",
+     "z": -0.6,
+     "display": ""
+    },
+    {
+     "label": "USD/KRW",
+     "z": -1.9,
+     "display": "-1.06%"
+    },
+    {
+     "label": "USD/JPY",
+     "z": -1.4,
+     "display": "-0.40%"
+    }
+   ]
+  }
+ ],
+ "key_variables": [
+  {
+   "label": "Copper/Gold Ratio",
+   "z": 2.2,
+   "change": "+3.09%"
+  },
+  {
+   "label": "EUR/USD",
+   "z": 1.9,
+   "change": "+0.55%"
+  },
+  {
+   "label": "USD/KRW",
+   "z": -1.9,
+   "change": "-1.06%"
+  },
+  {
+   "label": "USD/JPY",
+   "z": -1.4,
+   "change": "-0.40%"
+  }
+ ],
+ "cross_asset_z": [
+  {
+   "asset": "Equity",
+   "instrument": "S&P 500",
+   "z": 2.3,
+   "arrow": "↑↑"
+  },
+  {
+   "asset": "Rates",
+   "instrument": "US 10Y Yield",
+   "z": 0.8,
+   "arrow": "→"
+  },
+  {
+   "asset": "Credit",
+   "instrument": "US HY OAS",
+   "z": -1.3,
+   "arrow": "↓"
+  },
+  {
+   "asset": "Volatility",
+   "instrument": "VIX",
+   "z": -1.9,
+   "arrow": "↓"
+  },
+  {
+   "asset": "USD",
+   "instrument": "달러 인덱스",
+   "z": -0.6,
+   "arrow": "→"
+  },
+  {
+   "asset": "Oil",
+   "instrument": "브렌트 원유",
+   "z": 1.0,
+   "arrow": "↑"
+  },
+  {
+   "asset": "Gold",
+   "instrument": "금",
+   "z": -0.4,
+   "arrow": "→"
+  }
+ ],
+ "equity_broad_risk_on_basis": {
+  "us": {
+   "status": "CONFIRMED",
+   "score": 0.32
+  },
+  "kr": {
+   "status": "CONFIRMED",
+   "score": 0.29
+  }
+ },
+ "selection_today": {
+  "selected": "NEUTRAL",
+  "commentary": "월요일 미국 주식은 S&P 500 이 소폭 올라 나흘째 상승했지만 반도체는 쉬어 갔고, 위험선호 신호도 지난주보다 약해졌다. 한국은 기관 자금 유입과 현대차 급등에 코스피가 2%대 올랐다. 주식은 강하지만 어느 환경도 기준을 넘지 않아 중립으로 본다.",
+  "primary_reason": "어느 regime 도 주요 Trigger 를 넘지 않았다. 월요일 미국 주식이 소폭 오르는 데 그쳐 위험선호 factor 가 크게 내려왔고, 가장 가까운 RISK-ON 기준에 못 미친다."
+ },
+ "events": [
+  {
+   "date": "2026-12-10",
+   "title": "CPI",
+   "result": "INLINE"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "FOMC",
+   "result": "HAWKISH HIKE"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "NFP",
+   "result": "MIXED"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "PCE",
+   "result": "HOT"
+  },
+  {
+   "date": "2026-12-09",
+   "bank": "FED",
+   "decision": "HIKE",
+   "tone": "HAWKISH"
+  },
+  {
+   "date": "2026-12-17",
+   "bank": "ECB",
+   "decision": "HIKE",
+   "tone": "HAWKISH"
+  },
+  {
+   "date": "2026-12-18",
+   "bank": "BOJ",
+   "decision": "HIKE",
+   "tone": "HAWKISH"
+  },
+  {
+   "date": "2026-11-26",
+   "bank": "BOK",
+   "decision": "HIKE",
+   "tone": "HAWKISH"
+  }
+ ],
+ "news": [
+  {
+   "title": "코스피, 3% 가까이 급등해 5300선 턱밑 마감…코스닥도 상승",
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "sentiment": 35,
+   "summary": "코스피가 3% 가까이 급등해 5300선 턱밑에서 마감했다(제목)."
+  },
+  {
+   "title": "코스피, 기관 1.4조 순매수에 2.72% 상승…현대차 15%대 급등",
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "sentiment": 35,
+   "summary": "기관 1.4조원 순유입에 코스피가 2.72% 올랐고 현대차는 15%대 급등했다."
+  },
+  {
+   "title": "[마감시황]현대차 15% 급등·삼성전기 100만원 탈환…기관 1.3조 매수에 코스피 5290선",
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "sentiment": 35,
+   "summary": "현대차 15% 급등, 삼성전기 100만원 회복, 기관 1.3조원 순유입으로 코스피가 5290선에 마감했다(제목)."
+  },
+  {
+   "title": "산타랠리 기대 키우나…기술주 반등에 나흘째 상승 [뉴욕증시 브리핑]",
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "sentiment": 25,
+   "summary": "기술주 반등에 뉴욕증시가 나흘째 올라 산타 랠리 기대를 키웠다(제목)."
+  },
+  {
+   "title": "US Senate passes export-control legislation amid Nvidia concerns",
+   "themes": [
+    "semiconductor",
+    "china",
+    "geopolitical_risk"
+   ],
+   "sentiment": -20,
+   "summary": "미 상원이 엔비디아 우려 속에 수출통제 법안을 통과시켰다(제목)."
+  },
+  {
+   "title": "\"2028년까지 메모리 공급 부족 지속…삼전닉스 최선호주\"-KB",
+   "themes": [
+    "semiconductor"
+   ],
+   "sentiment": 30,
+   "summary": "KB증권이 2028년까지 메모리 공급 부족이 이어진다며 삼성전자 · SK하이닉스를 최선호주로 꼽았다(제목)."
+  },
+  {
+   "title": "미련 없이 12조 던진 외국인…'개미들 고마워, 잘 먹고 갑니다' [분석+]",
+   "themes": [
+    "semiconductor"
+   ],
+   "sentiment": -25,
+   "summary": "외국인이 국내 주식 12조원을 순유출했다(제목)."
+  },
+  {
+   "title": "호실적 발표날이 주가 제삿날…마이크론과 함께 파랗게 끝난 코스피",
+   "themes": [
+    "semiconductor"
+   ],
+   "sentiment": -25,
+   "summary": "마이크론 호실적 발표 날 반도체주가 내려 코스피가 하락 마감했다."
+  }
+ ]
+}

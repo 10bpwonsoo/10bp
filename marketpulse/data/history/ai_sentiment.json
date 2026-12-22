@@ -6899,6 +6899,112 @@
     ]
    },
    "corrections": []
+  },
+  {
+   "snapshot_date": "2026-12-21",
+   "tab_id": "ai_sentiment",
+   "state": "GREED",
+   "state_label": "GREED",
+   "state_label_ko": "낙관적인 투자심리",
+   "state_score": 79.1,
+   "confidence": 100.0,
+   "component_scores": {
+    "narrative": 63.8,
+    "price": 97.9,
+    "breadth": 87.0,
+    "fundamentals": 68.8,
+    "macro": 70.6
+   },
+   "key_drivers": [
+    "AI Basket Price",
+    "S&P 500",
+    "AI Basket 1M",
+    "−Long-End Rates",
+    "−AI Capex"
+   ],
+   "data_coverage": 1.0,
+   "data_asof": "2026-12-21T22:30:00Z",
+   "missing_components": [],
+   "history_source": "RECORDED",
+   "calculated_at": "2026-12-22T00:29:42.087936Z",
+   "model_version": "ai_sentiment_v0.1.0",
+   "logic_version": "rules_db9f30c3",
+   "is_final": true,
+   "is_locked": true,
+   "is_backfilled": false,
+   "finalization": "daily_close",
+   "summary": "GREED 79",
+   "payload": {
+    "components": {
+     "narrative": 63.8,
+     "price": 97.9,
+     "breadth": 87.0,
+     "fundamentals": 68.8,
+     "macro": 70.6
+    },
+    "component_states": {
+     "narrative": "GREED",
+     "price": "EXTREME_GREED",
+     "breadth": "EXTREME_GREED",
+     "fundamentals": "GREED",
+     "macro": "GREED"
+    },
+    "key_tension": "내러티브 · 가격 · 확산도 · 펀더멘털 · 매크로가 투자심리를 지지하고 있고 뚜렷한 부담 요인은 없습니다.",
+    "read": "AI Basket Price · S&P 500은 여전히 지지적입니다. 그러나 Long-End Rates · AI Capex가 sentiment 를 압박하고 있습니다.",
+    "secondary": "PRICE AHEAD OF NARRATIVE",
+    "support": [
+     {
+      "id": "basket_price",
+      "label": "AI Basket Price",
+      "label_ko": "AI 바스켓 가격(z)",
+      "component": "price",
+      "score": 100.0,
+      "display": "+2.1σ (5일)"
+     },
+     {
+      "id": "spx",
+      "label": "S&P 500",
+      "label_ko": "S&P 500",
+      "component": "macro",
+      "score": 100.0,
+      "display": "+2.3σ (5일)"
+     },
+     {
+      "id": "basket_1m",
+      "label": "AI Basket 1M",
+      "label_ko": "AI 바스켓 1개월 수익",
+      "component": "price",
+      "score": 98.0,
+      "display": "+9.6%"
+     }
+    ],
+    "pressure": [
+     {
+      "id": "rates",
+      "label": "Long-End Rates",
+      "label_ko": "장기금리",
+      "component": "macro",
+      "score": 31.2,
+      "display": "+0.8σ (5일)"
+     },
+     {
+      "id": "capex",
+      "label": "AI Capex",
+      "label_ko": "AI 설비투자 뉴스",
+      "component": "narrative",
+      "score": 37.5,
+      "display": "-10 · 1건"
+     }
+    ],
+    "basis": [
+     "narrative",
+     "price",
+     "breadth",
+     "fundamentals",
+     "macro"
+    ]
+   },
+   "corrections": []
   }
  ]
 }

@@ -6451,6 +6451,92 @@
     "suspect": false
    },
    "corrections": []
+  },
+  {
+   "snapshot_date": "2026-12-21",
+   "tab_id": "oil_regime",
+   "state": "macro_liquidity",
+   "state_label": "Macro / Liquidity — UNCONFIRMED",
+   "state_label_ko": "",
+   "state_score": 52.7,
+   "confidence": 52.7,
+   "component_scores": {
+    "driver:macro_liquidity": 52.7,
+    "driver:demand": 52.7,
+    "driver:supply": -24.5,
+    "driver:geopolitical": -22.4,
+    "brent_z": -0.4076134535459435,
+    "wti_z": 0.32252308268497915,
+    "oil_z": -0.04254518543048219
+   },
+   "key_drivers": [
+    "Macro / Liquidity +53 UNCONFIRMED",
+    "Demand +53 UNCONFIRMED",
+    "Supply -24 UNCONFIRMED"
+   ],
+   "data_coverage": 0.909,
+   "data_asof": "2026-12-21T22:30:00Z",
+   "missing_components": [],
+   "history_source": "RECORDED",
+   "calculated_at": "2026-12-22T00:29:42.208586Z",
+   "model_version": "oil_regime_v0.1.0",
+   "logic_version": "rules_3af3b98f",
+   "is_final": true,
+   "is_locked": true,
+   "is_backfilled": false,
+   "finalization": "daily_close",
+   "summary": "지금 유가는 거시·유동성 (위험회피) 쪽 증거가 가장 크다(+53, STRONG) — 수요 (경기) +53 보다 0 앞선다. 상태 미확인: 유가가 평탄하다(-0.0σ) — 이 driver 의 방향이 가격에 아직 안 찍혔다.",
+   "payload": {
+    "regime_label": "Macro / Liquidity — UNCONFIRMED",
+    "dominant": "macro_liquidity",
+    "runner_up": "demand",
+    "margin": 0.0,
+    "signal_strength_label": "STRONG",
+    "drivers": {
+     "macro_liquidity": {
+      "label": "Macro / Liquidity",
+      "score": 52.7,
+      "status": "UNCONFIRMED",
+      "coverage": 1.0
+     },
+     "demand": {
+      "label": "Demand",
+      "score": 52.7,
+      "status": "UNCONFIRMED",
+      "coverage": 1.0
+     },
+     "supply": {
+      "label": "Supply",
+      "score": -24.5,
+      "status": "UNCONFIRMED",
+      "coverage": 0.636
+     },
+     "geopolitical": {
+      "label": "Geopolitical Premium",
+      "score": -22.4,
+      "status": "UNCONFIRMED",
+      "coverage": 1.0
+     }
+    },
+    "confirmations": {
+     "Brent / WTI": "contradicts",
+     "원유 커브 (기간 구조)": "missing",
+     "원유 변동성 (OVX)": "missing",
+     "정제 마진 (휘발유·디젤)": "missing",
+     "기대인플레이션 (BE10Y)": "contradicts",
+     "달러 / 금리": "confirms",
+     "HY OAS / VIX": "contradicts",
+     "에너지 주식 (XLE)": "contradicts",
+     "항공 (JETS)": "neutral",
+     "방산 (ITA)": "neutral",
+     "구리 / 경기민감": "contradicts",
+     "금": "neutral"
+    },
+    "implication": "유가는 원유 고유 재료가 아니라 위험자산 전반의 매도(유동성 경색)에 끌려간다 — 공급 뉴스보다 신용·변동성 지표가 먼저다.",
+    "oil_direction": "flat",
+    "suspect": false
+   },
+   "corrections": []
   }
  ]
 }

@@ -6692,6 +6692,95 @@
     "merged": []
    },
    "corrections": []
+  },
+  {
+   "snapshot_date": "2026-12-21",
+   "tab_id": "market_regime",
+   "state": "NEUTRAL",
+   "state_label": "Neutral / Mixed",
+   "state_label_ko": "",
+   "state_score": 20.20306275120426,
+   "confidence": 53.0,
+   "component_scores": {
+    "RiskAppetite": 18.512037014822877,
+    "Volatility": 13.36204553427206,
+    "Growth": 39.02389875191321,
+    "Credit": 41.26171853629778,
+    "KoreaFlow": null,
+    "news": 13.49105419854678,
+    "factor:Growth": 0.824,
+    "factor:Inflation": 0.347,
+    "factor:Rates": -0.106,
+    "factor:USD": -1.125,
+    "factor:Liquidity": 0.57,
+    "factor:RiskAppetite": 0.375,
+    "factor:Credit": -0.878,
+    "factor:Volatility": -0.269,
+    "factor:China": 1.183
+   },
+   "key_drivers": [
+    "Copper/Gold Ratio +2.2σ",
+    "EUR/USD +1.9σ",
+    "USD/KRW -1.9σ"
+   ],
+   "data_coverage": 0.7833333333333333,
+   "data_asof": "2026-12-21T22:30:00Z",
+   "missing_components": [
+    "KoreaFlow"
+   ],
+   "history_source": "RECORDED",
+   "calculated_at": "2026-12-22T00:29:42.383233Z",
+   "model_version": "market_regime_v0.1.0",
+   "logic_version": "rules_f647efd0",
+   "is_final": true,
+   "is_locked": true,
+   "is_backfilled": false,
+   "finalization": "daily_close",
+   "summary": "NEUTRAL 53% · 온도 +20",
+   "payload": {
+    "date": "2026-12-21",
+    "as_of": "2026-12-21T22:30:00Z",
+    "label": "NEUTRAL",
+    "secondary_label": null,
+    "confidence": 53.0,
+    "price_temperature": 24.677735119642584,
+    "news_temperature": 13.49105419854678,
+    "composite": 20.20306275120426,
+    "news_events": 51,
+    "thermo_confidence": 93.88133190789041,
+    "components": {
+     "RiskAppetite": 18.512037014822877,
+     "Volatility": 13.36204553427206,
+     "Growth": 39.02389875191321,
+     "Credit": 41.26171853629778,
+     "KoreaFlow": null,
+     "news": 13.49105419854678
+    },
+    "band": "warm",
+    "band_label": "온기",
+    "coverage": 0.7833333333333333,
+    "factors": {
+     "Growth": 0.824,
+     "Inflation": 0.347,
+     "Rates": -0.106,
+     "USD": -1.125,
+     "Liquidity": 0.57,
+     "RiskAppetite": 0.375,
+     "Credit": -0.878,
+     "Volatility": -0.269,
+     "China": 1.183
+    },
+    "hypotheses": {},
+    "drivers": [
+     "Copper/Gold Ratio +2.2σ",
+     "EUR/USD +1.9σ",
+     "USD/KRW -1.9σ"
+    ],
+    "market_date": null,
+    "storage_date": null,
+    "merged": []
+   },
+   "corrections": []
   }
  ]
 }

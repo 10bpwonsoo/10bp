@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-21",
+ "snapshot_date": "2026-12-22",
+ "logic_version": "same_day_v1",
+ "observation": {
+  "candidate": "neutral",
+  "candidate_state": "NEUTRAL",
+  "raw_signal": "NEUTRAL",
+  "factors": {
+   "Growth": 0.824,
+   "Inflation": 0.347,
+   "Rates": -0.106,
+   "USD": -1.125,
+   "Liquidity": 0.57,
+   "RiskAppetite": 0.375,
+   "Credit": -0.878,
+   "Volatility": -0.269,
+   "China": 1.183
+  },
+  "equity_broad": {
+   "us": 0.323,
+   "kr": 0.29
+  }
+ },
+ "state": {
+  "logic_version": "same_day_v1",
+  "snapshot_date": "2026-12-22",
+  "date": "2026-12-21",
+  "official": "neutral",
+  "previous_official": "risk_on",
+  "candidate": "neutral",
+  "candidate_state": "NEUTRAL",
+  "raw_signal": "NEUTRAL",
+  "support": "NA",
+  "support_reasons": [
+   "그날 선택이 곧 공식 regime 이다 — 이탈 · 진입 확인 일수를 두지 않는다(2026-11-20 Daily Snapshot~)"
+  ],
+  "equity": null,
+  "exit_streak": 1,
+  "exit_required": 1,
+  "exit_confirmed": true,
+  "exited_regime": "risk_on",
+  "entry_regime": null,
+  "entry_streak": 0,
+  "entry_required": 1,
+  "entry_confirmed": false,
+  "changed": true,
+  "change_kind": "exit",
+  "counted": true
+ },
+ "transition_comment": {
+  "text": "월요일 미국 주식은 오르긴 했지만 폭이 작아 위험선호 factor 가 +1.28 에서 +0.38 로 내려와 RISK-ON Trigger 아래로 떨어졌습니다. 신용 완화와 금리 factor 도 지난주보다 약해져 기준을 넘은 다른 환경도 없었습니다. 그래서 오늘 선택이 NEUTRAL 이 됐고 공식 레짐은 Risk-On 에서 Neutral / Mixed 로 바뀌었습니다.",
+  "source": "session",
+  "generated_at": "2026-12-22T00:29:42.429112+00:00",
+  "reason": "API 호출 실패(LLM 사용 불가) — 같은 컨텍스트·프롬프트·검증으로 세션 생성"
+ },
+ "written_at": "2026-12-22T00:29:42.429167+00:00"
+}
