@@ -1354,3 +1354,19 @@ bb16287 feat(P0): Market Pulse AI 데이터 계약·MOCK 파이프라인·API·C
   - AI TRADE CONFIRMED AI RISK-ON(센티 79), 금리 RISK-OFF FLIGHT TO QUALITY(미국채 12/18 관측), 유가 Macro / Liquidity UNCONFIRMED, 반도체 사이클 EARLY RECOVERY 17.0 → UPSWING 25.0.
 - 세션본 8종 검증 통과. history 7개 파일 +1행(기존 변화 0), regime_state/2026-12-21.json 생성. 전체 pytest 통과.
 - 배포: 자산 12/22 386,817 B, build_id e531d73d9584ce22.
+
+## 2026-12-23 — Daily Snapshot (정기 실행 PARTIAL → 사용자 요청으로 3회째 수집 뒤 확정 · 배포)
+
+- 메모리 가격: 공급처가 응답하지 않았다(시간 초과 · 503). 현물은 12/21 값 그대로이고 수집 기록만 커밋했다.
+- 수집:
+  - 1회째(00:05Z~, 약 20분): Yahoo 429 로 회로가 열려(01:01Z 까지) PARTIAL — universe 43% · basket 17%.
+  - 2회째(01:02Z `--retry-stale`, 약 25분): basket 73% 로 여전히 PARTIAL.
+  - 사용자 요청("지금 다시 업데이트")으로 3회째(약 5분): basket 52/52, FULL(핵심 100%). Yahoo 회로는 오늘 4번 열렸다.
+  - MISSING base 13개는 KRX 403(같은 계열). STALE: base BRENT · NATGAS, universe 7개(마지막 봉 12/21) — 계산에서 뺐다.
+- 기사: 창 12/22 07:30 ~ 12/23 07:30 KST, RSS 113건 중 35건 수기 태깅.
+- 결과(미국 12/22 화 종가):
+  - 하원의 반도체 수출통제 법안 통과로 SOXX −4.68%, 나스닥100 −1.33%, S&P −0.42%. WTI +2.93%. 한국 12/22 코스피 −2.21%.
+  - 자격 후보 없음 → NEUTRAL(NO_ELIGIBLE, 41). 가장 가까운 후보는 Policy Driven(금리 +0.71) · Inflation Shock(물가 +0.59). 공식 Neutral / Mixed 유지.
+  - AI TRADE CONFIRMED AI RISK-ON(센티 66), 금리 RISK-OFF FLIGHT TO QUALITY(미국채 12/21 관측), 유가 Supply CONFIRMED, 반도체 사이클 UPSWING 25.0 → EARLY RECOVERY 22.7.
+- 세션본 7종 검증 통과. history 7개 파일 +1행(기존 변화 0), regime_state/2026-12-22.json 생성. 전체 pytest 통과.
+- 배포: 자산 12/23 373,733 B, build_id 95f4d8bc6158200b.
