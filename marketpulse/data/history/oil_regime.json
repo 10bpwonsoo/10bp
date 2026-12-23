@@ -6537,6 +6537,92 @@
     "suspect": false
    },
    "corrections": []
+  },
+  {
+   "snapshot_date": "2026-12-22",
+   "tab_id": "oil_regime",
+   "state": "supply",
+   "state_label": "Supply — CONFIRMED",
+   "state_label_ko": "",
+   "state_score": 57.3,
+   "confidence": 57.3,
+   "component_scores": {
+    "driver:macro_liquidity": 56.4,
+    "driver:demand": 34.4,
+    "driver:supply": 57.3,
+    "driver:geopolitical": -15.5,
+    "brent_z": null,
+    "wti_z": 1.105603935206541,
+    "oil_z": 1.105603935206541
+   },
+   "key_drivers": [
+    "Supply +57 CONFIRMED",
+    "Macro / Liquidity +56 CONFIRMED",
+    "Demand +34 CONFIRMED"
+   ],
+   "data_coverage": 0.88075,
+   "data_asof": "2026-12-22T22:30:00Z",
+   "missing_components": [],
+   "history_source": "RECORDED",
+   "calculated_at": "2026-12-23T01:35:42.355634Z",
+   "model_version": "oil_regime_v0.1.0",
+   "logic_version": "rules_3af3b98f",
+   "is_final": true,
+   "is_locked": true,
+   "is_backfilled": false,
+   "finalization": "daily_close",
+   "summary": "지금 유가는 공급 (물리적 타이트) 쪽 증거가 가장 크다(+57, STRONG) — 거시·유동성 (위험회피) +56 보다 1 앞선다. 상태 확인됨: driver 방향(상승)과 유가(+1.1σ)가 같다.",
+   "payload": {
+    "regime_label": "Supply — CONFIRMED",
+    "dominant": "supply",
+    "runner_up": "macro_liquidity",
+    "margin": 0.9,
+    "signal_strength_label": "STRONG",
+    "drivers": {
+     "macro_liquidity": {
+      "label": "Macro / Liquidity",
+      "score": 56.4,
+      "status": "CONFIRMED",
+      "coverage": 1.0
+     },
+     "demand": {
+      "label": "Demand",
+      "score": 34.4,
+      "status": "CONFIRMED",
+      "coverage": 1.0
+     },
+     "supply": {
+      "label": "Supply",
+      "score": 57.3,
+      "status": "CONFIRMED",
+      "coverage": 0.523
+     },
+     "geopolitical": {
+      "label": "Geopolitical Premium",
+      "score": -15.5,
+      "status": "UNCONFIRMED",
+      "coverage": 1.0
+     }
+    },
+    "confirmations": {
+     "Brent / WTI": "confirms",
+     "원유 커브 (기간 구조)": "missing",
+     "원유 변동성 (OVX)": "missing",
+     "정제 마진 (휘발유·디젤)": "confirms",
+     "기대인플레이션 (BE10Y)": "confirms",
+     "달러 / 금리": "neutral",
+     "HY OAS / VIX": "neutral",
+     "에너지 주식 (XLE)": "confirms",
+     "항공 (JETS)": "neutral",
+     "방산 (ITA)": "neutral",
+     "구리 / 경기민감": "neutral",
+     "금": "neutral"
+    },
+    "implication": "정제품·에너지 주식·공급 뉴스가 함께 오르는 물리적 공급 충격 — 재고·수출 재개 뉴스가 풀리기 전까지 유지된다.",
+    "oil_direction": "up",
+    "suspect": false
+   },
+   "corrections": []
   }
  ]
 }

@@ -1,0 +1,14 @@
+{
+ "selected_regime": "NEUTRAL",
+ "regime_confidence": 41,
+ "selection_status": "NO_ELIGIBLE",
+ "primary_reason": "어느 regime 도 주요 Trigger 를 넘지 않았다. 금리 · 물가 factor 가 올라 Policy Driven 과 Inflation Shock 에 가까워졌지만 기준에는 못 미친다.",
+ "alternative_candidates": [],
+ "us_equity_confirmation": "PARTIAL",
+ "korea_equity_confirmation": "PARTIAL",
+ "global_equity_confirmation": "PARTIAL",
+ "persistence_assessment": "직전 Daily Snapshot 의 공식 regime 도 Neutral / Mixed 라 오늘 NEUTRAL 을 고르면 공식 regime 은 그대로다. 금리나 물가 factor 가 더 오르면 Policy Driven 이나 Inflation Shock 이 후보가 될 수 있다.",
+ "data_coverage": 79,
+ "selection_rationale": "가장 가까운 Policy Driven 은 금리 factor +0.71 로 기준 1.2 에 못 미치고, Inflation Shock 도 물가 factor +0.59 로 기준 1.0 에 닿지 않는다. 미국은 화요일 반도체 급락에 지수가 내렸지만 한 주 기준으로는 올라 부분 확인이고, 한국도 코스피가 내렸지만 경기민감 종목이 버텨 부분 확인이다. 기준을 넘은 환경이 없어 NEUTRAL 로 두고, 확신은 정량값과 같게 둔다.",
+ "commentary": "화요일 미국 주식은 하원의 반도체 수출통제 법안 통과로 반도체가 4%대 급락하며 나스닥100 이 1%대 내렸고, 유가는 3% 가까이 올랐다. 한국도 외국인 순유출과 반도체 약세에 코스피가 2%대 내렸다. 금리 · 물가 압력이 커졌지만 아직 기준에는 닿지 않아 중립으로 본다."
+}

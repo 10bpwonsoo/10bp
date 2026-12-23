@@ -6781,6 +6781,95 @@
     "merged": []
    },
    "corrections": []
+  },
+  {
+   "snapshot_date": "2026-12-22",
+   "tab_id": "market_regime",
+   "state": "NEUTRAL",
+   "state_label": "Neutral / Mixed",
+   "state_label_ko": "",
+   "state_score": -0.2934211254703418,
+   "confidence": 41.0,
+   "component_scores": {
+    "RiskAppetite": -2.696302591285813,
+    "Volatility": -15.651550513311028,
+    "Growth": -10.279310178406563,
+    "Credit": 49.46067044576241,
+    "KoreaFlow": null,
+    "news": -3.5590469927013357,
+    "factor:Growth": -0.206,
+    "factor:Inflation": 0.586,
+    "factor:Rates": 0.711,
+    "factor:USD": 0.006,
+    "factor:Liquidity": 0.669,
+    "factor:RiskAppetite": -0.054,
+    "factor:Credit": -1.084,
+    "factor:Volatility": 0.316,
+    "factor:China": -0.098
+   },
+   "key_drivers": [
+    "VIX − S&P 실현변동성 +1.1σ",
+    "WTI 원유 +1.1σ",
+    "US HY OAS -1.1σ"
+   ],
+   "data_coverage": 0.75,
+   "data_asof": "2026-12-22T22:30:00Z",
+   "missing_components": [
+    "KoreaFlow"
+   ],
+   "history_source": "RECORDED",
+   "calculated_at": "2026-12-23T01:35:42.573882Z",
+   "model_version": "market_regime_v0.1.0",
+   "logic_version": "rules_f647efd0",
+   "is_final": true,
+   "is_locked": true,
+   "is_backfilled": false,
+   "finalization": "daily_close",
+   "summary": "NEUTRAL 41% · 온도 -0",
+   "payload": {
+    "date": "2026-12-22",
+    "as_of": "2026-12-22T22:30:00Z",
+    "label": "NEUTRAL",
+    "secondary_label": null,
+    "confidence": 41.0,
+    "price_temperature": 1.8836627860169874,
+    "news_temperature": -3.5590469927013357,
+    "composite": -0.2934211254703418,
+    "news_events": 35,
+    "thermo_confidence": 94.45572902212817,
+    "components": {
+     "RiskAppetite": -2.696302591285813,
+     "Volatility": -15.651550513311028,
+     "Growth": -10.279310178406563,
+     "Credit": 49.46067044576241,
+     "KoreaFlow": null,
+     "news": -3.5590469927013357
+    },
+    "band": "neutral",
+    "band_label": "중립",
+    "coverage": 0.75,
+    "factors": {
+     "Growth": -0.206,
+     "Inflation": 0.586,
+     "Rates": 0.711,
+     "USD": 0.006,
+     "Liquidity": 0.669,
+     "RiskAppetite": -0.054,
+     "Credit": -1.084,
+     "Volatility": 0.316,
+     "China": -0.098
+    },
+    "hypotheses": {},
+    "drivers": [
+     "VIX − S&P 실현변동성 +1.1σ",
+     "WTI 원유 +1.1σ",
+     "US HY OAS -1.1σ"
+    ],
+    "market_date": null,
+    "storage_date": null,
+    "merged": []
+   },
+   "corrections": []
   }
  ]
 }

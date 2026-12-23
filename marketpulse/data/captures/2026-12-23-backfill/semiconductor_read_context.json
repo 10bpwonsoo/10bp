@@ -1,0 +1,392 @@
+{
+ "as_of_utc": "2026-12-22T22:30",
+ "regime_model": {
+  "state": "EARLY RECOVERY",
+  "composite": 23.0,
+  "confidence": 58.0,
+  "coverage": 0.82,
+  "evidence": [
+   {
+    "key": "memory_pricing",
+    "score": -72.0
+   },
+   {
+    "key": "spot_premium",
+    "score": 46.0
+   },
+   {
+    "key": "contract",
+    "score": 50.0
+   },
+   {
+    "key": "premium_breadth",
+    "score": -100.0
+   },
+   {
+    "key": "hbm",
+    "score": 100.0
+   },
+   {
+    "key": "export",
+    "score": 69.0
+   },
+   {
+    "key": "eps_revision",
+    "score": null
+   },
+   {
+    "key": "equity",
+    "score": 60.0
+   },
+   {
+    "key": "supply_news",
+    "score": null
+   }
+  ],
+  "chips": {
+   "Memory Pricing": "WEAK",
+   "Spot Premium": "COMPRESSING",
+   "Contract": "RISING · STALE",
+   "HBM": "TIGHT",
+   "Export Nowcast": "DECELERATING",
+   "EPS Revision": "NO DATA",
+   "Equity Confirm": "DIVERGENCE",
+   "Turning Point": "NONE"
+  }
+ },
+ "memory_prices": [
+  {
+   "product": "DDR5 16Gb",
+   "tier": "main",
+   "price_usd": 50.833,
+   "updated": "2026-12-21",
+   "chg_1w_pct": -4.5,
+   "chg_1m_pct": -16.2,
+   "chg_3m_pct": -11.1,
+   "chg_6m_pct": null,
+   "chg_1y_pct": 93.0,
+   "chg_since_first_pct": 736.3,
+   "since": "2025-07-01",
+   "observations": 166,
+   "history_1y": "GOOD",
+   "momentum_state": "WEAK"
+  },
+  {
+   "product": "DDR4 16Gb",
+   "tier": "main",
+   "price_usd": 66.25,
+   "updated": "2026-12-21",
+   "chg_1w_pct": -4.0,
+   "chg_1m_pct": -15.7,
+   "chg_3m_pct": -21.6,
+   "chg_6m_pct": null,
+   "chg_1y_pct": null,
+   "chg_since_first_pct": -14.7,
+   "since": "2026-02-02",
+   "observations": 120,
+   "history_1y": "PARTIAL",
+   "momentum_state": "WEAK"
+  },
+  {
+   "product": "DDR4 8Gb",
+   "tier": "main",
+   "price_usd": 38.8,
+   "updated": "2026-12-21",
+   "chg_1w_pct": -3.4,
+   "chg_1m_pct": -11.3,
+   "chg_3m_pct": -15.7,
+   "chg_6m_pct": 8.1,
+   "chg_1y_pct": 82.5,
+   "chg_since_first_pct": 2585.1,
+   "since": "2025-03-04",
+   "observations": 455,
+   "history_1y": "GOOD",
+   "momentum_state": "WEAK"
+  },
+  {
+   "product": "DDR5 16Gb eTT",
+   "tier": "ett",
+   "price_usd": 30.0,
+   "updated": "2026-12-21",
+   "chg_1w_pct": -2.0,
+   "chg_1m_pct": -3.2,
+   "chg_3m_pct": 20.0,
+   "chg_6m_pct": null,
+   "chg_1y_pct": 122.2,
+   "chg_since_first_pct": 197.0,
+   "since": "2025-11-14",
+   "observations": 137,
+   "history_1y": "GOOD",
+   "momentum_state": "FLAT"
+  },
+  {
+   "product": "DDR4 16Gb eTT",
+   "tier": "ett",
+   "price_usd": 10.4,
+   "updated": "2026-12-21",
+   "chg_1w_pct": -3.9,
+   "chg_1m_pct": -17.3,
+   "chg_3m_pct": null,
+   "chg_6m_pct": null,
+   "chg_1y_pct": null,
+   "chg_since_first_pct": -25.3,
+   "since": "2026-10-22",
+   "observations": 33,
+   "history_1y": "PARTIAL",
+   "momentum_state": "WEAK"
+  },
+  {
+   "product": "DDR4 8Gb eTT",
+   "tier": "ett",
+   "price_usd": 4.4,
+   "updated": "2026-12-21",
+   "chg_1w_pct": -5.4,
+   "chg_1m_pct": -19.6,
+   "chg_3m_pct": -24.7,
+   "chg_6m_pct": -0.2,
+   "chg_1y_pct": -18.0,
+   "chg_since_first_pct": 461.9,
+   "since": "2025-03-04",
+   "observations": 449,
+   "history_1y": "GOOD",
+   "momentum_state": "WEAK"
+  },
+  {
+   "product": "NAND 512Gb TLC",
+   "tier": "main",
+   "price_usd": 9.375,
+   "updated": "2026-12-14",
+   "chg_1w_pct": null,
+   "chg_1m_pct": -34.2,
+   "chg_3m_pct": -52.9,
+   "chg_6m_pct": -53.3,
+   "chg_1y_pct": -18.6,
+   "chg_since_first_pct": 249.4,
+   "since": "2025-06-23",
+   "observations": 96,
+   "history_1y": "GOOD",
+   "momentum_state": "WEAK"
+  },
+  {
+   "product": "NAND 256Gb TLC",
+   "tier": "main",
+   "price_usd": 11.571,
+   "updated": "2026-12-14",
+   "chg_1w_pct": null,
+   "chg_1m_pct": -36.2,
+   "chg_3m_pct": -35.3,
+   "chg_6m_pct": 13.7,
+   "chg_1y_pct": 91.6,
+   "chg_since_first_pct": 674.5,
+   "since": "2025-06-23",
+   "observations": 68,
+   "history_1y": "MONTHLY",
+   "momentum_state": "WEAK"
+  },
+  {
+   "product": "NAND 128Gb TLC",
+   "tier": "main",
+   "price_usd": 9.967,
+   "updated": "2026-12-14",
+   "chg_1w_pct": null,
+   "chg_1m_pct": 0.0,
+   "chg_3m_pct": 0.0,
+   "chg_6m_pct": 53.6,
+   "chg_1y_pct": 126.5,
+   "chg_since_first_pct": 749.7,
+   "since": "2025-06-23",
+   "observations": 68,
+   "history_1y": "MONTHLY",
+   "momentum_state": "FLAT"
+  }
+ ],
+ "spot_premium": [
+  {
+   "spot": "DDR4 16Gb",
+   "contract": "DDR4 16Gb 2Gx8 계약",
+   "comparability": "HIGH",
+   "premium_pct": 22.7,
+   "direction": "COMPRESSING",
+   "contract_anchor_month": "Oct-2026",
+   "contract_stale": true,
+   "proxy": false,
+   "zscore_1y": -1.91,
+   "percentile_1y": 3.0,
+   "mean_1y_pct": 55.1,
+   "z_status": "OK",
+   "raw_premium_obs": 68
+  },
+  {
+   "spot": "DDR4 8Gb",
+   "contract": "DDR4 8Gb 1Gx8 계약",
+   "comparability": "HIGH",
+   "premium_pct": 41.1,
+   "direction": "COMPRESSING",
+   "contract_anchor_month": "Oct-2026",
+   "contract_stale": true,
+   "proxy": false,
+   "zscore_1y": -1.43,
+   "percentile_1y": 1.0,
+   "mean_1y_pct": 110.3,
+   "z_status": "OK",
+   "raw_premium_obs": 250
+  },
+  {
+   "spot": "DDR5 16Gb",
+   "contract": "DDR5 8GB SO-DIMM 계약 ÷ 4칩",
+   "comparability": "LOW",
+   "premium_pct": 23.2,
+   "direction": "COMPRESSING",
+   "contract_anchor_month": "Oct-2026",
+   "contract_stale": true,
+   "proxy": true,
+   "zscore_1y": -1.9,
+   "percentile_1y": 3.0,
+   "mean_1y_pct": 58.1,
+   "z_status": "OK",
+   "raw_premium_obs": 68
+  },
+  {
+   "spot": "NAND 512Gb TLC",
+   "status": "NOT COMPUTED",
+   "reason": "공개 NAND 계약가는 옛 MLC 칩뿐 — TLC 웨이퍼와 비교하지 않는다"
+  }
+ ],
+ "breadth": {
+  "state": "WEAK",
+  "positive_momentum": [
+   0,
+   6
+  ],
+  "products_in_premium": [
+   3,
+   3
+  ]
+ },
+ "contract": {
+  "trend": "RISING",
+  "stale": true,
+  "rows": [
+   {
+    "item": "DDR4 16Gb 2Gx8",
+    "avg_usd": 54.0,
+    "period": "2026-10",
+    "chg_pct": 3.85
+   },
+   {
+    "item": "DDR4 8Gb 1Gx8",
+    "avg_usd": 27.5,
+    "period": "2026-10",
+    "chg_pct": 5.77
+   },
+   {
+    "item": "DDR5 8GB SO-DIMM",
+    "avg_usd": 165.0,
+    "period": "2026-10",
+    "chg_pct": 24.06
+   }
+  ]
+ },
+ "hbm": {
+  "pricing": "FIRM",
+  "capacity": "NO DATA",
+  "anchors": [
+   {
+    "item": "HBM3E 계약가 ($/GB)",
+    "value": 15.6,
+    "date": "2026-07-28",
+    "chg_pct": 20.0
+   },
+   {
+    "item": "HBM4 계약가 ($/GB)",
+    "value": 36.11,
+    "date": "2026-10-01",
+    "chg_pct": 116.62
+   }
+  ]
+ },
+ "export": {
+  "available": true,
+  "latest": "10월 1~20일",
+  "latest_yoy_pct": 222.5,
+  "latest_daily_avg_yoy_pct": 160.5,
+  "nowcast_yoy_mid_pct": 251.0,
+  "nowcast_yoy_range_pct": [
+   188.0,
+   315.0
+  ],
+  "prev_month_yoy_pct": 263.0,
+  "momentum": "DECELERATING",
+  "price_vs_volume": "MIXED (정성)"
+ },
+ "equity": {
+  "status": "DIVERGENCE",
+  "stocks": [
+   {
+    "name": "SK hynix",
+    "ret_1m_pct": 8.3,
+    "confirmation": "DIVERGENCE"
+   },
+   {
+    "name": "Samsung Electronics",
+    "ret_1m_pct": -2.3,
+    "confirmation": "CONFIRMED"
+   },
+   {
+    "name": "Micron",
+    "ret_1m_pct": 30.2,
+    "confirmation": "DIVERGENCE"
+   }
+  ]
+ },
+ "turning_point": "NONE",
+ "headlines": [
+  {
+   "category": "EXPORT",
+   "headline": "US House approves broad chips export-control legislation, sends bill to Trump",
+   "direction": "↓"
+  },
+  {
+   "category": "EXPORT",
+   "headline": "외인 13거래일째 '팔자'…美 반도체 수출규제 여파에 코스피 2%대 급락",
+   "direction": "↓"
+  },
+  {
+   "category": "EXPORT",
+   "headline": "美 대중 반도체 수출규제 강화에…삼전닉스 나란히 약세",
+   "direction": "↓"
+  },
+  {
+   "category": "EXPORT",
+   "headline": "코스피, 美 반도체 수출통제 강화에 약세…코스닥도 1%대 하락",
+   "direction": "↓"
+  },
+  {
+   "category": "HBM",
+   "headline": "\"삼성전자, 내년 HBM 점유율 40%…SK하이닉스 추월 전망\"",
+   "direction": "↑"
+  },
+  {
+   "category": "SECTOR",
+   "headline": "[마감시황] 반도체주 급락에 밀린 코스피...2.21% 하락 5173.41에 마감",
+   "direction": "↓"
+  }
+ ],
+ "data_gaps": [
+  "EPS Revision"
+ ],
+ "displayed_elsewhere": {
+  "numbers": [
+   -100.0,
+   -72.0,
+   23.0,
+   46.0,
+   50.0,
+   58.0,
+   60.0,
+   69.0,
+   100.0
+  ],
+  "note": "화면 상단에 이미 보이는 숫자 — MARKET READ 에서 반복하지 않는다"
+ }
+}
