@@ -6870,6 +6870,95 @@
     "merged": []
    },
    "corrections": []
+  },
+  {
+   "snapshot_date": "2026-12-23",
+   "tab_id": "market_regime",
+   "state": "NEUTRAL",
+   "state_label": "Neutral / Mixed",
+   "state_label_ko": "",
+   "state_score": 11.709237025360661,
+   "confidence": 43.0,
+   "component_scores": {
+    "RiskAppetite": 22.3483189857745,
+    "Volatility": 8.111904738503286,
+    "Growth": 15.410088304251781,
+    "Credit": -0.489971898361333,
+    "KoreaFlow": null,
+    "news": 8.989431389698895,
+    "factor:Growth": 0.311,
+    "factor:Inflation": -0.498,
+    "factor:Rates": -0.057,
+    "factor:USD": -0.27,
+    "factor:Liquidity": 0.154,
+    "factor:RiskAppetite": 0.455,
+    "factor:Credit": 0.01,
+    "factor:Volatility": -0.163,
+    "factor:China": 0.9
+   },
+   "key_drivers": [
+    "VIX − S&P 실현변동성 +1.9σ",
+    "Hang Seng China +1.5σ",
+    "Hang Seng +1.5σ"
+   ],
+   "data_coverage": 0.7833333333333333,
+   "data_asof": "2026-12-23T22:30:00Z",
+   "missing_components": [
+    "KoreaFlow"
+   ],
+   "history_source": "RECORDED",
+   "calculated_at": "2026-12-24T09:21:30.176496Z",
+   "model_version": "market_regime_v0.1.0",
+   "logic_version": "rules_f647efd0",
+   "is_final": true,
+   "is_locked": true,
+   "is_backfilled": false,
+   "finalization": "daily_close",
+   "summary": "NEUTRAL 43% · 온도 +12",
+   "payload": {
+    "date": "2026-12-23",
+    "as_of": "2026-12-23T22:30:00Z",
+    "label": "NEUTRAL",
+    "secondary_label": null,
+    "confidence": 43.0,
+    "price_temperature": 13.522440782468506,
+    "news_temperature": 8.989431389698895,
+    "composite": 11.709237025360661,
+    "news_events": 37,
+    "thermo_confidence": 94.54669906072304,
+    "components": {
+     "RiskAppetite": 22.3483189857745,
+     "Volatility": 8.111904738503286,
+     "Growth": 15.410088304251781,
+     "Credit": -0.489971898361333,
+     "KoreaFlow": null,
+     "news": 8.989431389698895
+    },
+    "band": "neutral",
+    "band_label": "중립",
+    "coverage": 0.7833333333333333,
+    "factors": {
+     "Growth": 0.311,
+     "Inflation": -0.498,
+     "Rates": -0.057,
+     "USD": -0.27,
+     "Liquidity": 0.154,
+     "RiskAppetite": 0.455,
+     "Credit": 0.01,
+     "Volatility": -0.163,
+     "China": 0.9
+    },
+    "hypotheses": {},
+    "drivers": [
+     "VIX − S&P 실현변동성 +1.9σ",
+     "Hang Seng China +1.5σ",
+     "Hang Seng +1.5σ"
+    ],
+    "market_date": null,
+    "storage_date": null,
+    "merged": []
+   },
+   "corrections": []
   }
  ]
 }

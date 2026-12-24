@@ -1,0 +1,14 @@
+{
+ "selected_regime": "NEUTRAL",
+ "regime_confidence": 43,
+ "selection_status": "NO_ELIGIBLE",
+ "primary_reason": "어느 regime 도 주요 Trigger 를 넘지 않았다. 가장 가까운 Risk-On 도 위험선호 factor 가 기준에 한참 못 미친다.",
+ "alternative_candidates": [],
+ "us_equity_confirmation": "CONFIRMED",
+ "korea_equity_confirmation": "PARTIAL",
+ "global_equity_confirmation": "CONFIRMED",
+ "persistence_assessment": "직전 Daily Snapshot 의 공식 regime 도 Neutral / Mixed 라 오늘 NEUTRAL 을 고르면 공식 regime 은 그대로다. 위험선호 factor 가 더 오르면 Risk-On 이 후보가 될 수 있다.",
+ "data_coverage": 81,
+ "selection_rationale": "가장 가까운 Risk-On 은 위험선호 factor +0.46 으로 기준 0.8 에 못 미치고, 물가 factor 는 유가 하락으로 −0.50 까지 내려 Inflation Shock 과는 멀어졌다. 미국은 S&P 500 과 Nasdaq 100 이 한 주 동안 올라 확인이고, 한국은 코스피가 올랐지만 코스닥이 약하고 경기민감 종목이 지수를 밑돌아 부분 확인이다. 기준을 넘은 환경이 없어 NEUTRAL 로 두고, 확신은 정량값과 같게 둔다.",
+ "commentary": "수요일 미국 주식은 미·중 무역휴전 연장과 반도체 반등에 나스닥100 이 1%대 올랐고, 유가는 3%대 내렸다. 한국은 기관 순유입에 코스피가 1% 가까이 올랐지만 외국인 순유출은 이어졌다. 위험선호가 나아졌지만 아직 기준에는 닿지 않아 중립으로 본다."
+}
