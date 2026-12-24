@@ -1370,3 +1370,20 @@ bb16287 feat(P0): Market Pulse AI 데이터 계약·MOCK 파이프라인·API·C
   - AI TRADE CONFIRMED AI RISK-ON(센티 66), 금리 RISK-OFF FLIGHT TO QUALITY(미국채 12/21 관측), 유가 Supply CONFIRMED, 반도체 사이클 UPSWING 25.0 → EARLY RECOVERY 22.7.
 - 세션본 7종 검증 통과. history 7개 파일 +1행(기존 변화 0), regime_state/2026-12-22.json 생성. 전체 pytest 통과.
 - 배포: 자산 12/23 373,733 B, build_id 95f4d8bc6158200b.
+
+## 2026-12-24 — Daily Snapshot (정기 실행 PARTIAL → 사용자 요청으로 수집 보강 · 입력 결함 수정 뒤 확정 · 배포)
+
+- 수집: 1회째 · `--retry-stale` 모두 PARTIAL(basket 77%). 사용자 요청("업데이트해")으로 다시 받아 basket 52/52, FULL(핵심 100%). MISSING base 13개는 KRX 403(같은 계열).
+- 입력 결함 3가지를 찾아 같은 날 같은 공급처 재수집으로 고쳤다(전날 입력은 섞지 않음, `captures/2026-12-24-backfill/input_merge_report.json`):
+  - 00:02~00:30Z Yahoo 응답에 **12/22 일봉이 빠진 36개 계열**(SPX · NDX · SOXX · VIX · KOSPI · NVDA 등) — 가운데 봉 결측이라 마지막 봉 STALE 검사로는 안 잡혔다. 09:03Z 재수집으로 모두 채움.
+  - **선물 일봉에 컷오프 이후 실시간가**: Globex 재개장(23:00Z) 직후 받으면 직전 세션 일봉에 실시간 체결가가 들어온다(BRENT 12/23 88.38 → 정산 90.65). base BRENT · WTI 와 universe 원자재 7개를 12/24 실시간 봉이 따로 찍힌 뒤 다시 받았다. COFFEE 는 반대로 개장(09:15Z) 직후 재수집이 오염돼 장 마감 중 수집본(00:22Z)을 썼다.
+  - HSTECH · CHINEXT · CSI300_ETF 는 12/21 봉이 공급처에 없다(모든 수집 동일) — 채우지 않았다.
+  - 결함 입력으로는 정량 확신 75, 수정 뒤 43.
+- 기사: 창 12/23 07:30 ~ 12/24 07:30 KST, RSS 113건 중 37건 수기 태깅.
+- 결과(미국 12/23 수 종가):
+  - 미·중 무역휴전 6개월 연장 · 수출통제 법안 우려 완화로 SOXX +1.79%, 나스닥100 +1.22%, S&P +0.82%. 브렌트 −3.46%, VIX −9.63%. 한국 12/23 코스피 +0.97%(기관 순유입).
+  - 자격 후보 없음 → NEUTRAL(NO_ELIGIBLE, 43). 가장 가까운 후보는 Risk-On(위험선호 +0.46 / 0.8). 공식 Neutral / Mixed 유지. 주식 확인 미국 · Global CONFIRMED, 한국 PARTIAL.
+  - AI TRADE CONFIRMED AI RISK-ON(센티 62), 금리 RISK-OFF FLIGHT TO QUALITY(미국채 12/22 관측 — 11월 PCE 반응 미반영), 유가 Macro / Liquidity CONTRADICTED, 반도체 사이클 EARLY RECOVERY 18.8.
+- 세션본 7종 검증 통과. history 7개 파일 +1행(기존 변화 0), regime_state/2026-12-23.json 생성. 전체 pytest 통과.
+- 남은 문제(미수정 · 사용자 승인 필요): 선물 실시간가 혼입은 09:00 KST 무렵 수집한 지난 Daily Snapshot 에도 있었다(예: 12/22 의 BRENT 88.71, 실제 90.61). 과거 아카이브 정정과 수집기 수정은 하지 않았다.
+- 배포: 자산 12/24 377,685 B, build_id b51f578706a9d110.
