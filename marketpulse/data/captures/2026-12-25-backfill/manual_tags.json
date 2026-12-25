@@ -214,6 +214,8 @@
   },
   "04e64548bf6d3d3e": {
    "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
    "sentiment": 10,
    "impact": 35,
    "novelty": 30,
@@ -260,6 +262,8 @@
   },
   "34157f2992252a6c": {
    "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
    "sentiment": 10,
    "impact": 35,
    "novelty": 30,
@@ -326,6 +330,8 @@
   },
   "b682420bfa0d0b26": {
    "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
    "sentiment": 10,
    "impact": 40,
    "novelty": 30,
@@ -389,6 +395,8 @@
   },
   "2dbf1813c20956ba": {
    "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
    "sentiment": 10,
    "impact": 40,
    "novelty": 30,
@@ -398,6 +406,8 @@
   },
   "6439f5e97f785505": {
    "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
    "sentiment": 10,
    "impact": 30,
    "novelty": 25,
@@ -407,6 +417,8 @@
   },
   "d92c7288b0b61993": {
    "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
    "sentiment": 10,
    "impact": 40,
    "novelty": 30,
@@ -436,6 +448,8 @@
   },
   "e9a9bc45d689d190": {
    "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
    "sentiment": 0,
    "impact": 35,
    "novelty": 30,
@@ -496,6 +510,8 @@
   },
   "3b7dd745652bb2c1": {
    "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
    "sentiment": -10,
    "impact": 35,
    "novelty": 40,
@@ -505,6 +521,8 @@
   },
   "0a9f66c2e47f7c26": {
    "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
    "sentiment": -10,
    "impact": 35,
    "novelty": 30,
@@ -534,6 +552,8 @@
   },
   "ddb9cefa8f815d94": {
    "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
    "sentiment": 5,
    "impact": 35,
    "novelty": 25,
