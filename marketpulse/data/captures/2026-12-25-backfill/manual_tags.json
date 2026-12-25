@@ -1,0 +1,642 @@
+{
+ "note": "수기 태깅(extractor=manual) — 이 세션의 Claude 가 cutoff(12/25 07:30 KST) 이전 발행 기사만 태깅했다. API 호출 아님. 창: 12/24 07:30 ~ 12/25 07:30 KST. RSS(12/24 · 12/25 수집분 병합)를 썼다. 본문이 없는 기사는 제목만으로 태깅하고 이유 끝에 (제목) 을 붙였다.",
+ "tags": {
+  "e1431861340d0e01": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 10
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 10,
+   "impact": 25,
+   "novelty": 40,
+   "horizon": "medium",
+   "event_type": "flow",
+   "reason": "마이크론이 울프스피드 지분 9.6% 보유를 공시해 주가가 올랐다(제목)."
+  },
+  "ab9ef1da89095f8d": {
+   "themes": [
+    "shareholder_return",
+    "korea_governance"
+   ],
+   "theme_sentiment": {
+    "shareholder_return": 25,
+    "korea_governance": 20
+   },
+   "theme_direction": {
+    "shareholder_return": "up",
+    "korea_governance": "up"
+   },
+   "sentiment": 20,
+   "impact": 50,
+   "novelty": 50,
+   "horizon": "long",
+   "event_type": "policy",
+   "reason": "자사주 소각도 배당세 혜택 기준에 포함돼 삼성전자·SK하이닉스 재평가 기대가 커졌다(제목)."
+  },
+  "3f37f10a10a15e7f": {
+   "themes": [
+    "semiconductor",
+    "china"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 15,
+    "china": 10
+   },
+   "theme_direction": {
+    "semiconductor": "up",
+    "china": "up"
+   },
+   "sentiment": 15,
+   "impact": 45,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "geopolitical",
+   "reason": "휴전 연장 뒤 수출통제 법안 거부권 여부가 관심이고 기술주가 싸다는 시각(제목)."
+  },
+  "aebfb77f6338d356": {
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 25,
+    "ai": 20
+   },
+   "theme_direction": {
+    "semiconductor": "up",
+    "ai": "up"
+   },
+   "sentiment": 20,
+   "impact": 55,
+   "novelty": 60,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "SK하이닉스가 AI·반도체에 100억달러를 투자한다(제목)."
+  },
+  "fb1f2280b7af8c73": {
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 25,
+    "ai": 20
+   },
+   "theme_direction": {
+    "semiconductor": "up",
+    "ai": "up"
+   },
+   "sentiment": 20,
+   "impact": 50,
+   "novelty": 40,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "SK하이닉스가 AI·반도체 펀드에 100억달러를 투자한다(제목)."
+  },
+  "c7dfa6f7f86185c3": {
+   "themes": [
+    "defense",
+    "geopolitical_risk"
+   ],
+   "theme_sentiment": {
+    "defense": 15,
+    "geopolitical_risk": 10
+   },
+   "theme_direction": {
+    "defense": "up",
+    "geopolitical_risk": "up"
+   },
+   "sentiment": 10,
+   "impact": 30,
+   "novelty": 35,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "올해 40% 내린 한국 방산의 내년 반등 열쇠로 중동이 꼽혔다(제목)."
+  },
+  "a1b762d7f768c218": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 15
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 10,
+   "impact": 30,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "other",
+   "reason": "앤트로픽 관련 종목이 하루 새 11% 반등했다(제목)."
+  },
+  "36b4e82442135959": {
+   "themes": [
+    "defense",
+    "geopolitical_risk"
+   ],
+   "theme_sentiment": {
+    "defense": 15,
+    "geopolitical_risk": 10
+   },
+   "theme_direction": {
+    "defense": "up",
+    "geopolitical_risk": "up"
+   },
+   "sentiment": 10,
+   "impact": 25,
+   "novelty": 35,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "독일 노르트라인베스트팔렌주가 록히드·라파엘과 방산 투자를 논의했다(제목)."
+  },
+  "257c658058c4b44c": {
+   "themes": [
+    "semiconductor",
+    "china"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 25,
+    "china": 20
+   },
+   "theme_direction": {
+    "semiconductor": "up",
+    "china": "up"
+   },
+   "sentiment": 25,
+   "impact": 55,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "geopolitical",
+   "reason": "미·중 휴전 연장이 연말 랠리를 살려 반도체·사이버보안주가 올랐다(제목)."
+  },
+  "ab3140082f781144": {
+   "themes": [
+    "china",
+    "geopolitical_risk"
+   ],
+   "theme_sentiment": {
+    "china": -10,
+    "geopolitical_risk": -10
+   },
+   "theme_direction": {
+    "china": "down",
+    "geopolitical_risk": "down"
+   },
+   "sentiment": -5,
+   "impact": 25,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "고수익 투자자들이 희토류 관련주를 사들였다(제목)."
+  },
+  "301999102808d01a": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 15
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 10,
+   "impact": 30,
+   "novelty": 35,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "피지컬 AI 시장이 6년 뒤 1290조원으로 커진다는 분석(제목)."
+  },
+  "04e64548bf6d3d3e": {
+   "themes": [],
+   "sentiment": 10,
+   "impact": 35,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "코스피가 장 초반 1% 가까이 올라 5270선(제목)."
+  },
+  "635fc91665a6fb84": {
+   "themes": [
+    "china"
+   ],
+   "theme_sentiment": {
+    "china": 15
+   },
+   "theme_direction": {
+    "china": "up"
+   },
+   "sentiment": 15,
+   "impact": 40,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "미·중 무역 휴전 연장에 코스피가 이틀 연속 반등 출발(제목)."
+  },
+  "8adf2eca511b4441": {
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 15,
+    "ai": 20
+   },
+   "theme_direction": {
+    "semiconductor": "up",
+    "ai": "up"
+   },
+   "sentiment": 15,
+   "impact": 40,
+   "novelty": 40,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "삼성전자 180조원 투자로 AI 인프라 수주 수혜 기업이 주목받는다(제목)."
+  },
+  "34157f2992252a6c": {
+   "themes": [],
+   "sentiment": 10,
+   "impact": 35,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "기관이 떠받친 코스피가 이틀 연속 반등(제목)."
+  },
+  "e789589c44065a36": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -15
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -10,
+   "impact": 45,
+   "novelty": 55,
+   "horizon": "medium",
+   "event_type": "regulation",
+   "reason": "올트먼이 미국 AI 규제기관 설립을 촉구하고 OpenAI 가 모델 개발 속도를 늦췄다고 밝혔다(제목)."
+  },
+  "5cb3d87e3c42fac3": {
+   "themes": [
+    "shareholder_return",
+    "korea_governance"
+   ],
+   "theme_sentiment": {
+    "shareholder_return": 30,
+    "korea_governance": 15
+   },
+   "theme_direction": {
+    "shareholder_return": "up",
+    "korea_governance": "up"
+   },
+   "sentiment": 25,
+   "impact": 50,
+   "novelty": 45,
+   "horizon": "long",
+   "event_type": "flow",
+   "reason": "내년 삼성전자·SK하이닉스 주주환원이 260조원 규모로 코스피 수급을 바꿀 것이라는 분석(제목)."
+  },
+  "3ddb5802eb010945": {
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -15,
+    "ai": 5
+   },
+   "theme_direction": {
+    "semiconductor": "down",
+    "ai": "up"
+   },
+   "sentiment": -10,
+   "impact": 35,
+   "novelty": 45,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "AI 가 칩까지 설계하면서 메모리 장기계약 구조가 흔들릴 수 있다는 분석(제목)."
+  },
+  "b682420bfa0d0b26": {
+   "themes": [],
+   "sentiment": 10,
+   "impact": 40,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "기관 1.1조원 순유입으로 코스피가 버텼다(제목)."
+  },
+  "a04960f2da0dcefe": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 15
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 15,
+   "impact": 35,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "대만 가권지수가 2.17% 올라 마감했다(제목)."
+  },
+  "395fa00c1066e85c": {
+   "themes": [
+    "china"
+   ],
+   "theme_sentiment": {
+    "china": 10
+   },
+   "theme_direction": {
+    "china": "up"
+   },
+   "sentiment": 10,
+   "impact": 35,
+   "novelty": 25,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "무역휴전 연장 뒤 미국 선물이 소폭 올랐다(제목)."
+  },
+  "f7108a5468344e82": {
+   "themes": [
+    "china",
+    "geopolitical_risk"
+   ],
+   "theme_sentiment": {
+    "china": 20,
+    "geopolitical_risk": 15
+   },
+   "theme_direction": {
+    "china": "up",
+    "geopolitical_risk": "up"
+   },
+   "sentiment": 20,
+   "impact": 45,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "geopolitical",
+   "reason": "미·중 무역휴전 연장에 아시아 증시가 올랐다(제목)."
+  },
+  "2dbf1813c20956ba": {
+   "themes": [],
+   "sentiment": 10,
+   "impact": 40,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "기관 1.5조원 유입에 코스피는 상승 마감, 코스닥은 하락(제목)."
+  },
+  "6439f5e97f785505": {
+   "themes": [],
+   "sentiment": 10,
+   "impact": 30,
+   "novelty": 25,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "닛케이225 가 0.77% 올라 마감했다(제목)."
+  },
+  "d92c7288b0b61993": {
+   "themes": [],
+   "sentiment": 10,
+   "impact": 40,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "성탄절 앞두고 기관 1.5조원 순유입에 코스피 0.4% 상승(제목)."
+  },
+  "43779531e8a05fae": {
+   "themes": [
+    "china",
+    "geopolitical_risk"
+   ],
+   "theme_sentiment": {
+    "china": 15,
+    "geopolitical_risk": 15
+   },
+   "theme_direction": {
+    "china": "up",
+    "geopolitical_risk": "up"
+   },
+   "sentiment": 10,
+   "impact": 35,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "geopolitical",
+   "reason": "미·중 휴전 연장으로 공급 우려가 줄어 아시아 희토류주가 내렸다(제목)."
+  },
+  "e9a9bc45d689d190": {
+   "themes": [],
+   "sentiment": 0,
+   "impact": 35,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "외국인 순유출을 기관이 받아내며 수급이 코스피를 좌우했다(제목)."
+  },
+  "54f6e480c3a189ac": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -10
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -5,
+   "impact": 30,
+   "novelty": 35,
+   "horizon": "medium",
+   "event_type": "regulation",
+   "reason": "머스크가 2027년은 기괴할 것이라 했고 올트먼은 AI 규제 필요성을 언급했다(제목)."
+  },
+  "8545236dcc4aa004": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 15
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 10,
+   "impact": 35,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "한 큰손이 삼성전자만 8000억원 사들였다(제목)."
+  },
+  "d382cfa84d4d7ed2": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 20
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 20,
+   "impact": 40,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "미국 반도체주 반등에 코스피가 5300선 앞까지 오르고 삼성전자·SK하이닉스가 함께 올랐다(제목)."
+  },
+  "3b7dd745652bb2c1": {
+   "themes": [],
+   "sentiment": -10,
+   "impact": 35,
+   "novelty": 40,
+   "horizon": "medium",
+   "event_type": "flow",
+   "reason": "국민연금이 손실 뒤 국내 주식 투자 한도를 줄이는 결정을 내렸다(제목)."
+  },
+  "0a9f66c2e47f7c26": {
+   "themes": [],
+   "sentiment": -10,
+   "impact": 35,
+   "novelty": 30,
+   "horizon": "medium",
+   "event_type": "flow",
+   "reason": "하락장이 길어지자 국민연금이 투자한도를 축소했다(제목)."
+  },
+  "0b54096eba9ceb28": {
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "ai": 15,
+    "semiconductor": 10
+   },
+   "theme_direction": {
+    "ai": "up",
+    "semiconductor": "up"
+   },
+   "sentiment": 15,
+   "impact": 45,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "AI주 반등에 S&P500 이 석 달 만에 2주 연속 상승을 앞뒀다(제목)."
+  },
+  "ddb9cefa8f815d94": {
+   "themes": [],
+   "sentiment": 5,
+   "impact": 35,
+   "novelty": 25,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "코스피가 성탄절 앞두고 0.44% 오르고 코스닥은 내렸다(제목)."
+  },
+  "fa6e0dd46ef69154": {
+   "themes": [
+    "semiconductor",
+    "china"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -30,
+    "china": -20
+   },
+   "theme_direction": {
+    "semiconductor": "down",
+    "china": "down"
+   },
+   "sentiment": -25,
+   "impact": 65,
+   "novelty": 70,
+   "horizon": "short",
+   "event_type": "regulation",
+   "reason": "트럼프가 수출 규제 법안에 서명하겠다고 해 반도체주가 발목 잡혔다(제목)."
+  },
+  "f375da4373a46abf": {
+   "themes": [
+    "semiconductor",
+    "china"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -25,
+    "china": -15
+   },
+   "theme_direction": {
+    "semiconductor": "down",
+    "china": "down"
+   },
+   "sentiment": -25,
+   "impact": 50,
+   "novelty": 35,
+   "horizon": "medium",
+   "event_type": "regulation",
+   "reason": "미국의 대중 장비 규제 강화로 주요 반도체 장비사의 매출 위험을 정리했다(제목)."
+  },
+  "bb2287981e58b78a": {
+   "themes": [
+    "china",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "china": 15,
+    "ai": 10
+   },
+   "theme_direction": {
+    "china": "up",
+    "ai": "up"
+   },
+   "sentiment": 15,
+   "impact": 50,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "무역 기대와 대형 기술주 강세로 성탄 전야 월가가 올라 마감했다(제목)."
+  },
+  "31547fb8bf681cf9": {
+   "themes": [
+    "semiconductor",
+    "china"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -25,
+    "china": -20
+   },
+   "theme_direction": {
+    "semiconductor": "down",
+    "china": "down"
+   },
+   "sentiment": -25,
+   "impact": 60,
+   "novelty": 55,
+   "horizon": "medium",
+   "event_type": "regulation",
+   "reason": "트럼프가 서명할 대중 반도체 규제 법안의 내용을 정리했다(제목)."
+  },
+  "37232d10b91e464d": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -20
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": -5,
+   "impact": 45,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "산타랠리 기대 속 미국 증시는 올랐지만 반도체주만 약세였다(제목)."
+  }
+ }
+}
