@@ -1387,3 +1387,18 @@ bb16287 feat(P0): Market Pulse AI 데이터 계약·MOCK 파이프라인·API·C
 - 세션본 7종 검증 통과. history 7개 파일 +1행(기존 변화 0), regime_state/2026-12-23.json 생성. 전체 pytest 통과.
 - 남은 문제(미수정 · 사용자 승인 필요): 선물 실시간가 혼입은 09:00 KST 무렵 수집한 지난 Daily Snapshot 에도 있었다(예: 12/22 의 BRENT 88.71, 실제 90.61). 과거 아카이브 정정과 수집기 수정은 하지 않았다.
 - 배포: 자산 12/24 377,685 B, build_id b51f578706a9d110.
+
+## 2026-12-25 · 12/26 — Daily Snapshot (PARTIAL 두 번 → 12/29 정기 실행에서 adopt 로 확정 · 배포), 12/29 는 PARTIAL
+
+- 12/25 · 12/26 정기 실행은 PARTIAL 저장: FRED US2Y · TIPS 가 12/22 뒤 관측을 성탄 연휴로 늦게 올렸고(12/28 미국 시간 게시), Yahoo 429 로 basket 이 모자랐다.
+- 12/28 사용자 요청("최근자까지 다 업뎃")으로 12/26 폴더에 빠진 basket 22종을 다시 받아 52/52. US2Y 는 FRED 가 아직 12/22 라 그때는 확정하지 못했다.
+- 12/29: `collector adopt` 로 12/25 ← 12/26 폴더(basket 38 · IRON_ORE) · 12/29 폴더(US2Y · TIPS5Y · TIPS10Y), 12/26 ← 12/29 폴더(US2Y · TIPS) — 둘 다 FULL(핵심 100%). PIT 컷은 FRED 규칙(관측일 다음 평일 22:00Z)대로 적용했다. 실제 FRED 게시는 규칙보다 늦었다는 점을 input_merge_report 에 적었다.
+- 가운데 봉 점검: HSTECH · CHINEXT · CSI300_ETF 12/21 봉 결측(12/24 와 같은 공급처 결측) — 채우지 않았다.
+- **12/25 저장본의 결함(저장 뒤 발견 · 미정정 · 승인 필요)**: 12/25 00:02Z 수집분의 선물 12/24 봉이 장중 값이었다 — BRENT 88.22(마감 90.80, 보도 · 12/26 · 12/29 수집분 일치), NATGAS 3.125(→3.444), ALUMINUM 2644.5(→2735.5), COPPER 5.5135(→5.455), SILVER · SOYBEAN · GASOLINE 등 소폭. regime(NEUTRAL 57 · 공식 Neutral / Mixed)은 같고 유가 탭 · Inflation factor(+0.05, 마감가로는 +0.27)가 다르다. 12/26 은 12/29 수집분과 같은 마감가를 썼다.
+- 기사: 12/25 창 39건, 12/26 창(12/25 07:30 ~ 12/26 07:30) RSS 48건 중 44건 수기 태깅.
+- 결과(미국 12/24 목 반일장 종가 · 12/25 휴장):
+  - 12/25: S&P +0.71%, 나스닥100 +0.50%, SOXX −0.96%(트럼프 "수출통제 법안 서명" 발언). 자격 후보 없음 → NEUTRAL(57), 공식 Neutral / Mixed 유지. AI TRADE MIXED, 금리 RISK-OFF FLIGHT TO QUALITY, 유가 Macro / Liquidity UNCONFIRMED, 반도체 사이클 EARLY RECOVERY 19.4.
+  - 12/26: 새 가격 없음. NEUTRAL(57), 공식 Neutral / Mixed 유지. AI NARRATIVE AHEAD OF PRICE, 반도체 사이클 EARLY RECOVERY 18.5.
+- 세션본 7종씩 검증 통과. history 7개 파일 +1행씩(기존 변화 0), regime_state/2026-12-24.json · 2026-12-25.json 생성. 전체 pytest 통과.
+- 12/29 는 PARTIAL 저장: Globex 재개장(23:00Z) 1시간 뒤 받은 선물은 12/28 마감 봉 없이 실시간 봉만 있었고, Yahoo 가 환율 12/25 봉을 빼고 줘 USDKRW STALE, basket 0/52(429). 기사 96건 태깅.
+- 배포: 자산 12/25 371,533 B · 12/26 363,633 B, build_id 69abe58095cd6a3f.
