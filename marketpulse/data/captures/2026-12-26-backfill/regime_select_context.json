@@ -1,0 +1,399 @@
+{
+ "as_of": "2026-12-25T22:30:00+00:00",
+ "purpose": "현재 미국과 한국을 포함한 주식시장이 어떤 환경에 놓여 있는가",
+ "factors": {
+  "Growth": 0.25,
+  "Inflation": 0.27,
+  "Rates": 0.11,
+  "USD": -0.65,
+  "Liquidity": 0.51,
+  "RiskAppetite": 0.35,
+  "Credit": -0.45,
+  "Volatility": -0.44,
+  "China": 0.48
+ },
+ "candidates": [],
+ "near_triggers": [
+  {
+   "label": "RISK_ON",
+   "trigger": "RiskAppetite >= 0.8",
+   "value": 0.346,
+   "threshold": 0.8,
+   "proximity": 0.433
+  },
+  {
+   "label": "INFLATION_SHOCK",
+   "trigger": "Inflation >= 1.0",
+   "value": 0.271,
+   "threshold": 1.0,
+   "proximity": 0.271
+  },
+  {
+   "label": "GEOPOLITICAL_RISK",
+   "trigger": "z(BRENT) >= 1.0",
+   "value": 0.126,
+   "threshold": 1.0,
+   "proximity": 0.126
+  },
+  {
+   "label": "POLICY_DRIVEN",
+   "trigger": "abs(Rates) >= 1.2",
+   "value": 0.112,
+   "threshold": 1.2,
+   "proximity": 0.094
+  },
+  {
+   "label": "GROWTH_SHOCK",
+   "trigger": "Growth <= -1.0",
+   "value": 0.249,
+   "threshold": -1.0,
+   "proximity": 0.0
+  },
+  {
+   "label": "LIQUIDITY_STRESS",
+   "trigger": "Liquidity <= -1.0",
+   "value": 0.513,
+   "threshold": -1.0,
+   "proximity": 0.0
+  },
+  {
+   "label": "RISK_OFF",
+   "trigger": "RiskAppetite <= -0.8",
+   "value": 0.346,
+   "threshold": -0.8,
+   "proximity": 0.0
+  }
+ ],
+ "neutral_reference_equity": {
+  "us": {
+   "status": "PARTIAL",
+   "score": 0.16,
+   "available": 6,
+   "total": 7,
+   "coverage": 0.839,
+   "signals": [
+    {
+     "key": "spx",
+     "label": "S&P 500",
+     "market": "us",
+     "value": 0.759,
+     "expected": 1,
+     "score": 0.506,
+     "state": "AVAILABLE",
+     "note": ""
+    },
+    {
+     "key": "ndx",
+     "label": "Nasdaq 100",
+     "market": "us",
+     "value": 0.427,
+     "expected": 1,
+     "score": 0.285,
+     "state": "AVAILABLE",
+     "note": ""
+    },
+    {
+     "key": "rut",
+     "label": "Russell 2000",
+     "market": "us",
+     "value": 0.451,
+     "expected": 1,
+     "score": 0.3,
+     "state": "AVAILABLE",
+     "note": ""
+    },
+    {
+     "key": "small_rel",
+     "label": "Small Cap 상대강도",
+     "market": "us",
+     "value": -0.308,
+     "expected": 1,
+     "score": -0.206,
+     "state": "AVAILABLE",
+     "note": ""
+    },
+    {
+     "key": "cyc_def",
+     "label": "Cyclicals / Defensives",
+     "market": "us",
+     "value": -0.047,
+     "expected": 1,
+     "score": -0.031,
+     "state": "AVAILABLE",
+     "note": ""
+    },
+    {
+     "key": "semis",
+     "label": "Semiconductors",
+     "market": "us",
+     "value": -0.168,
+     "expected": 1,
+     "score": -0.112,
+     "state": "AVAILABLE",
+     "note": ""
+    },
+    {
+     "key": "breadth_us",
+     "label": "US Breadth",
+     "market": "us",
+     "value": null,
+     "expected": 1,
+     "score": null,
+     "state": "EXCLUDED",
+     "note": "SPX_ADV_RATIO 데이터 없음"
+    }
+   ]
+  },
+  "kr": {
+   "status": "PARTIAL",
+   "score": -0.118,
+   "available": 6,
+   "total": 7,
+   "coverage": 0.833,
+   "signals": [
+    {
+     "key": "kospi",
+     "label": "KOSPI",
+     "market": "kr",
+     "value": 0.373,
+     "expected": 1,
+     "score": 0.249,
+     "state": "AVAILABLE",
+     "note": ""
+    },
+    {
+     "key": "kosdaq",
+     "label": "KOSDAQ",
+     "market": "kr",
+     "value": -0.043,
+     "expected": 1,
+     "score": -0.028,
+     "state": "AVAILABLE",
+     "note": ""
+    },
+    {
+     "key": "kosdaq_rel",
+     "label": "KOSDAQ / KOSPI 상대",
+     "market": "kr",
+     "value": -0.416,
+     "expected": 1,
+     "score": -0.277,
+     "state": "AVAILABLE",
+     "note": ""
+    },
+    {
+     "key": "breadth_kr",
+     "label": "한국 대표 종목 상승 비율",
+     "market": "kr",
+     "value": 0.389,
+     "expected": 1,
+     "score": -0.444,
+     "state": "PARTIAL",
+     "note": "대표 종목 36개 중 상승 비율(시장 전체 breadth 아님)"
+    },
+    {
+     "key": "broad_kr",
+     "label": "지수 대비 확산(대형주 쏠림 아님)",
+     "market": "kr",
+     "value": -0.339,
+     "expected": 1,
+     "score": -0.226,
+     "state": "PARTIAL",
+     "note": "대표 종목 중앙값 − KOSPI(− 면 일부 대형주 쏠림)"
+    },
+    {
+     "key": "cyc_kr",
+     "label": "한국 경기민감 업종",
+     "market": "kr",
+     "value": -0.041,
+     "expected": 1,
+     "score": -0.027,
+     "state": "PARTIAL",
+     "note": "대표 종목 11개 평균(업종 지수 아님)"
+    },
+    {
+     "key": "breadth_kospi",
+     "label": "KOSPI 상승종목 비율",
+     "market": "kr",
+     "value": null,
+     "expected": 1,
+     "score": null,
+     "state": "EXCLUDED",
+     "note": "KOSPI_ADV_RATIO 데이터 없음"
+    }
+   ]
+  },
+  "global": {
+   "status": "PARTIAL",
+   "score": 0.021,
+   "available": 12,
+   "total": 14,
+   "coverage": 0.836,
+   "signals": []
+  }
+ },
+ "market_moves_z1d": {
+  "SPX": 0.54,
+  "NDX": 0.3,
+  "RUT": 0.39,
+  "SOXX": -0.11,
+  "KOSPI": 0.27,
+  "KOSDAQ": -0.07,
+  "VIX": -0.44,
+  "MOVE": -0.62,
+  "US_HY_OAS": -0.45,
+  "US10Y": 0.07,
+  "US2Y": 0.17,
+  "BE10Y": 0.6,
+  "BRENT": 0.13,
+  "GOLD": 0.62,
+  "DXY": -1.09,
+  "USDKRW": 0.02,
+  "XLF": 0.84,
+  "XLU": 0.63,
+  "XLE": 0.5,
+  "ITA": 0.35,
+  "JETS": 0.36
+ },
+ "kr_breadth_proxy": {
+  "key": "breadth_kr",
+  "label": "한국 대표 종목 상승 비율",
+  "market": "kr",
+  "value": 0.389,
+  "expected": 1,
+  "score": -0.444,
+  "state": "PARTIAL",
+  "note": "대표 종목 36개 중 상승 비율(시장 전체 breadth 아님)"
+ },
+ "history": [
+  {
+   "date": "2026-12-11",
+   "raw_state": "NEUTRAL",
+   "confidence": 38.0
+  },
+  {
+   "date": "2026-12-14",
+   "raw_state": "NEUTRAL",
+   "confidence": 40.0
+  },
+  {
+   "date": "2026-12-15",
+   "raw_state": "NEUTRAL",
+   "confidence": 40.0
+  },
+  {
+   "date": "2026-12-16",
+   "raw_state": "NEUTRAL",
+   "confidence": 60.0
+  },
+  {
+   "date": "2026-12-17",
+   "raw_state": "RISK_ON",
+   "confidence": 70.0
+  },
+  {
+   "date": "2026-12-18",
+   "raw_state": "RISK_ON",
+   "confidence": 66.0
+  },
+  {
+   "date": "2026-12-21",
+   "raw_state": "NEUTRAL",
+   "confidence": 53.0
+  },
+  {
+   "date": "2026-12-22",
+   "raw_state": "NEUTRAL",
+   "confidence": 41.0
+  },
+  {
+   "date": "2026-12-23",
+   "raw_state": "NEUTRAL",
+   "confidence": 43.0
+  },
+  {
+   "date": "2026-12-24",
+   "raw_state": "NEUTRAL",
+   "confidence": 57.0
+  }
+ ],
+ "official_regime": "Neutral / Mixed",
+ "persistence_hint": "공식 Neutral / Mixed · 직전 Daily Snapshot 의 공식 regime 이다 · 규칙: 확인 일수를 두지 않는다 — 오늘 선택이 곧 공식 regime 이 된다(오늘 후보가 없어 NEUTRAL 을 고르면 공식은 Neutral / Mixed)",
+ "events": [
+  {
+   "date": "2026-12-23",
+   "name": "US PCE"
+  }
+ ],
+ "news": [
+  {
+   "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
+   "type": "regulation",
+   "themes": [
+    "semiconductor",
+    "china",
+    "geopolitical_risk"
+   ],
+   "sentiment": -30,
+   "impact": 65,
+   "at": "2026-12-25T21:00:20+00:00"
+  },
+  {
+   "title": "트럼프 \"수출통제법 서명\"…반도체 주춤했지만, 산타 랠리는 지속 [김현석의 월스트리트나우]",
+   "type": "regulation",
+   "themes": [
+    "semiconductor",
+    "china"
+   ],
+   "sentiment": 5,
+   "impact": 50,
+   "at": "2026-12-24T22:41:21+00:00"
+  },
+  {
+   "title": "내년 삼전닉스 260조 주주환원 전망…코스피 수급 판이 바뀐다 [김태홍의 포트폴리오]",
+   "type": "other",
+   "themes": [
+    "semiconductor",
+    "shareholder_return"
+   ],
+   "sentiment": 15,
+   "impact": 40,
+   "at": "2026-12-25T17:46:10+00:00"
+  },
+  {
+   "title": "'시총 2803조원' 앤트로픽, 상장 후 최고가…스페이스X '11조원' 턱밑 추격",
+   "type": "flow",
+   "themes": [
+    "ai"
+   ],
+   "sentiment": 15,
+   "impact": 40,
+   "at": "2026-12-25T06:00:53+00:00"
+  },
+  {
+   "title": "국민연금, 상승장때 늘린 국내주식 한도 다시 낮춰",
+   "type": "policy",
+   "themes": [],
+   "sentiment": -10,
+   "impact": 40,
+   "at": "2026-12-24T22:59:47+00:00"
+  }
+ ],
+ "coverage": {
+  "factor": 0.783,
+  "us": 0.839,
+  "kr": 0.833,
+  "global": 0.836
+ },
+ "data_coverage": 81,
+ "excluded": [
+  "KOSPI 상승종목 비율",
+  "US Breadth"
+ ],
+ "quant_label": "NEUTRAL",
+ "primary_signal": "RiskAppetite +0.35",
+ "rules": {
+  "eligibility": "state_rules.yaml require — LLM 은 candidates 의 label 또는 NEUTRAL 만 고른다",
+  "missing": "EXCLUDED 신호는 증거가 아니다(부정 · 중립 · 미확인 아님) — coverage 로만"
+ }
+}
