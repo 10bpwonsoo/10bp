@@ -82,7 +82,8 @@ def market_of(source: str) -> str:
 
 def _holidays(cfg: Mapping[str, Any], market: str) -> set[date]:
     hol = (cfg.get("market_holidays") or {})
-    key = {"FRED": "US", "DERIVED": "US", "OTHER": "US", "FX": "__none__"}.get(market, market)
+    # 환율은 24시간 · 주 5일 거래라 평일 휴장이 거의 없다 — market_holidays.FX 에는 공급처가 평일 봉을 주지 않은 날(성탄절 등)만 적는다
+    key = {"FRED": "US", "DERIVED": "US", "OTHER": "US"}.get(market, market)
     out: set[date] = set()
     for x in hol.get(key) or []:
         try:

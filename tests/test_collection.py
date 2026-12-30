@@ -213,6 +213,18 @@ def test_a_bar_that_should_be_out_but_is_not_makes_the_series_stale():
     assert behind_bars(datetime(2026, 11, 20, 0, 0, tzinfo=UTC), "yahoo:^N225", cutoff_for(date(2026, 11, 24)), holidays={date(2026, 11, 23)}) == 0
 
 
+def test_fx_skips_only_the_listed_weekdays_without_a_bar():
+    """성탄절(12/25 금)에는 공급처가 환율 봉을 주지 않는다 — 12/29(화) 기준 12/24 봉이 최신이다(market_holidays.FX)."""
+    from marketpulse.archive.input_status import _holidays
+    cut = cutoff_for(date(2026, 12, 29))                                        # 12/28 22:30Z — 12/28 봉은 하루가 다 지나야 쓴다
+    last = datetime(2026, 12, 24, tzinfo=UTC)
+    assert behind_bars(last, "yahoo:KRW=X", cut) == 1                            # 달력이 없으면 12/25 봉이 빠진 것으로 본다
+    hol = _holidays({"market_holidays": {"FX": ["2026-12-25"]}}, "FX")
+    assert hol == {date(2026, 12, 25)} and behind_bars(last, "yahoo:KRW=X", cut, holidays=hol) == 0
+    assert _holidays({"market_holidays": {"US": ["2026-12-25"]}}, "FX") == set()   # 미국 휴장일을 환율에 옮겨 쓰지 않는다
+    assert behind_bars(datetime(2026, 12, 23, tzinfo=UTC), "yahoo:KRW=X", cut, holidays=hol) == 1   # 적은 날 말고는 그대로 STALE
+
+
 def test_stooq_and_twelvedata_daily_bars_are_usable_right_after_the_us_close_but_never_before():
     us = datetime(2026, 11, 24, tzinfo=UTC)                                    # 날짜만 있는 일봉 — 00:00Z
     assert availability_lag("stooq:nvda.us") == timedelta(hours=22) and availability_lag("twelvedata:NVDA") == timedelta(hours=22)
