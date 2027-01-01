@@ -1,0 +1,476 @@
+{
+ "note": "수기 태깅(extractor=manual) — 이 세션의 Claude 가 cutoff(1/1 07:30 KST) 이전 발행 기사만 태깅했다. API 호출 아님. 창: 12/31 07:30 ~ 1/1 07:30 KST(한국 12/31 휴장). RSS(12/31 · 1/1 수집분 병합)를 썼다. 시장과 관련 있는 기사만 골라 태깅했고, 본문이 없는 기사는 제목만으로 태깅해 이유 끝에 (제목) 을 붙였다.",
+ "tags": {
+  "f40077d9d0bf6e7f": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -10
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -5,
+   "impact": 20,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "그록 몰래 학습 논란에 스페이스X 가 내렸다(제목)."
+  },
+  "ee0a6f465d3a29db": {
+   "themes": [
+    "semiconductor",
+    "china"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -20,
+    "china": -15
+   },
+   "theme_direction": {
+    "semiconductor": "down",
+    "china": "down"
+   },
+   "sentiment": -15,
+   "impact": 35,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "중국 규제 · 수요 우려에 램리서치가 3% 내렸고 마이크론발 수요 우려도 커졌다(제목)."
+  },
+  "5c0d41a8841e11f6": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": -5,
+   "impact": 15,
+   "novelty": 40,
+   "horizon": "medium",
+   "event_type": "policy",
+   "reason": "NSA 가 취약한 암호 알고리즘을 지목했다(제목)."
+  },
+  "03e718365fca91db": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 5
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 5,
+   "impact": 15,
+   "novelty": 25,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "데이터 납치 공격이 늘며 해킹 공포에 보안주가 떴다(제목)."
+  },
+  "f6d3e4a6897b1a13": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -10
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -10,
+   "impact": 25,
+   "novelty": 25,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "S&P500 이 다시 바닥을 시험하는지 짚었다(제목)."
+  },
+  "d9d880c9caf221b0": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 5
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 0,
+   "impact": 15,
+   "novelty": 20,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "고수익 투자자들이 올해 마지막 날 삼성전자 · SK하이닉스를 샀다(제목)."
+  },
+  "ac3baf07915c4ed0": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -5
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": -5,
+   "impact": 25,
+   "novelty": 20,
+   "horizon": "long",
+   "event_type": "flow",
+   "reason": "삼성전자 · SK하이닉스가 올해 코스피를 띄우고 끌어내렸다(제목)."
+  },
+  "8ca4f1df2b28102c": {
+   "themes": [
+    "energy"
+   ],
+   "theme_sentiment": {
+    "energy": -15
+   },
+   "theme_direction": {
+    "energy": "down"
+   },
+   "sentiment": 0,
+   "impact": 15,
+   "novelty": 25,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "따뜻한 겨울로 천연가스 하락에 거는 ETN 이 급등했다(제목)."
+  },
+  "24209971ef9e2126": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": -5,
+   "impact": 15,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "1월 66개사 2억7692만주의 의무보유가 풀린다(제목)."
+  },
+  "98d1174f8c9212c9": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": -5,
+   "impact": 20,
+   "novelty": 30,
+   "horizon": "medium",
+   "event_type": "flow",
+   "reason": "국내 증시 조정으로 국민연금 적립금이 1600조원 밑으로 내려갔다(제목)."
+  },
+  "3d08a0cbc5a3e954": {
+   "themes": [
+    "korea_governance"
+   ],
+   "theme_sentiment": {
+    "korea_governance": 15
+   },
+   "theme_direction": {
+    "korea_governance": "up"
+   },
+   "sentiment": 5,
+   "impact": 15,
+   "novelty": 30,
+   "horizon": "long",
+   "event_type": "policy",
+   "reason": "전자주총이 의무화된다(제목)."
+  },
+  "73526d62fb752655": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 5,
+   "impact": 10,
+   "novelty": 30,
+   "horizon": "long",
+   "event_type": "policy",
+   "reason": "BDC 배당소득 9% 분리과세 · 상반기 전용계좌 출시(제목)."
+  },
+  "48b63ed410fdb82e": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -5
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": 0,
+   "impact": 25,
+   "novelty": 25,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "1월 자금 흐름이 상반기를 가르고 AI 는 선별의 시간이라는 분석이다(제목)."
+  },
+  "79789fc25df08687": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 5
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 0,
+   "impact": 20,
+   "novelty": 25,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "개인은 삼성전자 · SK하이닉스를 사고 외국인과 반대로 움직였다(제목)."
+  },
+  "ae6508856f8124f6": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 5
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 0,
+   "impact": 20,
+   "novelty": 30,
+   "horizon": "long",
+   "event_type": "flow",
+   "reason": "코스피 연간 거래대금이 사상 처음 1경원을 넘었다(제목)."
+  },
+  "9a4290b2d3cd0447": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 5,
+   "impact": 15,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "외국인이 올해 마지막 주 2차전지 종목을 크게 사들였다(제목)."
+  },
+  "029b80e35bc8aa4c": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 5
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": -10,
+   "impact": 20,
+   "novelty": 30,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "AI 주에 밀리고 양자컴 위협까지 겹쳐 전문가들이 비트코인 눈높이를 낮췄다(제목)."
+  },
+  "6d27a5f8be4877eb": {
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "ai": 15,
+    "semiconductor": 5
+   },
+   "theme_direction": {
+    "ai": "up",
+    "semiconductor": "up"
+   },
+   "sentiment": 10,
+   "impact": 25,
+   "novelty": 25,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "MS · 알파벳 · AMD · 스페이스X 등 글로벌 AI 주 강세가 이어질 것이라는 분석이다(제목)."
+  },
+  "7ed532d57e880343": {
+   "themes": [
+    "ai",
+    "rates",
+    "credit"
+   ],
+   "theme_sentiment": {
+    "ai": -15,
+    "rates": -15,
+    "credit": -10
+   },
+   "theme_direction": {
+    "ai": "down",
+    "rates": "down",
+    "credit": "down"
+   },
+   "sentiment": -15,
+   "impact": 35,
+   "novelty": 30,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "AI 신용위험과 미국 금리 상승 부담, 엔캐리 트레이드 청산이 변수다(제목)."
+  },
+  "1833ddbe6b637710": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 0,
+   "impact": 20,
+   "novelty": 25,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "원 · 달러 환율 1200원 안착과 1500원 돌파 의견이 엇갈렸다(제목)."
+  },
+  "aa22e1f86cee9f32": {
+   "themes": [
+    "rates"
+   ],
+   "theme_sentiment": {
+    "rates": -25
+   },
+   "theme_direction": {
+    "rates": "down"
+   },
+   "sentiment": -15,
+   "impact": 40,
+   "novelty": 40,
+   "horizon": "medium",
+   "event_type": "flow",
+   "reason": "미국 30년물 금리가 연속 올라 45년 만에 신기록이다(제목)."
+  },
+  "ea153fa1c4974a6c": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": -10,
+   "impact": 25,
+   "novelty": 25,
+   "horizon": "long",
+   "event_type": "flow",
+   "reason": "외국인은 올해 232조원 넘게 순유출했다(제목)."
+  },
+  "ffe7e067276d2377": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 10
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 5,
+   "impact": 15,
+   "novelty": 25,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "설문에서 10명 중 6명이 내년에도 반도체가 증시를 이끈다고 답했다(제목)."
+  },
+  "c7b52d347d6424fe": {
+   "themes": [
+    "geopolitical_risk",
+    "oil"
+   ],
+   "theme_sentiment": {
+    "geopolitical_risk": 35,
+    "oil": 35
+   },
+   "theme_direction": {
+    "geopolitical_risk": "up",
+    "oil": "up"
+   },
+   "sentiment": -20,
+   "impact": 55,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "트럼프의 이란 재공습 검토에 유가가 6% 급등하고 뉴욕증시가 내렸다(제목)."
+  },
+  "283288d29762a68c": {
+   "themes": [
+    "geopolitical_risk"
+   ],
+   "theme_sentiment": {
+    "geopolitical_risk": 15
+   },
+   "theme_direction": {
+    "geopolitical_risk": "up"
+   },
+   "sentiment": -15,
+   "impact": 40,
+   "novelty": 20,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "미국 증시가 하락 마감했고 다우는 0.88% 내렸다(제목)."
+  },
+  "a0361bad07c24a0c": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 0,
+   "impact": 10,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "policy",
+   "reason": "칼시가 워싱턴주 도박법 금지명령 위반으로 법정모독 판정을 받았다(제목)."
+  },
+  "3ffa9ad83092bdce": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 5,
+   "impact": 15,
+   "novelty": 20,
+   "horizon": "long",
+   "event_type": "flow",
+   "reason": "캐나다 TSX 가 3년 연속 두 자릿수 상승으로 월가를 앞섰다(제목)."
+  },
+  "69610e349fab8ec9": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 5
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 5,
+   "impact": 20,
+   "novelty": 25,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "AB 는 AI 주가 변동성이 일시적이라며 올해 미국 주식 · 금 · 원자재를 꼽았다(제목)."
+  },
+  "3f2c825e37edfa22": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -10
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": -5,
+   "impact": 25,
+   "novelty": 25,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "코스피가 7000 을 찍어도 안착은 어렵고 삼성전자 · SK하이닉스 전고점 회복도 어렵다는 분석이다(제목)."
+  },
+  "8b35c1249038ab78": {
+   "themes": [
+    "rates"
+   ],
+   "theme_sentiment": {
+    "rates": -15
+   },
+   "theme_direction": {
+    "rates": "down"
+   },
+   "sentiment": -10,
+   "impact": 25,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "채권 매도로 캐나다 금리가 뛰었고 2년물은 올해 70bp 넘게 올랐다(제목)."
+  }
+ }
+}
