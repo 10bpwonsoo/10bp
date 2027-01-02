@@ -1,0 +1,600 @@
+{
+ "note": "수기 태깅(extractor=manual) — 이 세션의 Claude 가 cutoff(12/17 07:30 KST) 이전 발행 기사만 태깅했다. API 호출 아님. 창: 12/16 07:30 ~ 12/17 07:30 KST. RSS(12/16·12/17 수집분 병합)를 썼다. 본문이 없는 기사는 제목만으로 태깅하고 이유 끝에 (제목) 을 붙였다.",
+ "tags": {
+  "c8d4d150ca3e3e6f": {
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "ai": -20,
+    "semiconductor": -20
+   },
+   "theme_direction": {
+    "ai": "down",
+    "semiconductor": "down"
+   },
+   "sentiment": -15,
+   "impact": 45,
+   "novelty": 40,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "엔비디아마저 흔들리며 월가가 AI 투자 심리 회복 조건을 짚었다(제목)."
+  },
+  "9a1843c20fb11f40": {
+   "themes": [
+    "energy"
+   ],
+   "theme_sentiment": {
+    "energy": 20
+   },
+   "theme_direction": {
+    "energy": "up"
+   },
+   "sentiment": -5,
+   "impact": 40,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "트럼프의 LNG 언급에 철강주가 20% 급등했고 코스피는 4900선이었다(제목)."
+  },
+  "75d743bd12df2ab4": {
+   "themes": [
+    "semiconductor",
+    "shareholder_return"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 20,
+    "shareholder_return": 30
+   },
+   "theme_direction": {
+    "semiconductor": "up",
+    "shareholder_return": "up"
+   },
+   "sentiment": 15,
+   "impact": 40,
+   "novelty": 40,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "삼성전자 · SK하이닉스의 내년 주주환원이 400조 원에 이를 수 있다는 분석이다(제목)."
+  },
+  "9a7ee76e7a733290": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -15
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -25,
+   "impact": 55,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "오라클이 10% 올랐지만 반등이 꺾였고 나스닥과 다우가 올해 마이너스로 돌아섰다(제목)."
+  },
+  "5a7f3cebc5b21c61": {
+   "themes": [
+    "china",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "china": -5,
+    "semiconductor": -5
+   },
+   "theme_direction": {
+    "china": "down",
+    "semiconductor": "down"
+   },
+   "sentiment": -5,
+   "impact": 35,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "policy",
+   "reason": "트럼프 대통령이 시진핑 주석과 엔비디아 젠슨 황에 대해 이야기했다고 말했다(제목)."
+  },
+  "7c73879c85e39558": {
+   "themes": [
+    "rates"
+   ],
+   "theme_sentiment": {
+    "rates": -30
+   },
+   "theme_direction": {
+    "rates": "down"
+   },
+   "sentiment": -35,
+   "impact": 55,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "추가 긴축 우려에 코스피가 장 초반 2.6% 내렸고 코스닥도 1% 내렸다(제목)."
+  },
+  "43f7e2f07ff9cc22": {
+   "themes": [
+    "oil",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "oil": -25,
+    "ai": 10
+   },
+   "theme_direction": {
+    "oil": "down",
+    "ai": "up"
+   },
+   "sentiment": -15,
+   "impact": 45,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "오라클이 올랐지만 에너지주 부진에 미국 증시가 하락 마감했다(제목)."
+  },
+  "e665ddfda842ceff": {
+   "themes": [
+    "rates",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "rates": -30,
+    "semiconductor": -25
+   },
+   "theme_direction": {
+    "rates": "down",
+    "semiconductor": "down"
+   },
+   "sentiment": -35,
+   "impact": 50,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "금리 인상 우려에 코스피가 4800대로 밀리고 SK하이닉스가 3% 내렸다(제목)."
+  },
+  "901550f4745920a0": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -35
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": -35,
+   "impact": 50,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "밤사이 엔비디아가 밀리고 삼성전자도 17만 원대로 내려갔다(제목)."
+  },
+  "e24266ab4797159a": {
+   "themes": [
+    "oil",
+    "energy"
+   ],
+   "theme_sentiment": {
+    "oil": -35,
+    "energy": -20
+   },
+   "theme_direction": {
+    "oil": "down",
+    "energy": "down"
+   },
+   "sentiment": -5,
+   "impact": 45,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "국제유가가 4개월 만에 최저로 내려 정유주가 함께 약세였다(제목)."
+  },
+  "31fa94002ecef347": {
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -30,
+    "ai": -25
+   },
+   "theme_direction": {
+    "semiconductor": "down",
+    "ai": "down"
+   },
+   "sentiment": -30,
+   "impact": 50,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "엔비디아 주가가 시간외 거래에서 내렸다(제목)."
+  },
+  "bbaa3aba1a315719": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 20
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 15,
+   "impact": 45,
+   "novelty": 50,
+   "horizon": "long",
+   "event_type": "supply",
+   "reason": "TSMC 가 텍사스 브라조스 카운티에 226억 달러 규모 반도체 공장 부지를 정했다(제목)."
+  },
+  "df4e6de291732ddc": {
+   "themes": [
+    "china",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "china": -15,
+    "ai": -5
+   },
+   "theme_direction": {
+    "china": "down",
+    "ai": "down"
+   },
+   "sentiment": -10,
+   "impact": 40,
+   "novelty": 55,
+   "horizon": "medium",
+   "event_type": "regulation",
+   "reason": "인스퍼 연계 회사들이 바이트댄스에 40억 달러어치 서버를 보냈다는 단독 보도다(제목)."
+  },
+  "89f0c00eda91ec8c": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 15
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 10,
+   "impact": 35,
+   "novelty": 40,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "앤트로픽 CEO 다리오 아모데이가 타임 올해의 인물로 선정됐다(제목)."
+  },
+  "be9222c605e1d896": {
+   "themes": [
+    "china",
+    "semiconductor",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "china": -30,
+    "semiconductor": -30,
+    "ai": -20
+   },
+   "theme_direction": {
+    "china": "down",
+    "semiconductor": "down",
+    "ai": "down"
+   },
+   "sentiment": -30,
+   "impact": 60,
+   "novelty": 60,
+   "horizon": "medium",
+   "event_type": "regulation",
+   "reason": "엔비디아가 기준을 충족한 여러 AI 칩의 중국 출하를 멈췄다는 단독 보도다(제목)."
+  },
+  "1f3a390a653929e7": {
+   "themes": [
+    "ai",
+    "rates"
+   ],
+   "theme_sentiment": {
+    "ai": -25,
+    "rates": -25
+   },
+   "theme_direction": {
+    "ai": "down",
+    "rates": "down"
+   },
+   "sentiment": -30,
+   "impact": 50,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "AI 우려와 매파적 연준 기조에 아시아 증시가 내렸다(제목)."
+  },
+  "7c25fe9ed64c54ae": {
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 25,
+    "ai": 20
+   },
+   "theme_direction": {
+    "semiconductor": "up",
+    "ai": "up"
+   },
+   "sentiment": 20,
+   "impact": 55,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "AI 반도체로 저가 자금이 들어와 코스피가 5000선을 회복하며 마감했다(제목)."
+  },
+  "d760c799841e0421": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -20
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": -20,
+   "impact": 45,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "외국인이 삼성전자 · SK하이닉스를 내던지는 숨은 이유를 짚었다(제목)."
+  },
+  "7396d6cfdf0a01ca": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 25
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 20,
+   "impact": 55,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "삼성전자 · SK하이닉스 반등에 코스피가 5030선에서 마감했고 보안 · 로봇주는 급락했다(제목)."
+  },
+  "7dee9da9170587b2": {
+   "themes": [
+    "shareholder_return",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "shareholder_return": 30,
+    "semiconductor": 10
+   },
+   "theme_direction": {
+    "shareholder_return": "up",
+    "semiconductor": "up"
+   },
+   "sentiment": 15,
+   "impact": 40,
+   "novelty": 45,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "삼성전자 결산배당이 작년의 11배인 6270원이 될 수 있다는 분석에 연말 배당주가 들썩였다(제목)."
+  },
+  "eead0eb0364988cd": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -20
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -25,
+   "impact": 45,
+   "novelty": 35,
+   "horizon": "medium",
+   "event_type": "macro",
+   "reason": "AI 불안에 경기 침체 우려까지 더해져 이번 주가 고비라는 진단이다(제목)."
+  },
+  "35df6b3a51311951": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -30
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": -30,
+   "impact": 55,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "외국인이 8거래일 연속 코스피에서 10.5조 원을 순유출했고 삼성전자 · SK하이닉스에 집중됐으며, SK하이닉스 자사주 매입 예정 물량은 99% 소진됐다."
+  },
+  "ed8f75c44e7234d6": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -20
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -25,
+   "impact": 45,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "코스피가 아슬아슬하고 나스닥은 올해 상승분을 모두 반납했다(제목)."
+  },
+  "24e2fa240561596a": {
+   "themes": [
+    "china"
+   ],
+   "theme_sentiment": {
+    "china": -30
+   },
+   "theme_direction": {
+    "china": "down"
+   },
+   "sentiment": -25,
+   "impact": 55,
+   "novelty": 55,
+   "horizon": "medium",
+   "event_type": "policy",
+   "reason": "G20 정상회의 첫 세션에서 트럼프 대통령과 시진핑 주석이 관세를 두고 공개 충돌했다."
+  },
+  "7367a53548f01ed5": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 15
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 10,
+   "impact": 35,
+   "novelty": 40,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "브룩필드는 GPU 수요가 충분해 네이버 대규모 지급보증 우려는 과하다고 봤다."
+  },
+  "6435fd298c1306d3": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 15
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 10,
+   "impact": 40,
+   "novelty": 50,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "브룩필드 · 네이버 데이터센터의 국내 첫 GPU 파이낸싱 10.7조 원 약정이 눈앞이다."
+  },
+  "366ecb6006fa6ea6": {
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 40,
+    "ai": 25
+   },
+   "theme_direction": {
+    "semiconductor": "up",
+    "ai": "up"
+   },
+   "sentiment": 30,
+   "impact": 60,
+   "novelty": 55,
+   "horizon": "short",
+   "event_type": "earnings",
+   "reason": "애플과의 85억 달러 계약에 마이크론이 6% 급등했고 엔비디아도 반등했다(제목)."
+  },
+  "2f6f5f7d82b2201d": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -10
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -10,
+   "impact": 35,
+   "novelty": 40,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "월가가 AI 거품보다 사이버 공격을 내년 최대 위험으로 꼽았다(제목)."
+  },
+  "dd1693df6ca965a9": {
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 25,
+    "ai": 20
+   },
+   "theme_direction": {
+    "semiconductor": "up",
+    "ai": "up"
+   },
+   "sentiment": 20,
+   "impact": 55,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "AI 관련주로 저가 자금이 들어와 코스피가 상승 전환해 5000선을 지켰고 코스닥은 1%대 내렸다."
+  },
+  "83c21cbd5d3fd706": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -10
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": -10,
+   "impact": 40,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "외국인이 이틀간 삼성전자 · SK하이닉스를 2.5조 원 가까이 순유출하면서도 반도체 ETF 는 사들였다."
+  },
+  "c44196b7d2855b11": {
+   "themes": [
+    "shareholder_return",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "shareholder_return": 15,
+    "semiconductor": 5
+   },
+   "theme_direction": {
+    "shareholder_return": "up",
+    "semiconductor": "up"
+   },
+   "sentiment": 5,
+   "impact": 35,
+   "novelty": 40,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "SK하이닉스가 60조 원 자사주 매입을 마무리했고 올해 체결된 자사주 매입 대부분이 삼성전자 · SK하이닉스에 몰렸다."
+  },
+  "9983100d125dc205": {
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 40,
+    "ai": 30
+   },
+   "theme_direction": {
+    "semiconductor": "up",
+    "ai": "up"
+   },
+   "sentiment": 30,
+   "impact": 65,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "반도체주 랠리에 미국 3대 지수가 올랐고 나스닥이 1.48% 상승했다(제목)."
+  }
+ }
+}

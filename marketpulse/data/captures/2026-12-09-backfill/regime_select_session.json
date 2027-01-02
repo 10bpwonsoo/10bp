@@ -1,0 +1,14 @@
+{
+ "selected_regime": "NEUTRAL",
+ "regime_confidence": 38,
+ "selection_status": "NO_ELIGIBLE",
+ "primary_reason": "어느 regime 도 주요 Trigger 를 넘지 않았다. 전날 Policy-Driven 을 만든 미국채 금리 하락은 월요일에 멈췄고, 화요일 미국 기술주 반등에도 위험선호 factor 는 Risk-On 기준에 멀다.",
+ "alternative_candidates": [],
+ "us_equity_confirmation": "PARTIAL",
+ "korea_equity_confirmation": "CONFIRMED",
+ "global_equity_confirmation": "PARTIAL",
+ "persistence_assessment": "직전 Daily Snapshot 의 공식 regime 은 Policy Driven 이다. 확인 일수를 두지 않는 규칙이라, 오늘 자격 후보가 없어 NEUTRAL 을 고르면 공식 regime 은 Neutral / Mixed 로 돌아간다. FOMC 결정이 바로 다음이라 금리 방향에 따라 다시 바뀔 수 있다.",
+ "data_coverage": 81,
+ "selection_rationale": "자격 후보가 없다. 금리 factor 는 -0.08 로 Policy-Driven 기준 1.2 에 한참 못 미치는데, 미국채가 월요일에 거의 움직이지 않았기 때문이다. 가장 가까운 Inflation Shock 도 Inflation +0.59 로 기준 +1.0 에 못 미치고, Risk-On 은 RiskAppetite +0.34 로 기준 +0.8 과 거리가 있다. 주식은 한국이 코스피 · 코스닥 반등으로 확인되지만, 미국은 나스닥이 오른 반면 소형주와 반도체가 내려 부분 확인에 그친다. 신용 스프레드가 벌어지고 FOMC 를 앞둔 대기 성격이 강해 NEUTRAL 로 두고, 확신은 정량값보다 낮게 둔다.",
+ "commentary": "화요일 미국 주식은 마이크로소프트 등 소프트웨어가 반등을 이끌어 나스닥이 올랐지만 반도체와 소형주는 내렸다. 한국은 번스타인 보고서 충격으로 하락 출발했다가 코스피가 2% 오르며 마감했다. 금리 하락이 멈추고 다른 환경도 기준에 닿지 않아, FOMC 를 앞두고 오늘은 중립으로 본다."
+}

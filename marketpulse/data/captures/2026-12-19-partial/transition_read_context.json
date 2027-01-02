@@ -1,0 +1,375 @@
+{
+ "snapshot_date": "2026-12-19",
+ "market_date": "2026-12-18",
+ "cutoff": "2026-12-19T07:30:00+09:00",
+ "transition": {
+  "kind": "entry",
+  "from": "Risk-On",
+  "to": "Policy Driven",
+  "exit_streak": 0,
+  "exit_required": 1,
+  "entry_streak": 1,
+  "entry_required": 1,
+  "support_today": "NA",
+  "support_reasons": [
+   "그날 선택이 곧 공식 regime 이다 — 이탈 · 진입 확인 일수를 두지 않는다(2026-11-20 Daily Snapshot~)"
+  ]
+ },
+ "recent_daily_states": [
+  {
+   "date": "2026-12-14",
+   "candidate": "Neutral / Mixed",
+   "official": "Neutral / Mixed",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-15",
+   "candidate": "Neutral / Mixed",
+   "official": "Neutral / Mixed",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-16",
+   "candidate": "Inflation",
+   "official": "Inflation",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-17",
+   "candidate": "Risk-On",
+   "official": "Risk-On",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-18",
+   "candidate": "Policy Driven",
+   "official": "Policy Driven",
+   "support": "NA"
+  }
+ ],
+ "factors_prev_vs_today": {
+  "RiskAppetite": {
+   "prev": 1.72,
+   "today": 1.72
+  },
+  "Liquidity": {
+   "prev": 2.43,
+   "today": 2.43
+  },
+  "Rates": {
+   "prev": 1.59,
+   "today": 1.59
+  },
+  "Inflation": {
+   "prev": 1.63,
+   "today": 0.28
+  },
+  "Credit": {
+   "prev": -2.43,
+   "today": -2.43
+  }
+ },
+ "today_drivers": [
+  {
+   "label": "CREDIT STRESS",
+   "direction": "down",
+   "strength": -0.92,
+   "why": "신용여건 완화가 위험자산을 지지한다.",
+   "evidence": [
+    {
+     "label": "US HY OAS",
+     "z": -2.4,
+     "display": "-18.0bp"
+    },
+    {
+     "label": "VIX",
+     "z": -1.6,
+     "display": "-14.67% (5일)"
+    }
+   ]
+  },
+  {
+   "label": "LONG-END RATES",
+   "direction": "up",
+   "strength": 0.7,
+   "why": "기대인플레이션이 같이 올라 물가 리프라이싱 성격의 금리 상승이다.",
+   "evidence": [
+    {
+     "label": "US 10Y Yield",
+     "z": 1.6,
+     "display": "+9.0bp"
+    },
+    {
+     "label": "US 30Y Yield",
+     "z": 1.6,
+     "display": "+8.0bp"
+    },
+    {
+     "label": "US 10Y Real Yield (TIPS)",
+     "z": 1.0,
+     "display": "+5.0bp"
+    },
+    {
+     "label": "US 10Y Breakeven",
+     "z": 2.1,
+     "display": "+4.0bp"
+    }
+   ]
+  },
+  {
+   "label": "US DOLLAR",
+   "direction": "up",
+   "strength": 0.76,
+   "why": "달러 강세 — 글로벌 위험자산과 원화 자산에 역풍.",
+   "evidence": [
+    {
+     "label": "USD/KRW",
+     "z": 3.0,
+     "display": "+0.92% (5일)"
+    },
+    {
+     "label": "USD/JPY",
+     "z": 0.8,
+     "display": "(5일)"
+    }
+   ]
+  },
+  {
+   "label": "OIL",
+   "direction": "up",
+   "strength": 0.52,
+   "why": "유가 상승이 물가 기대와 에너지 주식으로 번진다.",
+   "evidence": [
+    {
+     "label": "브렌트 원유",
+     "z": 0.9,
+     "display": "(5일)"
+    },
+    {
+     "label": "WTI 원유",
+     "z": 1.2,
+     "display": "(5일)"
+    }
+   ]
+  },
+  {
+   "label": "FED PATH / FRONT END",
+   "direction": "up",
+   "strength": 0.34,
+   "why": "단기금리가 오르며 인하 기대가 밀린다.",
+   "evidence": [
+    {
+     "label": "US 2Y Yield",
+     "z": 1.6,
+     "display": "+10.0bp"
+    },
+    {
+     "label": "US 2s10s Curve",
+     "z": 0.5,
+     "display": "(5일)"
+    }
+   ]
+  }
+ ],
+ "key_variables": [
+  {
+   "label": "US HY OAS",
+   "z": -2.4,
+   "change": "-18.0bp"
+  },
+  {
+   "label": "EUR/USD",
+   "z": -2.1,
+   "change": "-0.82%"
+  },
+  {
+   "label": "US 10Y Breakeven",
+   "z": 2.1,
+   "change": "+4.0bp"
+  },
+  {
+   "label": "US 2Y Yield",
+   "z": 1.6,
+   "change": "+10.0bp"
+  }
+ ],
+ "cross_asset_z": [
+  {
+   "asset": "Equity",
+   "instrument": "S&P 500",
+   "z": null,
+   "arrow": "?"
+  },
+  {
+   "asset": "Rates",
+   "instrument": "US 10Y Yield",
+   "z": 1.6,
+   "arrow": "↑"
+  },
+  {
+   "asset": "Credit",
+   "instrument": "US HY OAS",
+   "z": -2.4,
+   "arrow": "↓↓"
+  },
+  {
+   "asset": "Volatility",
+   "instrument": "VIX",
+   "z": -1.6,
+   "arrow": "↓"
+  },
+  {
+   "asset": "USD",
+   "instrument": "달러 인덱스",
+   "z": null,
+   "arrow": "?"
+  },
+  {
+   "asset": "Oil",
+   "instrument": "브렌트 원유",
+   "z": 0.9,
+   "arrow": "↑"
+  },
+  {
+   "asset": "Gold",
+   "instrument": "금",
+   "z": null,
+   "arrow": "?"
+  }
+ ],
+ "equity_broad_risk_on_basis": {
+  "us": {
+   "status": null,
+   "score": null
+  },
+  "kr": {
+   "status": null,
+   "score": null
+  }
+ },
+ "selection_today": {
+  "selected": null,
+  "commentary": null,
+  "primary_reason": null
+ },
+ "events": [
+  {
+   "date": "2026-12-10",
+   "title": "CPI",
+   "result": "INLINE"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "FOMC",
+   "result": "HAWKISH HIKE"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "NFP",
+   "result": "MIXED"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "PCE",
+   "result": "HOT"
+  },
+  {
+   "date": "2026-12-09",
+   "bank": "FED",
+   "decision": "HIKE",
+   "tone": "HAWKISH"
+  },
+  {
+   "date": "2026-12-17",
+   "bank": "ECB",
+   "decision": "HIKE",
+   "tone": "HAWKISH"
+  },
+  {
+   "date": "2026-12-18",
+   "bank": "BOJ",
+   "decision": "HIKE",
+   "tone": "HAWKISH"
+  },
+  {
+   "date": "2026-11-26",
+   "bank": "BOK",
+   "decision": "HIKE",
+   "tone": "HAWKISH"
+  }
+ ],
+ "news": [
+  {
+   "title": "엔비디아 12% 대반등 ... 추세전환인가 일시적 반등인가",
+   "themes": [
+    "semiconductor",
+    "ai",
+    "rates",
+    "oil"
+   ],
+   "sentiment": 20,
+   "summary": "미 10년물이 장중 4.994% 까지 올랐고 유가가 80달러를 넘었는데도 나스닥이 4% 넘게 올랐고 엔비디아가 12% 반등했다."
+  },
+  {
+   "title": "마이크론 매출 역대 최대…\"내년 HBM 완판\"",
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "sentiment": 30,
+   "summary": "마이크론 매출이 역대 최대였고 내년 HBM 물량이 모두 팔렸다고 밝혔다(제목)."
+  },
+  {
+   "title": "마이크론 호실적도 '반도체 투심' 못 살렸다",
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "sentiment": -25,
+   "summary": "마이크론이 호실적에도 주가가 급락하며 18일 코스피에도 부담이 됐다."
+  },
+  {
+   "title": "11월 국내 주식 20조원 가까이…외국인, 3개월째 순매도",
+   "themes": [
+    "semiconductor"
+   ],
+   "sentiment": -25,
+   "summary": "외국인이 11월 국내 주식을 20조원 가까이 순유출해 3개월 연속 이어졌고 보유 비중이 33% 로 내려갔다."
+  },
+  {
+   "title": "Micron flags pressure on chip demand from export controls, China weakness",
+   "themes": [
+    "semiconductor",
+    "china"
+   ],
+   "sentiment": -25,
+   "summary": "마이크론이 수출 통제와 중국 약세가 칩 수요를 누른다고 밝혔다(제목)."
+  },
+  {
+   "title": "마이크론發 악재에…'롤러코스터' 탄 코스피 약보합 마감",
+   "themes": [
+    "semiconductor"
+   ],
+   "sentiment": -20,
+   "summary": "마이크론발 악재에 코스피가 등락을 거듭한 끝에 약보합으로 마감했다(제목)."
+  },
+  {
+   "title": "반도체 6.7조 던진 외국인…12월 '이 종목'은 쓸어담았다",
+   "themes": [
+    "semiconductor"
+   ],
+   "sentiment": -15,
+   "summary": "외국인이 반도체 6.7조원을 순유출시키고 12월 다른 업종을 담았다(제목)."
+  },
+  {
+   "title": "Nvidia’s H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
+   "themes": [
+    "semiconductor",
+    "china",
+    "ai"
+   ],
+   "sentiment": 10,
+   "summary": "베선트 장관이 H200 이 중국에 팔 수 있는 최상위 칩이지만 한도는 오를 것이라고 말했다(제목)."
+  }
+ ]
+}

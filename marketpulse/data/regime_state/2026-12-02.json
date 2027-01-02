@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-02",
+ "snapshot_date": "2026-12-03",
+ "logic_version": "same_day_v1",
+ "observation": {
+  "candidate": "policy",
+  "candidate_state": "POLICY_DRIVEN",
+  "raw_signal": "POLICY_DRIVEN",
+  "factors": {
+   "Growth": 0.482,
+   "Inflation": 0.659,
+   "Rates": 1.902,
+   "USD": -0.308,
+   "Liquidity": 0.926,
+   "RiskAppetite": 0.098,
+   "Credit": -1.314,
+   "Volatility": -0.482,
+   "China": -0.039
+  },
+  "equity_broad": {
+   "us": 0.181,
+   "kr": 0.153
+  }
+ },
+ "state": {
+  "logic_version": "same_day_v1",
+  "snapshot_date": "2026-12-03",
+  "date": "2026-12-02",
+  "official": "policy",
+  "previous_official": "risk_on",
+  "candidate": "policy",
+  "candidate_state": "POLICY_DRIVEN",
+  "raw_signal": "POLICY_DRIVEN",
+  "support": "NA",
+  "support_reasons": [
+   "그날 선택이 곧 공식 regime 이다 — 이탈 · 진입 확인 일수를 두지 않는다(2026-11-20 Daily Snapshot~)"
+  ],
+  "equity": null,
+  "exit_streak": 0,
+  "exit_required": 1,
+  "exit_confirmed": false,
+  "exited_regime": "risk_on",
+  "entry_regime": "policy",
+  "entry_streak": 1,
+  "entry_required": 1,
+  "entry_confirmed": true,
+  "changed": true,
+  "change_kind": "entry",
+  "counted": true
+ },
+ "transition_comment": {
+  "text": "화요일 미국 10년물 금리가 13bp 올라 5% 를 다시 넘으면서 금리 factor 가 0.17 에서 1.90 으로 뛰어 Policy-Driven Trigger 를 넘었습니다. 같은 사이 위험선호 factor 는 0.85 에서 0.10 으로 내려와 Risk-On 은 자격을 잃었습니다. 보조 증거는 약하지만 정책 주도 환경이 유일한 자격 후보가 되어, 공식 레짐은 Risk-On 에서 Policy Driven 으로 바뀌었습니다.",
+  "source": "session",
+  "generated_at": "2026-12-03T10:49:22.820193+00:00",
+  "reason": "API 호출 실패(LLM 사용 불가) — 같은 컨텍스트·프롬프트·검증으로 세션 생성"
+ },
+ "written_at": "2026-12-03T10:49:22.820245+00:00"
+}

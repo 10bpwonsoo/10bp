@@ -1,0 +1,184 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Market Pulse AI 대시보드</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/app.css">
+<style>
+/* 배포본 전용 — 어떤 화면을 보고 있는지 · 데이터 불러오기 상태 */
+#export-switch {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  padding: 9px 16px; background: var(--surface-2);
+  border-bottom: 1px solid var(--rule);
+  font-family: var(--font-mono); font-size: 11px;
+}
+#export-switch .xs-label {
+  color: var(--faint); letter-spacing: .12em; text-transform: uppercase; margin-right: 4px;
+}
+#export-switch button {
+  font-family: var(--font-mono); font-size: 11px; padding: 3px 10px;
+  border: 1px solid var(--rule); background: transparent; color: var(--muted);
+  border-radius: var(--radius); cursor: pointer;
+}
+#export-switch button:hover { color: var(--ink); }
+#export-switch .xs-load { color: var(--muted); }
+#export-switch .xs-load.err { color: var(--down, #c0392b); }
+#export-switch .xs-note { color: var(--faint); margin-left: auto; max-width: 56ch; }
+@media (max-width: 760px) { #export-switch .xs-note { margin-left: 0; } }
+</style>
+<script>
+(function () {
+  // 데이터는 이 HTML 에 없다 — data/latest.json(최신 확정 저장본 가리킴) · data/manifest.json(연도별 색인)을 받고,
+  // 날짜별 저장본은 고른 날짜 하나만 받는다(받은 것은 기억한다). 받은 내용은 sha256 으로 확인하고 글자 그대로 돌려준다.
+  var BUILD_ID = "@@BUILD_ID@@";
+  window.__MP_STATIC__ = { collected: @@NOTE_JSON@@, build: BUILD_ID };
+  var realFetch = window.fetch.bind(window);
+  var H = { "Content-Type": "application/json" };
+  function res(body, status) { return new Response(typeof body === "string" ? body : JSON.stringify(body), { status: status || 200, headers: H }); }
+  function fail(status, detail) { return res({ detail: detail }, status); }
+
+  // 같은 주소는 한 번만 받는다. 실패하면 기억을 지워 다음 요청(폴링 · 다시 시도)이 새로 받는다.
+  var memo = {};
+  function once(key, make) {
+    if (!memo[key]) memo[key] = make().catch(function (e) { delete memo[key]; throw e; });
+    return memo[key];
+  }
+  function getJSON(path) {
+    // latest · manifest · 색인은 날마다 바뀐다 — 캐시를 쓰더라도 서버에 확인한다
+    return once("j:" + path, function () {
+      return realFetch(path, { cache: "no-cache" }).then(function (r) {
+        if (!r.ok) throw new Error(path + " — HTTP " + r.status);
+        return r.json();
+      });
+    });
+  }
+  function hex(buf) {
+    var a = new Uint8Array(buf), s = "";
+    for (var i = 0; i < a.length; i++) s += (a[i] < 16 ? "0" : "") + a[i].toString(16);
+    return s;
+  }
+  // 날짜별 저장본 하나 — {format, z: gzip+base64} → JSON 글자. 한 번 올린 파일은 바뀌지 않으니 기본 캐시를 쓴다.
+  function snapshotText(row) {
+    return once("s:" + row.date + "@" + row.data_version, function () {
+      if (typeof DecompressionStream === "undefined") throw new Error("이 브라우저는 압축 해제(DecompressionStream)를 지원하지 않습니다 — 최신 Safari/Chrome 에서 열어 주세요");
+      return realFetch(row.url).then(function (r) {
+        if (!r.ok) throw new Error(row.date + " 저장본 — HTTP " + r.status);
+        return r.json();
+      }).then(function (p) {
+        if (p.format !== "mp-snapshot/1" || p.date !== row.date) throw new Error(row.date + " 저장본 형식이 맞지 않습니다");
+        var bin = atob(p.z), u8 = new Uint8Array(bin.length);
+        for (var i = 0; i < bin.length; i++) u8[i] = bin.charCodeAt(i);
+        return new Response(new Blob([u8]).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();
+      }).then(function (buf) {
+        var check = (window.crypto && crypto.subtle) ? crypto.subtle.digest("SHA-256", buf).then(hex) : Promise.resolve(row.sha256);
+        return check.then(function (h) {
+          if (h !== row.sha256) throw new Error(row.date + " 저장본 내용 확인(sha256) 실패 — 다시 시도해 주세요");
+          return new TextDecoder().decode(buf);
+        });
+      });
+    });
+  }
+  function snapshotDoc(row) { return once("d:" + row.date + "@" + row.data_version, function () { return snapshotText(row).then(JSON.parse); }); }
+
+  // 저장일 목록 — manifest 의 연도별 색인을 모두 합쳐 최신순
+  function indexRows() {
+    return once("rows", function () {
+      return getJSON("data/manifest.json").then(function (m) {
+        return Promise.all(m.years.map(function (y) { return getJSON(y.path); })).then(function (ys) {
+          var all = [];
+          ys.forEach(function (y) { all = all.concat(y.rows); });
+          return all.sort(function (a, b) { return a.date < b.date ? 1 : -1; });
+        });
+      });
+    });
+  }
+  function rowOf(date) {
+    return indexRows().then(function (rows) { return rows.filter(function (r) { return r.date === date; })[0] || null; });
+  }
+  // LIVE = 최신 '확정' 저장본(latest.json 이 가리키는 것). 다른 데이터와 섞지 않는다.
+  function live() {
+    return getJSON("data/latest.json").then(function (l) { return snapshotDoc(l).then(function (doc) { return { latest: l, doc: doc }; }); });
+  }
+
+  // 불러오기 상태 줄
+  function setLoad(text, err) {
+    var el = document.getElementById("xs-load"), b = document.getElementById("xs-retry");
+    if (!el) return;
+    el.textContent = text; el.className = "xs-load" + (err ? " err" : "");
+    if (b) b.hidden = !err;
+  }
+  live().then(function (x) { setLoad("데이터 " + x.latest.date + " · v" + x.latest.data_version); },
+              function (e) { setLoad("데이터를 불러오지 못했습니다 — " + (e && e.message || e), true); });
+
+  var EMPTY_HIST = { days_requested: 0, points: [], segments: [], changes: 0, days_by_label: {}, current_streak: 0, previous_label: null, confidence_first_half: null, confidence_second_half: null, temperature_first_half: null, temperature_second_half: null, summary: "", note: "" };
+
+  function answer(url) {
+    if (url.indexOf("/api/v1/archive/") >= 0) {
+      var rest = decodeURIComponent(url.split("/api/v1/archive/")[1].split("?")[0]);
+      if (rest === "index") return indexRows().then(function (rows) { return res(rows); });
+      if (rest === "dates") return indexRows().then(function (rows) { return res(rows.map(function (r) { return r.date; })); });
+      if (rest === "latest") return getJSON("data/latest.json").then(snapshotText).then(function (t) { return res(t); });
+      return rowOf(rest).then(function (row) {
+        if (row) return snapshotText(row).then(function (t) { return res(t); });
+        return indexRows().then(function (rows) {
+          var ds = rows.map(function (r) { return r.date; }).sort();
+          var before = ds.filter(function (d) { return d < rest; }).slice(-1), after = ds.filter(function (d) { return d > rest; }).slice(0, 1);
+          return fail(404, { message: rest + " 저장 화면이 없습니다", date: rest, nearest: { before: before, after: after } });
+        });
+      });
+    }
+    return live().then(function (x) {
+      var d = x.doc, snap = d.snapshot;
+      if (url.indexOf("/info") >= 0) return res({ status: "ok", version: "0.1.0", mode: snap.mode, scenario: snap.scenario, llm_enabled: false, zscore_window: 60 });
+      if (url.indexOf("/scenarios") >= 0) return res([]);
+      if (url.indexOf("/scenario-check") >= 0) return res(d.scenario_checks || []);
+      if (url.indexOf("/oil-regime") >= 0) return res(d.oil_regime || {});
+      if (url.indexOf("/rates-regime") >= 0) return res(d.rates_regime || {});
+      if (url.indexOf("/ai-regime") >= 0) return res(d.ai_regime || {});
+      if (url.indexOf("/semiconductor-cycle") >= 0) return d.semiconductor_cycle ? res(d.semiconductor_cycle) : fail(404, "반도체 사이클 저장본 없음");
+      if (url.indexOf("/market-overview") >= 0) return d.market_overview ? res(d.market_overview) : fail(404, "MARKET OVERVIEW 저장본 없음");
+      if (url.indexOf("/cockpit") >= 0) return res(d.cockpit || {});
+      if (url.indexOf("/api/v1/history/") >= 0) {
+        var tab = url.split("/api/v1/history/")[1].split("?")[0], dh = (d.daily_history || {})[tab];
+        return dh ? res(dh) : fail(404, "no stored history for " + tab);
+      }
+      if (url.indexOf("/analyst-views") >= 0) return res(d.analyst_views || { views: [], requested: [], pending: [], missing: [], provider: "unavailable", note: "" });
+      if (url.indexOf("/market-state/history") >= 0) return res(d.market_state_history || Object.assign({ as_of: snap.as_of }, EMPTY_HIST));
+      if (url.indexOf("/news") >= 0) return res(d.news || []);
+      if (url.indexOf("/investment") >= 0) {
+        var inv = d.investment, m = url.match(/\/investment\/stocks\/([A-Z0-9_]+)/);
+        if (m) { var st = inv && inv.stocks && inv.stocks[m[1]]; return st ? res(st) : fail(404, "unknown stock"); }
+        if (url.indexOf("/investment/alternative") >= 0) {
+          var g = (url.split("group=")[1] || "").split("&")[0];
+          return res((inv ? inv.alternative : []).filter(function (p) { return !g || p.group === g; }));
+        }
+        return res(inv || {});
+      }
+      if (url.indexOf("/snapshot") >= 0) return res(snap);
+      return res({});
+    });
+  }
+  window.fetch = function (input, init) {
+    var url = typeof input === "string" ? input : (input && input.url) || "";
+    if (url.indexOf("/api/v1/") < 0) return realFetch(input, init);
+    return answer(url).catch(function (e) { return fail(503, "데이터를 불러오지 못했습니다 — " + (e && e.message || e)); });
+  };
+
+  function mountSwitcher() {
+    if (document.getElementById("export-switch")) return;
+    var bar = document.createElement("div");
+    bar.id = "export-switch";
+    bar.innerHTML =
+      '<span class="xs-label">실데이터 · DELAYED</span>' +
+      '<span class="xs-load" id="xs-load" role="status">데이터 불러오는 중…</span>' +
+      '<button type="button" id="xs-retry" hidden>다시 시도</button>' +
+      '<span class="xs-note">@@NOTE_HTML@@</span>';
+    document.body.insertBefore(bar, document.body.firstChild);
+    document.getElementById("xs-retry").addEventListener("click", function () { location.reload(); });
+    live().then(function (x) { setLoad("데이터 " + x.latest.date + " · v" + x.latest.data_version); }, function (e) { setLoad("데이터를 불러오지 못했습니다 — " + (e && e.message || e), true); });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mountSwitcher);
+  else mountSwitcher();
+})();
+</script>
+<div id="root"></div>
+<script type="module" src="assets/app.js"></script>

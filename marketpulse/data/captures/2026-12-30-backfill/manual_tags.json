@@ -1,0 +1,1184 @@
+{
+ "note": "수기 태깅(extractor=manual) — 이 세션의 Claude 가 cutoff(12/30 07:30 KST) 이전 발행 기사만 태깅했다. API 호출 아님. 창: 12/29 07:30 ~ 12/30 07:30 KST. RSS(12/29 · 12/30 수집분 병합)를 썼다. 시장과 관련 있는 기사만 골라 태깅했고, 본문이 없는 기사는 제목만으로 태깅해 이유 끝에 (제목) 을 붙였다.",
+ "tags": {
+  "df45ed2c730a886b": {
+   "themes": [
+    "geopolitical_risk",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "geopolitical_risk": 15,
+    "semiconductor": -10
+   },
+   "theme_direction": {
+    "geopolitical_risk": "up",
+    "semiconductor": "down"
+   },
+   "sentiment": -10,
+   "impact": 25,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "비트코인이 쿠바 공습 · 칩 수출법에 밀려 내리며 암호화폐 관련주가 약했다(제목)."
+  },
+  "5c61aaae28e95960": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 15
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 10,
+   "impact": 35,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "미국 반도체주가 장중 낙폭을 되돌려 오름세로 마쳤다(제목)."
+  },
+  "a66f15bb34747bab": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": -15,
+   "impact": 30,
+   "novelty": 30,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "증권사들이 내년 코스피 목표 수준을 9000 에서 7000대로 낮췄다(제목)."
+  },
+  "d07ca3d47f6323b3": {
+   "themes": [
+    "shareholder_return"
+   ],
+   "theme_sentiment": {
+    "shareholder_return": 5
+   },
+   "theme_direction": {
+    "shareholder_return": "up"
+   },
+   "sentiment": 5,
+   "impact": 25,
+   "novelty": 25,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "배당락에도 개인 순유출 압력이 줄어 코스피 반등을 점친 분석이다(제목)."
+  },
+  "10ce1ede1355054b": {
+   "themes": [
+    "geopolitical_risk",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "geopolitical_risk": 20,
+    "ai": -10
+   },
+   "theme_direction": {
+    "geopolitical_risk": "up",
+    "ai": "down"
+   },
+   "sentiment": -15,
+   "impact": 35,
+   "novelty": 25,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "기술주 약세와 미국의 쿠바 공습으로 뉴욕증시가 내렸다(제목)."
+  },
+  "c760968fc26e20a8": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -10
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": -5,
+   "impact": 20,
+   "novelty": 30,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "SK스퀘어 적정가 제시치가 228만원에서 130만원으로 내려갔다(제목)."
+  },
+  "c25c0f8eb1c59dad": {
+   "themes": [
+    "credit"
+   ],
+   "theme_sentiment": {
+    "credit": -5
+   },
+   "theme_direction": {
+    "credit": "down"
+   },
+   "sentiment": -5,
+   "impact": 15,
+   "novelty": 25,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "11월 기업 직접금융 조달이 32조원으로 전월보다 4% 줄었다(제목)."
+  },
+  "fe31d3a0a79e4468": {
+   "themes": [
+    "geopolitical_risk",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "geopolitical_risk": 10,
+    "semiconductor": -15
+   },
+   "theme_direction": {
+    "geopolitical_risk": "up",
+    "semiconductor": "down"
+   },
+   "sentiment": -5,
+   "impact": 35,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "쿠바 충격은 장 후반 회복됐지만 메모리주만 소외됐다(제목)."
+  },
+  "6fede72793ef1ae4": {
+   "themes": [
+    "geopolitical_risk",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "geopolitical_risk": -10,
+    "semiconductor": 10
+   },
+   "theme_direction": {
+    "geopolitical_risk": "down",
+    "semiconductor": "up"
+   },
+   "sentiment": 15,
+   "impact": 40,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "미국 반도체법 · 쿠바 공습에도 코스피가 1%대 올라 출발했다(제목)."
+  },
+  "480014402044ae42": {
+   "themes": [
+    "geopolitical_risk"
+   ],
+   "theme_sentiment": {
+    "geopolitical_risk": 15
+   },
+   "theme_direction": {
+    "geopolitical_risk": "up"
+   },
+   "sentiment": -5,
+   "impact": 20,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "other",
+   "reason": "아메리칸항공이 미국 공습 뒤 새해까지 쿠바 노선을 멈췄다(제목)."
+  },
+  "648ae25f67c0c546": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 10
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 5,
+   "impact": 15,
+   "novelty": 30,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "뉴로메카가 CES 2027 에서 휴머노이드를 공개한다(제목)."
+  },
+  "b29c71637e0892a5": {
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "ai": -15,
+    "semiconductor": -10
+   },
+   "theme_direction": {
+    "ai": "down",
+    "semiconductor": "down"
+   },
+   "sentiment": -10,
+   "impact": 30,
+   "novelty": 35,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "엔비디아 중심 AI 금융의 부채 구조에 한국 반도체가 엮여 있다는 분석이다(제목)."
+  },
+  "ce37a6bf66f76578": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": -15,
+   "impact": 30,
+   "novelty": 30,
+   "horizon": "medium",
+   "event_type": "flow",
+   "reason": "반년 만에 한국 증시에 경고등이 켜졌다는 분석이다(제목)."
+  },
+  "1baa9a79a36954f2": {
+   "themes": [
+    "geopolitical_risk",
+    "china"
+   ],
+   "theme_sentiment": {
+    "geopolitical_risk": -10,
+    "china": -5
+   },
+   "theme_direction": {
+    "geopolitical_risk": "down",
+    "china": "down"
+   },
+   "sentiment": 5,
+   "impact": 30,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "other",
+   "reason": "증권가는 쿠바 공습의 실질이 중국 견제라 증시 충격이 제한적이라고 봤다(제목)."
+  },
+  "a6385a0df6984296": {
+   "themes": [
+    "energy"
+   ],
+   "theme_sentiment": {
+    "energy": 20
+   },
+   "theme_direction": {
+    "energy": "up"
+   },
+   "sentiment": 15,
+   "impact": 30,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "태양광주 급등으로 코스닥이 2% 넘게 올랐다(제목)."
+  },
+  "32c8248dd63a3368": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": -15,
+   "impact": 30,
+   "novelty": 30,
+   "horizon": "medium",
+   "event_type": "flow",
+   "reason": "외국인이 올해 한국 주식을 230조원 넘게 순유출했다(제목)."
+  },
+  "e33af79f009a221d": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -20
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -10,
+   "impact": 30,
+   "novelty": 30,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "마이클 버리가 AI 거품은 이미 터졌다고 말했다(제목)."
+  },
+  "1a3fee40208477c8": {
+   "themes": [
+    "energy"
+   ],
+   "theme_sentiment": {
+    "energy": 20
+   },
+   "theme_direction": {
+    "energy": "up"
+   },
+   "sentiment": 10,
+   "impact": 25,
+   "novelty": 35,
+   "horizon": "medium",
+   "event_type": "policy",
+   "reason": "정부의 재생에너지 전력망 확대 추진에 태양광주가 급등했다(제목)."
+  },
+  "1cf5eb977bd822fb": {
+   "themes": [
+    "credit"
+   ],
+   "theme_sentiment": {
+    "credit": -10
+   },
+   "theme_direction": {
+    "credit": "down"
+   },
+   "sentiment": -5,
+   "impact": 20,
+   "novelty": 25,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "올해 회사채 발행이 33% 줄어 기업 자금조달이 위축됐다(제목)."
+  },
+  "c16aa0635a722e77": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 5
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 15,
+   "impact": 40,
+   "novelty": 25,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "개인 순유입에 코스피가 5200 을 회복했고 코스닥도 3%대 올랐다(제목)."
+  },
+  "c66698da23087711": {
+   "themes": [
+    "geopolitical_risk"
+   ],
+   "theme_sentiment": {
+    "geopolitical_risk": -10
+   },
+   "theme_direction": {
+    "geopolitical_risk": "down"
+   },
+   "sentiment": 10,
+   "impact": 30,
+   "novelty": 25,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "쿠바 공습에도 코스피가 올랐다 — 이란 전쟁과 다르다는 해석이다(제목)."
+  },
+  "56567a40566a1431": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -10
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": -5,
+   "impact": 20,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "반도체 ETF 를 정리한 개인 자금 5.5조원이 파킹형 상품으로 갔다(제목)."
+  },
+  "d5922bcb6fc5f11c": {
+   "themes": [
+    "semiconductor",
+    "energy",
+    "shareholder_return"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 10,
+    "energy": 15,
+    "shareholder_return": -5
+   },
+   "theme_direction": {
+    "semiconductor": "up",
+    "energy": "up",
+    "shareholder_return": "down"
+   },
+   "sentiment": 15,
+   "impact": 40,
+   "novelty": 25,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "배당락에도 코스피가 1.9% 반등했다(제목)."
+  },
+  "2ca7612fb54b297b": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 5,
+   "impact": 25,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "policy",
+   "reason": "양도소득세 회피 매물이 끝나 코스피 상승 동력이 됐다는 분석이다(제목)."
+  },
+  "9a29a7cd7bac78b2": {
+   "themes": [
+    "ai",
+    "rates"
+   ],
+   "theme_sentiment": {
+    "ai": 5,
+    "rates": 5
+   },
+   "theme_direction": {
+    "ai": "up",
+    "rates": "up"
+   },
+   "sentiment": 0,
+   "impact": 20,
+   "novelty": 25,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "내년 AI 산업 성장은 이어지되 불확실성이 커 채권형 펀드 매력이 늘었다는 분석이다(제목)."
+  },
+  "78a359365d3f31eb": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -15
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -10,
+   "impact": 30,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "other",
+   "reason": "오픈AI 매출 논란이 다시 불거졌지만 코어위브는 선방했다(제목)."
+  },
+  "f1c6b212df120a74": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 10
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 5,
+   "impact": 15,
+   "novelty": 30,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "SFA반도체가 834억원 규모 시설 증설에 나선다(제목)."
+  },
+  "46a262b6715d39e4": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 10
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 5,
+   "impact": 15,
+   "novelty": 30,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "피에스케이가 577억원 규모 반도체 장비 공급 계약을 맺었다(제목)."
+  },
+  "3140bd29a91f7d09": {
+   "themes": [
+    "defense",
+    "geopolitical_risk"
+   ],
+   "theme_sentiment": {
+    "defense": 15,
+    "geopolitical_risk": 10
+   },
+   "theme_direction": {
+    "defense": "up",
+    "geopolitical_risk": "up"
+   },
+   "sentiment": 5,
+   "impact": 20,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "미국의 쿠바 폭격이 K방산주에 호재인지 짚은 보고서 정리다(제목)."
+  },
+  "3e74228656dc78d9": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": -5,
+   "impact": 20,
+   "novelty": 25,
+   "horizon": "long",
+   "event_type": "flow",
+   "reason": "올해 외국인과 개인의 손익 격차가 77조원으로 추정됐다(제목)."
+  },
+  "829a76271549a8a3": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 15
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 10,
+   "impact": 30,
+   "novelty": 25,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "배당락에도 삼성전자 · SK하이닉스가 반등해 코스피가 장중 5200 을 회복했다(제목)."
+  },
+  "999090faa449ba85": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": -5,
+   "impact": 15,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "other",
+   "reason": "토스증권에서 997명 개인정보가 유출됐다(제목)."
+  },
+  "ec538dd5cb6d028d": {
+   "themes": [
+    "china",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "china": -10,
+    "semiconductor": -10
+   },
+   "theme_direction": {
+    "china": "down",
+    "semiconductor": "down"
+   },
+   "sentiment": -5,
+   "impact": 30,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "미국 반도체 수출통제에 중국이 희토류로 맞설 수 있다는 예상에 관련주가 올랐다(제목)."
+  },
+  "c1c1a82cf65069a9": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 15
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 10,
+   "impact": 30,
+   "novelty": 30,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "교보증권이 삼성전자 4분기 영업이익 125조원을 예상하며 적정가 제시치 50만원을 유지했다(제목)."
+  },
+  "62195e7ccaa51519": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 5
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 0,
+   "impact": 15,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "아이온큐가 S&P 미드캡400 편입 확정에도 개장 전 5% 내렸다(제목)."
+  },
+  "ce6757edb03c7cb0": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 5
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 0,
+   "impact": 25,
+   "novelty": 30,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "2027년에는 AI 인프라보다 활용 기업에 주목하라는 분석이다(제목)."
+  },
+  "4baa1bdd275cae6a": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -10
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": -5,
+   "impact": 20,
+   "novelty": 25,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "개인 ETF 자금이 반도체에서 다른 곳으로 방향을 틀었다(제목)."
+  },
+  "3dbc0bd00605cfb1": {
+   "themes": [
+    "oil",
+    "geopolitical_risk"
+   ],
+   "theme_sentiment": {
+    "oil": -10,
+    "geopolitical_risk": 5
+   },
+   "theme_direction": {
+    "oil": "down",
+    "geopolitical_risk": "up"
+   },
+   "sentiment": -5,
+   "impact": 20,
+   "novelty": 30,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "TD코웬이 중동 분쟁 · 정제마진 축소로 엑슨모빌 적정가 제시치를 낮췄다(제목)."
+  },
+  "0b72e80dccda8ac0": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 5
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 0,
+   "impact": 20,
+   "novelty": 25,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "티로프라이스는 기술주 조정이 순환적이라고 봤다(제목)."
+  },
+  "1fa77bd48f2f76f1": {
+   "themes": [
+    "geopolitical_risk"
+   ],
+   "theme_sentiment": {
+    "geopolitical_risk": -5
+   },
+   "theme_direction": {
+    "geopolitical_risk": "down"
+   },
+   "sentiment": 0,
+   "impact": 25,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "other",
+   "reason": "트럼프의 쿠바 조치가 이란 때와 다르다는 증권가 분석이다(제목)."
+  },
+  "684e9ebca4c19a1d": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 15
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 10,
+   "impact": 25,
+   "novelty": 30,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "월가가 AI 수익화 본격화를 근거로 2027년 최선호주로 아마존 · 메타를 꼽았다(제목)."
+  },
+  "2092a596d7a90ab0": {
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "ai": -5,
+    "semiconductor": -5
+   },
+   "theme_direction": {
+    "ai": "down",
+    "semiconductor": "down"
+   },
+   "sentiment": -5,
+   "impact": 30,
+   "novelty": 30,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "엔비디아는 40% 빠지고 앤스로픽은 86% 뛰어 2027년 갈림길은 밸류에이션이라는 정리다(제목)."
+  },
+  "f580c4fd7b06648c": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": -5,
+   "impact": 15,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "other",
+   "reason": "BTIG 가 암호화폐 약세 · 보안 우려로 코인베이스 적정가 제시치를 낮췄다(제목)."
+  },
+  "5a0df3e9b057e4f2": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 15
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 10,
+   "impact": 30,
+   "novelty": 30,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "블랙스톤은 내년 빅테크 AI 투자가 1조달러를 넘을 것으로 봤다(제목)."
+  },
+  "2a8e011edf8fc2d1": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -10
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -10,
+   "impact": 25,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "other",
+   "reason": "MS 보안 허점으로 해킹이 320배 늘어 클라우드 · 챗GPT 계정까지 털렸다(제목)."
+  },
+  "7837d3f82d1cc883": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 5
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 0,
+   "impact": 15,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "other",
+   "reason": "앤스로픽이 개인정보 논란 데이터를 삭제했다는 보도다(제목)."
+  },
+  "35c93ae5162adbdb": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -15
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -10,
+   "impact": 30,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "구글 제미나이 AI 모델 코드 탈취 소식에 알파벳이 내렸다(제목)."
+  },
+  "b461c353392c3f28": {
+   "themes": [
+    "geopolitical_risk"
+   ],
+   "theme_sentiment": {
+    "geopolitical_risk": 15
+   },
+   "theme_direction": {
+    "geopolitical_risk": "up"
+   },
+   "sentiment": -5,
+   "impact": 20,
+   "novelty": 25,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "미국의 쿠바 공격에 운항 차질로 항공주가 이틀째 약했다(제목)."
+  },
+  "5b454681bf657ef7": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 5
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 0,
+   "impact": 25,
+   "novelty": 35,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "TSMC 가 내년 첨단 공정 웨이퍼 가격을 올리지만 주가는 약했다(제목)."
+  },
+  "a6234acb273c42a9": {
+   "themes": [
+    "ai",
+    "rates"
+   ],
+   "theme_sentiment": {
+    "ai": 5,
+    "rates": -10
+   },
+   "theme_direction": {
+    "ai": "up",
+    "rates": "down"
+   },
+   "sentiment": -5,
+   "impact": 30,
+   "novelty": 30,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "내년 빅테크 AI 투자가 1조달러에 이르지만 자본 병목과 고금리 우려가 있다는 분석이다(제목)."
+  },
+  "66219ca82443db44": {
+   "themes": [
+    "semiconductor",
+    "shareholder_return"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 10,
+    "shareholder_return": -5
+   },
+   "theme_direction": {
+    "semiconductor": "up",
+    "shareholder_return": "down"
+   },
+   "sentiment": 5,
+   "impact": 25,
+   "novelty": 25,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "배당락 부담에도 삼성전자 · 키움증권이 선방했다(제목)."
+  },
+  "d3d11f12ab419542": {
+   "themes": [
+    "china"
+   ],
+   "theme_sentiment": {
+    "china": 10
+   },
+   "theme_direction": {
+    "china": "up"
+   },
+   "sentiment": 5,
+   "impact": 15,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "중국 한한령 완화 기대 · 조각투자로 K팝 ETF 가 올랐다(제목)."
+  },
+  "2449149cd9eec5a8": {
+   "themes": [
+    "defense",
+    "geopolitical_risk"
+   ],
+   "theme_sentiment": {
+    "defense": 15,
+    "geopolitical_risk": 10
+   },
+   "theme_direction": {
+    "defense": "up",
+    "geopolitical_risk": "up"
+   },
+   "sentiment": 5,
+   "impact": 15,
+   "novelty": 25,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "미국 쿠바 공습에 드론주가 들썩였다(제목)."
+  },
+  "957431c6084420a7": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -20
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": -15,
+   "impact": 35,
+   "novelty": 40,
+   "horizon": "medium",
+   "event_type": "flow",
+   "reason": "샌디스크가 내년 1분기 낸드 가격 하락 예상에 2% 내렸다(제목)."
+  },
+  "7f2614e2874a2b65": {
+   "themes": [
+    "rates"
+   ],
+   "theme_sentiment": {
+    "rates": -5
+   },
+   "theme_direction": {
+    "rates": "down"
+   },
+   "sentiment": -5,
+   "impact": 20,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "미국 주택가격 상승세 둔화에 주택건설주가 동반 약세였다(제목)."
+  },
+  "71ec138dff6f8bc1": {
+   "themes": [
+    "semiconductor",
+    "china"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -10,
+    "china": 10
+   },
+   "theme_direction": {
+    "semiconductor": "down",
+    "china": "up"
+   },
+   "sentiment": 0,
+   "impact": 30,
+   "novelty": 35,
+   "horizon": "medium",
+   "event_type": "flow",
+   "reason": "중국 CXMT 규제 해제로 애플 공급망 다변화 기대가 나왔다(제목)."
+  },
+  "a371a99d9a09732d": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 10
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 5,
+   "impact": 20,
+   "novelty": 25,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "에버코어 ISI 는 2027년 기술주가 시장 수익률을 웃돌 것으로 봤다(제목)."
+  },
+  "de7d0d84c0f5ab34": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -15
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -10,
+   "impact": 30,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "구글 AI 모델 코드 탈취 보도에 알파벳이 1%대 내리며 보안 우려가 커졌다(제목)."
+  },
+  "88b1d47b1016e46b": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 0,
+   "impact": 15,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "policy",
+   "reason": "미국 법원이 무기한 주식선물을 막아 CME그룹 · CBOE 가 올랐다(제목)."
+  },
+  "87fbf5b434fc8f21": {
+   "themes": [
+    "rates"
+   ],
+   "theme_sentiment": {
+    "rates": -25
+   },
+   "theme_direction": {
+    "rates": "down"
+   },
+   "sentiment": -20,
+   "impact": 45,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "S&P500 에 데드크로스가 생기고 미국 국채 10년물이 연 5.06% 로 올랐다(제목)."
+  },
+  "69ed7852b7e929af": {
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "ai": -10,
+    "semiconductor": -15
+   },
+   "theme_direction": {
+    "ai": "down",
+    "semiconductor": "down"
+   },
+   "sentiment": -15,
+   "impact": 35,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "고객사들이 구글 · AMD 칩을 검토하며 엔비디아가 내렸다(제목)."
+  },
+  "5f4585c6b4c48cd8": {
+   "themes": [
+    "ai",
+    "geopolitical_risk"
+   ],
+   "theme_sentiment": {
+    "ai": -20,
+    "geopolitical_risk": 15
+   },
+   "theme_direction": {
+    "ai": "down",
+    "geopolitical_risk": "up"
+   },
+   "sentiment": -20,
+   "impact": 45,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "구글 AI 코드 탈취와 쿠바 긴장에 월가가 내렸다(제목)."
+  },
+  "e80abd126ddff4c0": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 0,
+   "impact": 10,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "other",
+   "reason": "모더나가 코로나 백신 특허 소송에서 13억달러 지급을 피했다(제목)."
+  },
+  "31a1d0252df4ce97": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -10
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -5,
+   "impact": 30,
+   "novelty": 30,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "미국 투자 집중도가 50년 만에 최고라 AI 수익성이 관건이라는 모건스탠리 분석이다(제목)."
+  },
+  "d128c0fd9c80c5e7": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 0,
+   "impact": 15,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "policy",
+   "reason": "미국 판사가 칼시 · 코인베이스 주식 무기한 선물을 막았다(제목)."
+  },
+  "4fe2cc2dec91f077": {
+   "themes": [
+    "geopolitical_risk"
+   ],
+   "theme_sentiment": {
+    "geopolitical_risk": -10
+   },
+   "theme_direction": {
+    "geopolitical_risk": "down"
+   },
+   "sentiment": 5,
+   "impact": 20,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "policy",
+   "reason": "FAA 가 군사 공습 뒤 미국 항공사의 쿠바 영공 제한을 완화했다(제목)."
+  },
+  "8dda2e1079c3b45a": {
+   "themes": [
+    "ai",
+    "rates",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "ai": -20,
+    "rates": -20,
+    "semiconductor": -20
+   },
+   "theme_direction": {
+    "ai": "down",
+    "rates": "down",
+    "semiconductor": "down"
+   },
+   "sentiment": -20,
+   "impact": 50,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "AI 규제 · 금리 상승에 뉴욕증시가 일제히 내리고 반도체지수는 1.94% 내렸다(제목)."
+  },
+  "3cc4ecb94c51d55a": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -15
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -10,
+   "impact": 30,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "other",
+   "reason": "구글이 해커가 제미나이 AI 모델 2종의 코드를 훔쳤다고 밝혔다(제목)."
+  },
+  "1ce425cdf9dd473c": {
+   "themes": [
+    "semiconductor",
+    "china"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -15,
+    "china": -10
+   },
+   "theme_direction": {
+    "semiconductor": "down",
+    "china": "down"
+   },
+   "sentiment": -10,
+   "impact": 35,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "CXMT 발 악재로 반도체주가 흔들렸지만 월가는 마이크론 상승 여력을 크게 봤다(제목)."
+  }
+ }
+}

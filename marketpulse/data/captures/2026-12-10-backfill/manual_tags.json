@@ -1,0 +1,490 @@
+{
+ "note": "수기 태깅(extractor=manual) — 이 세션의 Claude 가 cutoff(12/10 07:30 KST) 이전 발행 기사만 태깅했다. API 호출 아님. 창: 12/9 07:30 ~ 12/10 07:30 KST. RSS(12/9 · 12/10 수집분)를 id 로 합쳤다. 본문이 없는 기사는 제목만으로 태깅하고 이유 끝에 (제목) 을 붙였다.",
+ "tags": {
+  "70c968e8e1d47669": {
+   "themes": [
+    "china"
+   ],
+   "theme_sentiment": {
+    "china": 10
+   },
+   "theme_direction": {
+    "china": "up"
+   },
+   "sentiment": 10,
+   "impact": 35,
+   "novelty": 40,
+   "horizon": "medium",
+   "event_type": "flow",
+   "reason": "50% 관세에도 미국 수입 1위를 지키며 부진했던 철강주가 움직이기 시작했다(제목)."
+  },
+  "5febde9c19c11abd": {
+   "themes": [
+    "rates"
+   ],
+   "theme_sentiment": {
+    "rates": 30
+   },
+   "theme_direction": {
+    "rates": "up"
+   },
+   "sentiment": -10,
+   "impact": 45,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "policy",
+   "reason": "미국 금리 인상이 임박했다는 관측 속에 연말 주도주에 관심이 쏠렸다(제목)."
+  },
+  "c0521ce73fdc7b13": {
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -15,
+    "ai": 15
+   },
+   "theme_direction": {
+    "semiconductor": "down",
+    "ai": "up"
+   },
+   "sentiment": -10,
+   "impact": 60,
+   "novelty": 70,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "삼성전자가 미국 모덱서스를 19조원에 인수하기로 했고 프리마켓에서 하락 출발했다(제목)."
+  },
+  "e5545ce8941a9c29": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 20
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 10,
+   "impact": 60,
+   "novelty": 70,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "삼성전자가 AI 냉각 업체 모덱서스 솔루션즈를 145억달러 현금에 사들이는 사상 최대 인수를 결정했다(제목)."
+  },
+  "827925c6b9eac8a1": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 0,
+   "impact": 45,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "other",
+   "reason": "엔비디아 · 연준 · CPI 가 18시간 안에 몰린 일정에 시장의 눈이 쏠렸다(제목)."
+  },
+  "b120914b5ec1d760": {
+   "themes": [
+    "semiconductor",
+    "rates"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -30,
+    "rates": -15
+   },
+   "theme_direction": {
+    "semiconductor": "down",
+    "rates": "down"
+   },
+   "sentiment": -30,
+   "impact": 60,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "FOMC 경계감과 반도체 약세에 코스피가 하락해 5260선에서 마감했다(제목)."
+  },
+  "1729e6ef83b8f260": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -30
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": -25,
+   "impact": 55,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "반도체 약세에 코스피 · 코스닥이 함께 내렸고 바이오는 강세였다(제목)."
+  },
+  "d297754e96fe1c55": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -20
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -20,
+   "impact": 45,
+   "novelty": 55,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "소프트뱅크의 신용위험 지표가 17년 만의 최고로 올랐다(제목)."
+  },
+  "5e1798ae904589a1": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 20
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 15,
+   "impact": 40,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "삼성전자 인수 소식에 삼성SDS · 케이엔솔 · GST 등 AI 냉각 인프라주가 들썩였다(제목)."
+  },
+  "57d74764938fc78c": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 0,
+   "impact": 40,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "외국인이 1조원을 처분했지만 다른 큰손 자금이 받쳐 증시가 버텼다(제목)."
+  },
+  "6ea5abffb979e5f2": {
+   "themes": [
+    "rates"
+   ],
+   "theme_sentiment": {
+    "rates": -20
+   },
+   "theme_direction": {
+    "rates": "down"
+   },
+   "sentiment": -10,
+   "impact": 45,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "policy",
+   "reason": "월가가 침체 지표를 내세우며 연준에 금리 인상 속도 조절을 요구했다."
+  },
+  "8528f3fd2bbaf47a": {
+   "themes": [
+    "semiconductor",
+    "rates"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -25,
+    "rates": -15
+   },
+   "theme_direction": {
+    "semiconductor": "down",
+    "rates": "down"
+   },
+   "sentiment": -25,
+   "impact": 55,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "FOMC 결과를 앞둔 경계감에 외국인 · 기관이 처분하며 코스피가 1%대 하락 출발했고 삼성전자 · SK하이닉스가 약세였다."
+  },
+  "e7ca695eaf807aa3": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -25
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": -25,
+   "impact": 55,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "FOMC · 빅테크 실적 · 선물옵션 만기가 겹친 '슈퍼 목요일' 을 앞두고 코스피가 5300선을 내줬다."
+  },
+  "65303c03d18c008c": {
+   "themes": [
+    "rates"
+   ],
+   "theme_sentiment": {
+    "rates": 20
+   },
+   "theme_direction": {
+    "rates": "up"
+   },
+   "sentiment": -5,
+   "impact": 45,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "policy",
+   "reason": "금리 인상을 앞둔 연준에 트럼프 대통령이 이메일로 인하를 압박했다(제목)."
+  },
+  "16f477977effa0e4": {
+   "themes": [
+    "inflation",
+    "rates"
+   ],
+   "theme_sentiment": {
+    "inflation": 25,
+    "rates": 25
+   },
+   "theme_direction": {
+    "inflation": "up",
+    "rates": "up"
+   },
+   "sentiment": -15,
+   "impact": 50,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "macro",
+   "reason": "FOMC 를 앞두고 인플레이션이 미국 경제의 최대 위협으로 꼽히며 금리 인상 관측이 퍼졌다(제목)."
+  },
+  "743dff7294436db6": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -25
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -20,
+   "impact": 50,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "금리 인상을 앞두고 AI 투자 위축 우려에 뉴욕증시 기술주가 약세로 출발했다(제목)."
+  },
+  "0ba19618a70c5056": {
+   "themes": [
+    "shareholder_return"
+   ],
+   "theme_sentiment": {
+    "shareholder_return": 30
+   },
+   "theme_direction": {
+    "shareholder_return": "up"
+   },
+   "sentiment": 20,
+   "impact": 40,
+   "novelty": 50,
+   "horizon": "long",
+   "event_type": "policy",
+   "reason": "KT&G 가 자사주 3600억원어치를 모두 소각했고 2030년까지 주주환원 5조원 계획을 밝혔다."
+  },
+  "eb946e0bce147962": {
+   "themes": [
+    "korea_governance"
+   ],
+   "theme_sentiment": {
+    "korea_governance": 25
+   },
+   "theme_direction": {
+    "korea_governance": "up"
+   },
+   "sentiment": 20,
+   "impact": 40,
+   "novelty": 55,
+   "horizon": "medium",
+   "event_type": "flow",
+   "reason": "미국 미리캐피털이 기업가치 제고 전략으로 펀드 자금의 절반을 한국 주식에 넣었다."
+  },
+  "736b0ac86ece80ce": {
+   "themes": [
+    "rates"
+   ],
+   "theme_sentiment": {
+    "rates": 45
+   },
+   "theme_direction": {
+    "rates": "up"
+   },
+   "sentiment": -25,
+   "impact": 80,
+   "novelty": 70,
+   "horizon": "medium",
+   "event_type": "policy",
+   "reason": "연준이 기준금리를 연 4~4.25% 로 올리고 내년 두 차례 추가 인상을 시사했다(제목)."
+  },
+  "71fb6e5c35cb73b0": {
+   "themes": [
+    "rates"
+   ],
+   "theme_sentiment": {
+    "rates": 45
+   },
+   "theme_direction": {
+    "rates": "up"
+   },
+   "sentiment": -30,
+   "impact": 75,
+   "novelty": 65,
+   "horizon": "medium",
+   "event_type": "policy",
+   "reason": "연준이 예상보다 강한 긴축 신호를 보내 내년 최소 두 차례 추가 인상을 예고했다(제목)."
+  },
+  "172e915978eefa84": {
+   "themes": [
+    "rates"
+   ],
+   "theme_sentiment": {
+    "rates": 35
+   },
+   "theme_direction": {
+    "rates": "up"
+   },
+   "sentiment": -20,
+   "impact": 60,
+   "novelty": 60,
+   "horizon": "medium",
+   "event_type": "policy",
+   "reason": "FOMC 위원 18명 중 8명이 내년 0.75%포인트 인상을 예상했다(제목)."
+  },
+  "0d77e1818ec1db42": {
+   "themes": [
+    "rates"
+   ],
+   "theme_sentiment": {
+    "rates": 30
+   },
+   "theme_direction": {
+    "rates": "up"
+   },
+   "sentiment": -30,
+   "impact": 60,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "연준의 고강도 긴축 예고에 뉴욕증시가 하락세를 보였다(제목)."
+  },
+  "5df6cf0911c098c1": {
+   "themes": [
+    "inflation",
+    "rates"
+   ],
+   "theme_sentiment": {
+    "inflation": 30,
+    "rates": 30
+   },
+   "theme_direction": {
+    "inflation": "up",
+    "rates": "up"
+   },
+   "sentiment": -15,
+   "impact": 55,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "policy",
+   "reason": "워시 의장이 미국 물가가 여전히 높고 금융 여건이 긴축적이지 않다고 말했다(제목)."
+  },
+  "08952e99315974a1": {
+   "themes": [
+    "rates"
+   ],
+   "theme_sentiment": {
+    "rates": 35
+   },
+   "theme_direction": {
+    "rates": "up"
+   },
+   "sentiment": -20,
+   "impact": 60,
+   "novelty": 50,
+   "horizon": "medium",
+   "event_type": "policy",
+   "reason": "워시 의장이 금리를 두 번 올렸지만 아직 긴축적이지 않다고 했다(제목)."
+  },
+  "a078a6cac2fe5ad7": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 15
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 15,
+   "impact": 40,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "CES 에서 로봇 핵심부품 공개를 앞두고 현대모비스가 9.1% 급등했다."
+  },
+  "1223e60309e5ae2c": {
+   "themes": [
+    "semiconductor",
+    "rates"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 35,
+    "rates": 20
+   },
+   "theme_direction": {
+    "semiconductor": "up",
+    "rates": "up"
+   },
+   "sentiment": 20,
+   "impact": 65,
+   "novelty": 55,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "미국 금리 인상에도 워시 발언에 낙폭을 만회했고 반도체지수는 3.29% 올랐다(제목)."
+  },
+  "d501b669c25fb6a3": {
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "ai": 10,
+    "semiconductor": 10
+   },
+   "theme_direction": {
+    "ai": "up",
+    "semiconductor": "up"
+   },
+   "sentiment": 5,
+   "impact": 50,
+   "novelty": 55,
+   "horizon": "medium",
+   "event_type": "regulation",
+   "reason": "엔비디아의 분기보고서 지연이 일단락됐지만 미국 정부의 내부통제 조사가 본격화했다(제목)."
+  },
+  "3f89896aeab5a79a": {
+   "themes": [
+    "korea_governance"
+   ],
+   "theme_sentiment": {
+    "korea_governance": 20
+   },
+   "theme_direction": {
+    "korea_governance": "up"
+   },
+   "sentiment": 10,
+   "impact": 35,
+   "novelty": 40,
+   "horizon": "medium",
+   "event_type": "regulation",
+   "reason": "주가 누르기 방지법 속에 지주사 주가가 연일 급등하고 있다(제목)."
+  }
+ }
+}

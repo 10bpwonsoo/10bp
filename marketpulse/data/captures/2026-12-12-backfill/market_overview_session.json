@@ -1,0 +1,217 @@
+{
+ "_note": "API 호출 실패(인증) — 같은 컨텍스트(market_overview_context.json, 12/12 07:30 KST 기준) · 같은 프롬프트 · 같은 검증으로 세션에서 생성. 그 시점 이후 정보는 쓰지 않았다. EXCLUDED 데이터는 근거로 쓰지 않았다.",
+ "headline": "유가 급락 · 기술주 반등, 중립으로 복귀",
+ "market_view": "금요일 미국 주식은 기술주와 반도체가 반등하고 VIX 가 내렸지만, 국제유가가 6% 급락하며 에너지주가 크게 밀려 지수는 혼조로 끝났습니다. 한국은 전날 미국 급락을 금요일에 반영해 코스피가 크게 내렸고, 외국인 매물이 반도체에 집중됐습니다. 하이일드 스프레드는 벌어졌지만 위험선호가 되살아나 어느 환경도 기준에 닿지 않았고, 공식 레짐은 Liquidity Stress / Risk-Off 에서 Neutral / Mixed 로 돌아갔습니다.",
+ "labels": {
+  "regime": "Neutral / Mixed",
+  "equity": "Mixed",
+  "macro": "Headwind",
+  "risk": "Elevated"
+ },
+ "state_summary": "위험회피 완화, 신호 엇갈린 중립",
+ "regime_read": "자격을 갖춘 후보가 없어 공식 레짐은 Liquidity Stress / Risk-Off 에서 Neutral / Mixed 로 돌아갔습니다. 가장 가까운 후보는 Liquidity Stress 이고, 신용 스프레드가 더 벌어지면 다시 후보가 될 수 있습니다.",
+ "key_drivers": [
+  {
+   "name": "기술주 · 반도체 반등",
+   "direction": "POSITIVE",
+   "strength": "MODERATE",
+   "read": "금요일 미국 반도체가 크게 올라 나스닥을 받쳤다"
+  },
+  {
+   "name": "국제유가 급락",
+   "direction": "NEGATIVE",
+   "strength": "STRONG",
+   "read": "수요 둔화와 중동 공급 확대로 유가가 급락해 에너지주가 크게 밀렸다"
+  },
+  {
+   "name": "한국 급락",
+   "direction": "NEGATIVE",
+   "strength": "STRONG",
+   "read": "전날 미국 급락을 반영해 코스피가 급락하고 외국인이 반도체를 대거 팔았다"
+  },
+  {
+   "name": "신용 스프레드 확대",
+   "direction": "NEGATIVE",
+   "strength": "MODERATE",
+   "read": "하이일드 스프레드가 벌어져 신용 쪽 경계가 남았다"
+  },
+  {
+   "name": "변동성 진정",
+   "direction": "POSITIVE",
+   "strength": "MODERATE",
+   "read": "VIX 가 크게 내려 위험회피가 누그러졌다"
+  }
+ ],
+ "equity_view": {
+  "global_read": "미국은 기술주가 반등했지만 에너지와 소형주가 약해 지수 확인은 부분적이고, 한국은 전날 미국 급락을 반영해 지수가 크게 내렸습니다. 두 시장의 방향이 하루 시차로 엇갈려 공통된 방향은 아직 없습니다.",
+  "us": {
+   "headline": "기술주 반등, 에너지 급락",
+   "why": "반도체와 나스닥은 올랐지만 S&P 500 은 제자리라 확인은 부분적입니다.",
+   "leadership": [
+    "Airlines",
+    "Semiconductor"
+   ]
+  },
+  "korea": {
+   "headline": "미국 급락 반영, 코스피 급락",
+   "why": "대표 종목이 모두 내려 중립 기준과 반대 방향입니다.",
+   "leadership": []
+  },
+  "divergence_label": "US > KOREA",
+  "divergence": "미국은 금요일 기술주가 반등했고, 한국은 전날 미국 급락을 금요일에 반영해 크게 내렸습니다."
+ },
+ "rates_view": {
+  "headline": "물가 발표 날 금리 평탄, 신용은 벌어짐",
+  "summary": "소비자물가가 예상에 부합한 날 미국채는 거의 움직이지 않았고, 하이일드 스프레드는 벌어졌습니다.",
+  "equity_impact": "NEUTRAL",
+  "equity_impact_read": "금리가 평탄해 주식에 대한 금리 영향은 작았고, 신용 스프레드 확대가 오히려 부담입니다."
+ },
+ "cross_asset_view": {
+  "headline": "유가 급락, 변동성 진정, 신용 확대",
+  "summary": "유가가 크게 내리고 VIX 가 진정됐지만 하이일드 스프레드는 벌어졌고, 달러는 약했습니다.",
+  "support": [
+   "Volatility",
+   "USD"
+  ],
+  "risk": [
+   "Credit",
+   "Oil"
+  ],
+  "read": "변동성 진정과 달러 약세는 위험자산에 우호적이지만, 신용 스프레드 확대와 유가 급락에 담긴 수요 둔화 신호가 경계 요인입니다."
+ },
+ "ai_semiconductor_view": {
+  "headline": "AI 참여 축소, 반도체 사이클은 초기 회복으로",
+  "summary": "AI 바스켓은 한 주 기준 Nasdaq 에 뒤처졌고, 반도체 사이클은 메모리 주가 약세가 더해져 EARLY RECOVERY 로 내려왔습니다.",
+  "ai": {
+   "headline": "하이퍼스케일러만 상대 강세",
+   "why": "하이퍼스케일러만 Nasdaq 을 앞서고 네트워킹·인프라와 메모리가 뒤처졌습니다.",
+   "leadership": [
+    "Hyperscalers"
+   ]
+  },
+  "semiconductor": {
+   "headline": "계약가 강세, 현물 · 주가 약세"
+  },
+  "confirmation": {
+   "status": "DIVERGING",
+   "relation": "FUNDAMENTALS > PRICE",
+   "read": "계약가와 HBM · 수출은 지지하지만 범용 현물과 메모리 주가가 함께 내려 가격 쪽 신호가 약합니다."
+  },
+  "equity_implication": {
+   "stance": "CAUTIOUS",
+   "read": "한국 메모리 급락이 미국 반도체 반등으로 되돌려지는지와 현물 가격 안정을 확인할 때까지 변동성이 클 수 있습니다."
+  }
+ },
+ "leadership_view": "1주 상대강도 리더는 항공 · 중국 · 지정학 위험 · 방산이고 에너지 · 유틸리티가 가장 약해, 유가 하락 수혜와 방어 성격이 함께 앞선다",
+ "style_view": [
+  {
+   "style": "Growth",
+   "view": "MIXED",
+   "read": "반도체는 반등했지만 소프트웨어와 네트워킹은 약했다"
+  },
+  {
+   "style": "High Beta",
+   "view": "MIXED",
+   "read": "반도체는 올랐지만 소형주는 내렸다"
+  },
+  {
+   "style": "Cyclical",
+   "view": "POSITIVE",
+   "read": "경기민감 대 방어 비율이 크게 올랐다"
+  },
+  {
+   "style": "Defensive",
+   "view": "NEGATIVE",
+   "read": "유틸리티가 크게 내렸다"
+  }
+ ],
+ "sector_view": {
+  "positive": [
+   "Airlines",
+   "Defense",
+   "China"
+  ],
+  "watch": [
+   "Semiconductor",
+   "Hyperscalers",
+   "Memory"
+  ],
+  "negative": [
+   "Energy",
+   "Utilities",
+   "Networking / Infrastructure"
+  ],
+  "read": "항공 · 방산 · 중국이 앞섰고, 반도체와 하이퍼스케일러 · 메모리는 반등이 이어지는지 지켜볼 구간이며, 에너지와 유틸리티, 네트워킹은 가장 약했다"
+ },
+ "top_risks": [
+  {
+   "risk": "AI 인프라 자금 경색",
+   "level": "HIGH",
+   "read": "데이터센터 공사 중단이 다른 AI 인프라의 자금 조달로 번질 수 있다"
+  },
+  {
+   "risk": "외국인 한국 이탈",
+   "level": "HIGH",
+   "read": "외국인이 반도체를 중심으로 한국 주식을 대거 팔고 있다"
+  },
+  {
+   "risk": "신용 스프레드 확대",
+   "level": "ELEVATED",
+   "read": "하이일드 스프레드가 더 벌어지면 Liquidity Stress 가 다시 후보가 된다"
+  },
+  {
+   "risk": "수요 둔화 신호",
+   "level": "ELEVATED",
+   "read": "유가 급락에는 수요 둔화 우려가 섞여 있다"
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2026-12-17",
+   "event": "ECB 통화정책회의",
+   "why": "유럽의 정책 경로가 달러와 금리에 영향을 준다",
+   "sensitivity": "MEDIUM"
+  },
+  {
+   "date": "2026-12-18",
+   "event": "BOJ 금융정책결정회의",
+   "why": "엔화와 글로벌 금리 흐름에 영향을 준다",
+   "sensitivity": "MEDIUM"
+  },
+  {
+   "date": "2026-12-23",
+   "event": "US PCE (11월) · GDP 3분기 확정치",
+   "why": "유가 하락 뒤에도 서비스 물가가 끈적한지 확인한다",
+   "sensitivity": "HIGH"
+  }
+ ],
+ "what_matters_next": [
+  {
+   "title": "신용 스프레드",
+   "condition": "하이일드 스프레드가 계속 벌어지는지",
+   "implication": "계속 벌어지면 Liquidity Stress 가 다시 공식 레짐 후보가 된다"
+  },
+  {
+   "title": "한국 반등",
+   "condition": "미국 반도체 반등이 다음 장 한국 메모리로 이어지는지",
+   "implication": "이어지면 한국의 반대 신호가 누그러진다"
+  },
+  {
+   "title": "유가와 기대인플레이션",
+   "condition": "유가 급락이 기대인플레이션을 끌어내리는지",
+   "implication": "끌어내리면 긴축 우려가 줄어든다"
+  },
+  {
+   "title": "AI 인프라 자금",
+   "condition": "공사 중단 소식이 다른 데이터센터로 이어지는지",
+   "implication": "이어지면 AI 약세가 구조적 약세로 바뀔 수 있다"
+  }
+ ],
+ "portfolio_implication": {
+  "equity_stance": "Neutral, 위험회피 완화를 확인하는 구간",
+  "style": "Growth · High Beta 는 Mixed, Cyclical 은 Positive, Defensive 는 Negative",
+  "sector": "항공 · 방산 Overweight bias, 반도체 · 하이퍼스케일러 · 메모리 Watch, 에너지 · 유틸리티 · 네트워킹 Underweight bias",
+  "risk_control": "신용 스프레드와 외국인 수급 변화에 맞춰 레버리지 노출 점검",
+  "hedge_watch": "하이일드 스프레드 · VIX · 브렌트 · 원/달러"
+ }
+}

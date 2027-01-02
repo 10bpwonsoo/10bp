@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-24",
+ "removed": [],
+ "refetched": [
+  {
+   "series": ["DXY", "HANGSENG", "HSCEI", "ITA", "JETS", "KOSDAQ", "KOSPI", "MOVE", "NDX", "NIKKEI", "RUT", "SHCOMP", "SOXX", "SPX", "SX5E", "SZCOMP", "VIX", "XLE", "XLF", "XLK", "XLU", "XLY",
+              "AMAT", "AMD", "ASML", "AVGO", "DRY_BULK_ETF", "LITHIUM_ETF", "METALS_ETF", "MU", "NVDA", "SMH", "SOX", "STEEL_ETF", "TSM", "URANIUM_ETF"],
+   "groups": ["base", "universe"],
+   "reason": "12/24 00:02~00:30Z 공급처(yahoo) 응답에 12/22 일봉이 빠져 있었다(가운데 봉 결측 — 마지막 봉 기준 STALE 검사로는 안 잡힘). 그대로 쓰면 1일 변화가 12/21→12/23 이틀 치가 된다. 같은 날 같은 공급처에서 다시 받아(09:03~09:06Z) 12/22 봉이 모두 있는 것을 확인했다. 전날 입력은 섞지 않았다. 파생 CYC_DEF · VIX_RV_SPX 는 다시 계산됐다."
+  },
+  {
+   "series": ["BRENT(base)", "WTI(base)", "ALUMINUM", "CORN", "COTTON", "IRON_ORE", "SOYBEAN", "SUGAR", "WHEAT"],
+   "groups": ["base", "universe"],
+   "reason": "선물(=F) 일봉을 Globex 재개장(23:00Z) 직후에 받으면 공급처가 직전 세션 일봉(05:00Z 표기)에 컷오프 이후 실시간 체결가를 넣어 준다(예: BRENT 12/23 00:09Z 응답 88.38 · 09:14Z 응답 90.65 + 별도 12/24 봉). 컷오프 이후 정보가 섞이므로 같은 날 같은 공급처에서 12/24 실시간 봉이 따로 찍힌 뒤 다시 받았다 — 12/24 봉은 PIT 컷(07:30 KST)으로 빠진다."
+  }
+ ],
+ "kept_same_day_fetch": [
+  {
+   "series": ["HSTECH", "CHINEXT", "CSI300_ETF"],
+   "reason": "12/21 일봉이 공급처 응답에 없다(12/23 · 12/24 의 모든 수집에서 같다 — 공급처 쪽 결측). 09:0xZ 재수집은 12/23 봉까지 빠져 더 나빠서, 같은 날 00:0xZ 수집본(12/22 · 12/23 봉 있음)을 쓴다. 12/21 봉은 채우지 않았다 — 5일 변화는 4개 봉 구간이다."
+  },
+  {
+   "series": ["COFFEE"],
+   "reason": "ICE 커피는 09:15Z 에 열린다. 09:18Z 재수집은 개장 직후 실시간가가 12/23 봉에 들어가 있어(295.45), 장이 닫혀 있던 00:22Z 수집본(정산 후 293.80)을 쓴다."
+  }
+ ]
+}

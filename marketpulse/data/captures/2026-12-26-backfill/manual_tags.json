@@ -1,0 +1,624 @@
+{
+ "note": "수기 태깅(extractor=manual) — 이 세션의 Claude 가 cutoff(12/26 07:30 KST) 이전 발행 기사만 태깅했다. API 호출 아님. 창: 12/25 07:30 ~ 12/26 07:30 KST. RSS(12/25 · 12/26 수집분 병합)를 썼다. 본문이 없는 기사는 제목만으로 태깅하고 이유 끝에 (제목) 을 붙였다. 12/25 는 한국 · 미국 모두 휴장이다.",
+ "tags": {
+  "cc4a3d17ee775a7a": {
+   "themes": [
+    "korea_governance"
+   ],
+   "theme_sentiment": {
+    "korea_governance": 5
+   },
+   "theme_direction": {
+    "korea_governance": "up"
+   },
+   "sentiment": 10,
+   "impact": 25,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "현대차그룹 계열 종목이 로봇 기대로 한 달 새 크게 올랐다(제목)."
+  },
+  "74c9556bc64f983c": {
+   "themes": [
+    "semiconductor",
+    "china"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -20,
+    "china": -15
+   },
+   "theme_direction": {
+    "semiconductor": "down",
+    "china": "down"
+   },
+   "sentiment": 5,
+   "impact": 50,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "regulation",
+   "reason": "트럼프의 수출통제법 서명 언급에 반도체는 주춤했지만 연말 랠리는 이어졌다(제목)."
+  },
+  "2528e5d5d250c2e9": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": -10,
+   "impact": 40,
+   "novelty": 45,
+   "horizon": "medium",
+   "event_type": "policy",
+   "reason": "국민연금이 상승장 때 늘린 국내 주식 비중 한도를 다시 낮췄다(제목)."
+  },
+  "b1df95e6eeea8476": {
+   "themes": [
+    "consumer"
+   ],
+   "theme_sentiment": {
+    "consumer": 10
+   },
+   "theme_direction": {
+    "consumer": "up"
+   },
+   "sentiment": 5,
+   "impact": 25,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "earnings",
+   "reason": "미국 저소득층 소비 버팀으로 월마트·크로거 실적 우려가 줄었다(제목)."
+  },
+  "5828127c14729765": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 0,
+   "impact": 10,
+   "novelty": 20,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "현대건설 신규 단지 공개와 내년 주가를 다뤘다(제목)."
+  },
+  "d4267847cb2f89a8": {
+   "themes": [
+    "china",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "china": -5,
+    "ai": 10
+   },
+   "theme_direction": {
+    "china": "down",
+    "ai": "up"
+   },
+   "sentiment": 5,
+   "impact": 25,
+   "novelty": 30,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "중국이 주도하는 로봇 산업에서 삼성·현대차 협력 기대가 나왔다(제목)."
+  },
+  "639b76d610e506fb": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 0,
+   "impact": 10,
+   "novelty": 20,
+   "horizon": "medium",
+   "event_type": "flow",
+   "reason": "임원 자사주 거래 시점별 수익 차이를 분석했다(제목)."
+  },
+  "bcb2153d043e9e09": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 5
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 0,
+   "impact": 25,
+   "novelty": 30,
+   "horizon": "medium",
+   "event_type": "flow",
+   "reason": "삼성전자 경영진은 주식을 줄이고 SK하이닉스 경영진은 늘려 엇갈렸다(제목)."
+  },
+  "e416cce125eff016": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 0,
+   "impact": 5,
+   "novelty": 20,
+   "horizon": "short",
+   "event_type": "other",
+   "reason": "KPMG 본사가 호주 법인 지원을 승인했다(제목)."
+  },
+  "c692323664990e19": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": -5,
+   "impact": 15,
+   "novelty": 25,
+   "horizon": "short",
+   "event_type": "other",
+   "reason": "개인정보 유출로 증권 계좌 보안 불안이 커졌다(제목)."
+  },
+  "81976f7bd1318615": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 0,
+   "impact": 10,
+   "novelty": 15,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "내년 증시를 앞둔 개인 투자자 조언 기사다(제목)."
+  },
+  "be4333cad284bbdb": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 10
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 10,
+   "impact": 20,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "로봇 손가락 부품주가 하루 새 20% 올랐다(제목)."
+  },
+  "ff2b039409dcaf3a": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 5
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 0,
+   "impact": 10,
+   "novelty": 20,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "AI 자동 투자 서비스 확산으로 증권사 수익이 늘었다(제목)."
+  },
+  "6eb213f5c2e5f185": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 15
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 10,
+   "impact": 25,
+   "novelty": 25,
+   "horizon": "medium",
+   "event_type": "flow",
+   "reason": "피지컬 AI 관련 종목으로 개인 자금이 몰려 한 달 새 23% 올랐다(제목)."
+  },
+  "45e077632830248a": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 25
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 15,
+   "impact": 40,
+   "novelty": 40,
+   "horizon": "medium",
+   "event_type": "flow",
+   "reason": "앤트로픽 시가총액이 상장 후 최고치로 올라 스페이스X 에 근접했다(제목)."
+  },
+  "fa906995470d15e9": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": -5,
+   "impact": 25,
+   "novelty": 20,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "일본 닛케이225 가 0.59% 내려 마감했다(제목)."
+  },
+  "5035d63013e8d9cb": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": -5,
+   "impact": 15,
+   "novelty": 25,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "월가가 내년 투자 시 피해야 할 방식을 경고했다(제목)."
+  },
+  "6eefcadd30fc500f": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 5
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 0,
+   "impact": 20,
+   "novelty": 25,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "개인은 삼성전자를, 외국인은 다른 종목을 사들였다는 수급 기사다(제목)."
+  },
+  "718da758daa3bf22": {
+   "themes": [
+    "semiconductor",
+    "defense"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 10,
+    "defense": -10
+   },
+   "theme_direction": {
+    "semiconductor": "up",
+    "defense": "down"
+   },
+   "sentiment": 0,
+   "impact": 20,
+   "novelty": 20,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "올해 코스피에서 조선·방산·원전 주도주가 밀리고 금융주는 버텼다(제목)."
+  },
+  "7b1df16b620ea0ae": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 0,
+   "impact": 5,
+   "novelty": 10,
+   "horizon": "short",
+   "event_type": "other",
+   "reason": "유료 콘텐츠 요약 안내다(제목)."
+  },
+  "f5ed785aef2defc0": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 5,
+   "impact": 15,
+   "novelty": 20,
+   "horizon": "medium",
+   "event_type": "flow",
+   "reason": "실적 부진에도 현대차그룹주가 올랐다(제목)."
+  },
+  "d96435abfa762ed0": {
+   "themes": [
+    "semiconductor",
+    "defense"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 20,
+    "defense": -10
+   },
+   "theme_direction": {
+    "semiconductor": "up",
+    "defense": "down"
+   },
+   "sentiment": 10,
+   "impact": 30,
+   "novelty": 20,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "올해 증시는 반도체가 이끌었고 조선·방산·원전은 내려왔다(제목)."
+  },
+  "de26a850f067cc89": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 10
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 10,
+   "impact": 20,
+   "novelty": 25,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "삼성전자 외에도 시총이 52조원 불어난 종목을 다뤘다(제목)."
+  },
+  "07cf4eb0cc70562b": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 0,
+   "impact": 5,
+   "novelty": 20,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "KB증권이 IB 조직을 재편했다(제목)."
+  },
+  "87cc107fb1401e89": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 0,
+   "impact": 5,
+   "novelty": 15,
+   "horizon": "short",
+   "event_type": "policy",
+   "reason": "연말 절세 기한 안내 기사다(제목)."
+  },
+  "ad9b704953b2d34f": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 0,
+   "impact": 15,
+   "novelty": 30,
+   "horizon": "long",
+   "event_type": "policy",
+   "reason": "한국은행 세종 이전을 공식화했지만 한은법 개정은 난항이다(제목)."
+  },
+  "87d8bb5fe29e0dab": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": -10,
+   "impact": 35,
+   "novelty": 35,
+   "horizon": "medium",
+   "event_type": "flow",
+   "reason": "외국계 증권사들이 내년 코스피 눈높이를 낮췄다(제목)."
+  },
+  "99befa1b4626202e": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 0,
+   "impact": 10,
+   "novelty": 25,
+   "horizon": "short",
+   "event_type": "other",
+   "reason": "초상은행이 데이터 유출 주장은 사실이 아니라고 밝혔다(제목)."
+  },
+  "7e1d751e0f4fdfdf": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 0,
+   "impact": 5,
+   "novelty": 20,
+   "horizon": "long",
+   "event_type": "policy",
+   "reason": "우즈베키스탄 대통령이 내년 은행 민영화·상장을 약속했다(제목)."
+  },
+  "57c4b785a6ff13d4": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 10
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 15,
+   "impact": 25,
+   "novelty": 25,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "로봇 산업 기대에 현대차 주가가 20% 올랐다(제목)."
+  },
+  "23b91a140040d58c": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 0,
+   "impact": 5,
+   "novelty": 10,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "부동산 자산가의 은퇴 고민 기사다(제목)."
+  },
+  "7adc4e274907d05c": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 5,
+   "impact": 15,
+   "novelty": 25,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "공모가가 낮아진 코스닥 신규 상장주가 일제히 올랐다(제목)."
+  },
+  "11df2ae544b5548b": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 0,
+   "impact": 5,
+   "novelty": 10,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "모로코 증시가 0.35% 올랐다(제목)."
+  },
+  "071dc4b30471614f": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 0,
+   "impact": 5,
+   "novelty": 10,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "터키 BIST100 이 0.19% 내렸다(제목)."
+  },
+  "4bab93f197531653": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 0,
+   "impact": 5,
+   "novelty": 10,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "이스라엘 TA35 가 0.82% 내렸다(제목)."
+  },
+  "91a79ec639c798a7": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": -5,
+   "impact": 10,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "other",
+   "reason": "이탈리아 넥시에서 해킹으로 결제 정보가 유출됐다(제목)."
+  },
+  "1142097efb2e0787": {
+   "themes": [
+    "korea_governance"
+   ],
+   "theme_sentiment": {
+    "korea_governance": -10
+   },
+   "theme_direction": {
+    "korea_governance": "down"
+   },
+   "sentiment": -10,
+   "impact": 20,
+   "novelty": 25,
+   "horizon": "long",
+   "event_type": "policy",
+   "reason": "코스닥 활성화 정책 1년이 체질 개선으로 이어지지 못했다(제목)."
+  },
+  "b3ff78289ebdd4be": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 20
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 10,
+   "impact": 30,
+   "novelty": 20,
+   "horizon": "medium",
+   "event_type": "flow",
+   "reason": "앤트로픽 시총이 스페이스X 에 근접했다(제목)."
+  },
+  "21764cc8e147a323": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": -5,
+   "impact": 10,
+   "novelty": 30,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "미래에셋이 가상자산거래소 출자를 취소했다(제목)."
+  },
+  "e5285c7c2822d588": {
+   "themes": [
+    "semiconductor",
+    "shareholder_return"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 15,
+    "shareholder_return": 25
+   },
+   "theme_direction": {
+    "semiconductor": "up",
+    "shareholder_return": "up"
+   },
+   "sentiment": 15,
+   "impact": 40,
+   "novelty": 35,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "내년 삼성전자·SK하이닉스 주주환원 260조원 예상치로 코스피 수급 구조 변화를 짚었다(제목)."
+  },
+  "42ae3ce5471ff826": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 0,
+   "impact": 15,
+   "novelty": 15,
+   "horizon": "short",
+   "event_type": "other",
+   "reason": "월요일 상품수지·소매재고 등 미국 지표 발표가 예정돼 있다(제목)."
+  },
+  "c647d673a8779e9f": {
+   "themes": [
+    "semiconductor",
+    "china",
+    "geopolitical_risk"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -30,
+    "china": -30,
+    "geopolitical_risk": 20
+   },
+   "theme_direction": {
+    "semiconductor": "down",
+    "china": "down",
+    "geopolitical_risk": "up"
+   },
+   "sentiment": -30,
+   "impact": 65,
+   "novelty": 55,
+   "horizon": "medium",
+   "event_type": "regulation",
+   "reason": "트럼프가 중국의 AI 칩 접근을 막는 법안에 서명하고 중국은 보복을 경고했다(제목)."
+  },
+  "f419cd7fa00cee64": {
+   "themes": [],
+   "theme_sentiment": {},
+   "theme_direction": {},
+   "sentiment": 0,
+   "impact": 5,
+   "novelty": 10,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "러시아 MOEX 지수가 1.08% 올랐다(제목)."
+  },
+  "e6723318cca321e4": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 10
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 0,
+   "impact": 20,
+   "novelty": 20,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "뱅가드가 내년 글로벌 증시와 AI 랠리 이후를 분석했다(제목)."
+  }
+ }
+}

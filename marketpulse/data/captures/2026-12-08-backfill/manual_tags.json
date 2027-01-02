@@ -1,0 +1,417 @@
+{
+ "note": "수기 태깅(extractor=manual) — 이 세션의 Claude 가 cutoff(12/8 07:30 KST) 이전 발행 기사만 태깅했다. API 호출 아님. 창: 12/5 07:30 ~ 12/8 07:30 KST(토~월). RSS(12/5 · 12/7 · 12/8 수집분)를 id 로 합쳤고, 12/7 오후 ~ 12/8 아침 사이 RSS 공백은 발행 시각이 확인된 웹 기사 2건(코스피 12/7 마감 · 뉴욕 12/7 마감)으로 채웠다.",
+ "tags": {
+  "868278e494f78c17": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -30
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": -25,
+   "impact": 60,
+   "novelty": 70,
+   "horizon": "long",
+   "event_type": "supply",
+   "reason": "SK하이닉스가 미국 뉴욕주에 약 60조원을 들이려던 낸드 공장 건설 계획을 철회했다."
+  },
+  "a08c39d3c97ce75e": {
+   "themes": [
+    "inflation"
+   ],
+   "theme_sentiment": {
+    "inflation": -20
+   },
+   "theme_direction": {
+    "inflation": "down"
+   },
+   "sentiment": -20,
+   "impact": 45,
+   "novelty": 50,
+   "horizon": "medium",
+   "event_type": "macro",
+   "reason": "금 · 은 · 구리 등 주요 원자재 가격이 일제히 급락해 원자재 ETF 가 부진했다."
+  },
+  "9d95679e012396e8": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 5
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 5,
+   "impact": 30,
+   "novelty": 55,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "미국 주요 거래소가 야간거래를 도입해 미국 주식을 하루 23시간 거래할 수 있게 된다."
+  },
+  "f5128970aef4234b": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -10
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -5,
+   "impact": 40,
+   "novelty": 50,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "AI 해킹 우려와 미국 정부의 차세대 암호체계 전환 권고에 보안주가 급등했다."
+  },
+  "1881c4c0c9f7d457": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -10
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": -10,
+   "impact": 35,
+   "novelty": 45,
+   "horizon": "medium",
+   "event_type": "flow",
+   "reason": "삼성전자 · SK하이닉스를 담은 2배 레버리지 ETF 가 해외에 잇따라 상장돼 주가 변동성이 커질 수 있다는 우려."
+  },
+  "7749f6f554ef61c6": {
+   "themes": [
+    "rates"
+   ],
+   "theme_sentiment": {
+    "rates": 15
+   },
+   "theme_direction": {
+    "rates": "up"
+   },
+   "sentiment": -5,
+   "impact": 45,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "policy",
+   "reason": "이번 주 올해 마지막 FOMC 의 점도표에 시장의 눈이 쏠린다(제목)."
+  },
+  "15088a7339797a77": {
+   "themes": [
+    "usd"
+   ],
+   "theme_sentiment": {
+    "usd": -15
+   },
+   "theme_direction": {
+    "usd": "down"
+   },
+   "sentiment": 10,
+   "impact": 35,
+   "novelty": 40,
+   "horizon": "medium",
+   "event_type": "macro",
+   "reason": "연말까지 원화 강세가 이어질 수 있다는 분석(제목)."
+  },
+  "d8a58c629db2143f": {
+   "themes": [
+    "defense",
+    "consumer"
+   ],
+   "theme_sentiment": {
+    "defense": -15,
+    "consumer": 10
+   },
+   "theme_direction": {
+    "defense": "down",
+    "consumer": "up"
+   },
+   "sentiment": 0,
+   "impact": 35,
+   "novelty": 45,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "증권가 선호주가 전력 · 방산에서 헬스케어로 옮겨 갔다(제목)."
+  },
+  "e553666452d39475": {
+   "themes": [
+    "korea_governance",
+    "shareholder_return"
+   ],
+   "theme_sentiment": {
+    "korea_governance": 25,
+    "shareholder_return": 15
+   },
+   "theme_direction": {
+    "korea_governance": "up",
+    "shareholder_return": "up"
+   },
+   "sentiment": 20,
+   "impact": 45,
+   "novelty": 55,
+   "horizon": "medium",
+   "event_type": "policy",
+   "reason": "대통령이 '주가 누르기 방지법' 의 독소 조항을 걷어내라고 직접 수정을 지시했다."
+  },
+  "02a2b6052a12089e": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -10
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -10,
+   "impact": 40,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "other",
+   "reason": "AI 가 강해도 약해도 문제인 딜레마에 빠진 시장 — 연말 랠리 여부를 짚은 분석(제목)."
+  },
+  "b2b15cd819d58a17": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 10
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 10,
+   "impact": 40,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "regulation",
+   "reason": "미 법무장관이 젠슨 황을 거듭 옹호하며 범죄 증거가 없다고 밝혔다(제목)."
+  },
+  "ed4a79353b32a7ae": {
+   "themes": [
+    "korea_governance"
+   ],
+   "theme_sentiment": {
+    "korea_governance": 20
+   },
+   "theme_direction": {
+    "korea_governance": "up"
+   },
+   "sentiment": 10,
+   "impact": 35,
+   "novelty": 50,
+   "horizon": "medium",
+   "event_type": "policy",
+   "reason": "자본시장대전환위가 첫 메시지로 다올증권 인수 구조의 일반주주 차별을 지적했다(제목)."
+  },
+  "4471520c9953e58b": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 15
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 20,
+   "impact": 45,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "코스피가 1.90% 오른 5341, 코스닥이 1.69% 오른 723 으로 출발(제목)."
+  },
+  "f17777ed6c2f8b02": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -20
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -20,
+   "impact": 45,
+   "novelty": 50,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "오픈AI 우려에 소프트뱅크 주가가 15% 급등했다가 10% 급락하며 요동쳤다(제목)."
+  },
+  "7f211a88571e56b0": {
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "ai": -20,
+    "semiconductor": -20
+   },
+   "theme_direction": {
+    "ai": "down",
+    "semiconductor": "down"
+   },
+   "sentiment": -25,
+   "impact": 50,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "오픈AI 와 엔비디아 악재가 이어지며 삼성전자 · SK하이닉스 투자자들이 긴장했다(제목)."
+  },
+  "a2a3cde74d8a8d1f": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -15
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": -15,
+   "impact": 45,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "코스피가 5340선을 찍은 뒤 외국인 순유출에 상승분을 반납하고 보합권으로 밀렸다(제목)."
+  },
+  "4c5fb70d855e002a": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -10
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -20,
+   "impact": 45,
+   "novelty": 70,
+   "horizon": "short",
+   "event_type": "other",
+   "reason": "LG에너지솔루션이 사이버 공격으로 글로벌 생산을 중단했다(제목)."
+  },
+  "bd4bee737faf2b5d": {
+   "themes": [
+    "oil",
+    "usd"
+   ],
+   "theme_sentiment": {
+    "oil": -20,
+    "usd": -15
+   },
+   "theme_direction": {
+    "oil": "down",
+    "usd": "down"
+   },
+   "sentiment": 10,
+   "impact": 40,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "macro",
+   "reason": "유가와 환율이 함께 내리는 가운데 하락장에서도 일부 업종이 급등했다(제목)."
+  },
+  "88b22339ee83772d": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 5
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 5,
+   "impact": 30,
+   "novelty": 50,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "미국 주식의 하루 23시간 거래가 시작됐다(제목)."
+  },
+  "b549ff67ea68fd34": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -15
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": -20,
+   "impact": 40,
+   "novelty": 50,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "AI 의 암호 해독 위협에 비트코인이 거의 3년 만의 최저 수준에 머물렀다(제목)."
+  },
+  "4adf5bfdd2776891": {
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -20,
+    "ai": -15
+   },
+   "theme_direction": {
+    "semiconductor": "down",
+    "ai": "down"
+   },
+   "sentiment": -20,
+   "impact": 40,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "other",
+   "reason": "AI 칩 조정이 더 이어질 경우 가장 크게 노출된 종목을 짚은 분석(제목)."
+  },
+  "e0f67ccb628cb2f5": {
+   "themes": [
+    "ai",
+    "china",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "ai": -20,
+    "china": -15,
+    "semiconductor": -15
+   },
+   "theme_direction": {
+    "ai": "down",
+    "china": "down",
+    "semiconductor": "down"
+   },
+   "sentiment": -25,
+   "impact": 55,
+   "novelty": 65,
+   "horizon": "medium",
+   "event_type": "regulation",
+   "reason": "미국의 새 칩 규제로 은행들이 아시아 AI 데이터센터 금융을 더 엄격히 심사하게 됐다(제목)."
+  },
+  "31ee6b158422e569": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": -10
+   },
+   "theme_direction": {
+    "ai": "down"
+   },
+   "sentiment": 0,
+   "impact": 35,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "기술주 흔들림 속 헬스케어주가 해독제 역할을 했다(제목)."
+  }
+ }
+}

@@ -1,0 +1,338 @@
+{
+ "snapshot_date": "2027-01-01",
+ "market_date": "2026-12-31",
+ "cutoff": "2027-01-01T07:30:00+09:00",
+ "transition": {
+  "kind": "entry",
+  "from": "Neutral / Mixed",
+  "to": "Geopolitical",
+  "exit_streak": 0,
+  "exit_required": 1,
+  "entry_streak": 1,
+  "entry_required": 1,
+  "support_today": "NA",
+  "support_reasons": [
+   "그날 선택이 곧 공식 regime 이다 — 이탈 · 진입 확인 일수를 두지 않는다(2026-11-20 Daily Snapshot~)"
+  ]
+ },
+ "recent_daily_states": [
+  {
+   "date": "2026-12-25",
+   "candidate": "Neutral / Mixed",
+   "official": "Neutral / Mixed",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-28",
+   "candidate": "Neutral / Mixed",
+   "official": "Neutral / Mixed",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-29",
+   "candidate": "Neutral / Mixed",
+   "official": "Neutral / Mixed",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-30",
+   "candidate": "Neutral / Mixed",
+   "official": "Neutral / Mixed",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-31",
+   "candidate": "Geopolitical",
+   "official": "Geopolitical",
+   "support": "NA"
+  }
+ ],
+ "factors_prev_vs_today": {
+  "RiskAppetite": {
+   "prev": -0.34,
+   "today": -0.38
+  },
+  "Liquidity": {
+   "prev": -0.32,
+   "today": -1.49
+  },
+  "Rates": {
+   "prev": -0.21,
+   "today": -0.21
+  },
+  "Inflation": {
+   "prev": -0.57,
+   "today": 1.61
+  },
+  "Credit": {
+   "prev": 0.53,
+   "today": 0.53
+  }
+ },
+ "today_drivers": [
+  {
+   "label": "OIL",
+   "direction": "up",
+   "strength": 0.67,
+   "why": "유가 상승이 물가 기대와 에너지 주식으로 번진다.",
+   "evidence": [
+    {
+     "label": "브렌트 원유",
+     "z": 1.3,
+     "display": "+3.71%"
+    },
+    {
+     "label": "WTI 원유",
+     "z": 2.0,
+     "display": "+5.61%"
+    },
+    {
+     "label": "Energy",
+     "z": 0.4,
+     "display": "(5일)"
+    }
+   ]
+  },
+  {
+   "label": "VOLATILITY",
+   "direction": "up",
+   "strength": 0.55,
+   "why": "주식·채권 변동성이 같이 오른다 — 포지션 축소 압력이 자산군을 넘어 번진다.",
+   "evidence": [
+    {
+     "label": "VIX",
+     "z": 0.5,
+     "display": "(5일)"
+    },
+    {
+     "label": "MOVE 채권변동성",
+     "z": 3.1,
+     "display": "+13.15%"
+    },
+    {
+     "label": "VIX − S&P 실현변동성",
+     "z": 0.4,
+     "display": ""
+    }
+   ]
+  },
+  {
+   "label": "CREDIT STRESS",
+   "direction": "up",
+   "strength": 0.27,
+   "why": "주식 약세가 단순 차익실현이 아니라 금융여건 악화와 동반되고 있다.",
+   "evidence": [
+    {
+     "label": "US HY OAS",
+     "z": 0.5,
+     "display": ""
+    },
+    {
+     "label": "VIX",
+     "z": 0.5,
+     "display": "(5일)"
+    },
+    {
+     "label": "S&P 500",
+     "z": -0.6,
+     "display": ""
+    }
+   ]
+  },
+  {
+   "label": "FED PATH / FRONT END",
+   "direction": "down",
+   "strength": -0.34,
+   "why": "단기금리 하락 — 시장이 완화 경로를 당겨 잡는다. 장기물과 갈리면 커브 스티프닝이다.",
+   "evidence": [
+    {
+     "label": "US 2Y Yield",
+     "z": -0.3,
+     "display": ""
+    },
+    {
+     "label": "US 2s10s Curve",
+     "z": 1.1,
+     "display": "(5일)"
+    }
+   ]
+  },
+  {
+   "label": "CHINA",
+   "direction": "up",
+   "strength": 0.4,
+   "why": "중국 주식·구리가 같이 오른다 — 중국 수요 기대.",
+   "evidence": [
+    {
+     "label": "Hang Seng China",
+     "z": 0.3,
+     "display": "(5일)"
+    },
+    {
+     "label": "구리",
+     "z": 4.0,
+     "display": "+10.92%"
+    },
+    {
+     "label": "USD/CNH",
+     "z": -0.0,
+     "display": ""
+    }
+   ]
+  }
+ ],
+ "key_variables": [
+  {
+   "label": "WTI 원유",
+   "z": 2.0,
+   "change": "+5.61%"
+  },
+  {
+   "label": "Airlines",
+   "z": -1.5,
+   "change": "-3.56%"
+  },
+  {
+   "label": "브렌트 원유",
+   "z": 1.3,
+   "change": "+3.71%"
+  },
+  {
+   "label": "금",
+   "z": 1.1,
+   "change": "+1.56%"
+  }
+ ],
+ "cross_asset_z": [
+  {
+   "asset": "Equity",
+   "instrument": "S&P 500",
+   "z": -0.6,
+   "arrow": "→"
+  },
+  {
+   "asset": "Rates",
+   "instrument": "US 10Y Yield",
+   "z": 0.4,
+   "arrow": "→"
+  },
+  {
+   "asset": "Credit",
+   "instrument": "US HY OAS",
+   "z": 0.5,
+   "arrow": "→"
+  },
+  {
+   "asset": "Volatility",
+   "instrument": "VIX",
+   "z": 0.5,
+   "arrow": "→"
+  },
+  {
+   "asset": "USD",
+   "instrument": "달러 인덱스",
+   "z": 1.1,
+   "arrow": "↑"
+  },
+  {
+   "asset": "Oil",
+   "instrument": "브렌트 원유",
+   "z": 1.3,
+   "arrow": "↑"
+  },
+  {
+   "asset": "Gold",
+   "instrument": "금",
+   "z": 1.1,
+   "arrow": "↑"
+  }
+ ],
+ "equity_broad_risk_on_basis": {
+  "us": {
+   "status": null,
+   "score": null
+  },
+  "kr": {
+   "status": null,
+   "score": null
+  }
+ },
+ "selection_today": {
+  "selected": null,
+  "commentary": null,
+  "primary_reason": null
+ },
+ "events": [
+  {
+   "date": "2026-12-23",
+   "title": "PCE",
+   "result": "N/A"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "CPI",
+   "result": "INLINE"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "FOMC",
+   "result": "HAWKISH HIKE"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "NFP",
+   "result": "MIXED"
+  },
+  {
+   "date": "2026-12-09",
+   "bank": "FED",
+   "decision": "HIKE",
+   "tone": "HAWKISH"
+  },
+  {
+   "date": "2026-12-17",
+   "bank": "ECB",
+   "decision": "HIKE",
+   "tone": "HAWKISH"
+  },
+  {
+   "date": "2026-12-18",
+   "bank": "BOJ",
+   "decision": "HIKE",
+   "tone": "HAWKISH"
+  },
+  {
+   "date": "2026-11-26",
+   "bank": "BOK",
+   "decision": "HIKE",
+   "tone": "HAWKISH"
+  }
+ ],
+ "news": [
+  {
+   "title": "트럼프, 이란 재공습 검토에 유가 6% 급등…뉴욕증시 하락세 [월가 업&다운]",
+   "themes": [
+    "geopolitical_risk",
+    "oil"
+   ],
+   "sentiment": -20,
+   "summary": "트럼프의 이란 재공습 검토에 유가가 6% 급등하고 뉴욕증시가 내렸다(제목)."
+  },
+  {
+   "title": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.88%",
+   "themes": [
+    "geopolitical_risk"
+   ],
+   "sentiment": -15,
+   "summary": "미국 증시가 하락 마감했고 다우는 0.88% 내렸다(제목)."
+  },
+  {
+   "title": "30년물 금리 연속 상승 ... 45년만에 신기록 왜",
+   "themes": [
+    "rates"
+   ],
+   "sentiment": -15,
+   "summary": "미국 30년물 금리가 연속 올라 45년 만에 신기록이다(제목)."
+  }
+ ]
+}

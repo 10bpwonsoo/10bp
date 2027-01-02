@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-07",
+ "snapshot_date": "2026-12-08",
+ "logic_version": "same_day_v1",
+ "observation": {
+  "candidate": "policy",
+  "candidate_state": "POLICY_DRIVEN",
+  "raw_signal": "POLICY_DRIVEN",
+  "factors": {
+   "Growth": -0.791,
+   "Inflation": -0.698,
+   "Rates": -1.237,
+   "USD": -1.11,
+   "Liquidity": -0.719,
+   "RiskAppetite": -0.765,
+   "Credit": 0.701,
+   "Volatility": 1.014,
+   "China": -0.03
+  },
+  "equity_broad": {
+   "us": -0.53,
+   "kr": 0.098
+  }
+ },
+ "state": {
+  "logic_version": "same_day_v1",
+  "snapshot_date": "2026-12-08",
+  "date": "2026-12-07",
+  "official": "policy",
+  "previous_official": "liquidity_stress",
+  "candidate": "policy",
+  "candidate_state": "POLICY_DRIVEN",
+  "raw_signal": "POLICY_DRIVEN",
+  "support": "NA",
+  "support_reasons": [
+   "그날 선택이 곧 공식 regime 이다 — 이탈 · 진입 확인 일수를 두지 않는다(2026-11-20 Daily Snapshot~)"
+  ],
+  "equity": null,
+  "exit_streak": 0,
+  "exit_required": 1,
+  "exit_confirmed": false,
+  "exited_regime": "liquidity_stress",
+  "entry_regime": "policy",
+  "entry_streak": 1,
+  "entry_required": 1,
+  "entry_confirmed": true,
+  "changed": true,
+  "change_kind": "entry",
+  "counted": true
+ },
+ "transition_comment": {
+  "text": "금요일 미국 11월 고용이 예상과 달리 줄면서 미국채 금리가 만기 전반에서 내려 금리 factor 가 -0.01 에서 -1.24 로 바뀌었고, Policy-Driven Trigger 를 넘었습니다. 위험선호 factor 는 -0.77 로 Risk-Off 기준 바로 위로 올라와 자격을 잃었습니다. 오늘 선택에 따라 공식 레짐은 Liquidity Stress / Risk-Off 에서 Policy Driven 으로 바뀌었지만, 확신은 낮습니다.",
+  "source": "session",
+  "generated_at": "2026-12-08T05:28:11.026019+00:00",
+  "reason": "API 호출 실패(LLM 사용 불가) — 같은 컨텍스트·프롬프트·검증으로 세션 생성"
+ },
+ "written_at": "2026-12-08T05:28:11.026072+00:00"
+}

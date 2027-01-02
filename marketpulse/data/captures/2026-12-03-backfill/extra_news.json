@@ -1,0 +1,149 @@
+[
+ {
+  "title": "[속보] 뉴욕증시, 상승···나스닥 1.31% ↑",
+  "url": "https://m.news.nate.com/view/20261202n02729",
+  "published_at": "2026-12-02T23:59:00+09:00",
+  "publisher": "네이트 뉴스",
+  "language": "ko",
+  "timestamp_quality": "DATE",
+  "themes": [
+   "ai",
+   "semiconductor"
+  ],
+  "theme_sentiment": {
+   "ai": 20,
+   "semiconductor": 10
+  },
+  "theme_direction": {
+   "ai": "up",
+   "semiconductor": "up"
+  },
+  "sentiment": 20,
+  "impact": 45,
+  "novelty": 35,
+  "horizon": "short",
+  "event_type": "flow",
+  "reason": "12/1(현지) 뉴욕증시가 오르고 나스닥이 1.31% 상승(속보, 제목)."
+ },
+ {
+  "title": "미 10년물 금리 5% 재돌파…견조한 경제에 연준 인상 베팅 확대",
+  "url": "https://www.newspim.com/news/view/20261202000012",
+  "published_at": "2026-12-02T23:59:00+09:00",
+  "publisher": "뉴스핌",
+  "language": "ko",
+  "timestamp_quality": "DATE",
+  "themes": [
+   "rates",
+   "inflation"
+  ],
+  "theme_sentiment": {
+   "rates": 45,
+   "inflation": 15
+  },
+  "theme_direction": {
+   "rates": "up",
+   "inflation": "up"
+  },
+  "sentiment": -30,
+  "impact": 75,
+  "novelty": 65,
+  "horizon": "medium",
+  "event_type": "macro",
+  "reason": "견조한 경제 지표에 미국 10년물 금리가 5% 를 다시 넘었고 연준 인상 쪽 베팅이 커졌다(제목)."
+ },
+ {
+  "title": "코스피, 64.28P 오른 5348.86 마감(1.22%↑)",
+  "url": "https://view.asiae.co.kr/article/2026120215343857806",
+  "published_at": "2026-12-02T15:34:38+09:00",
+  "publisher": "아시아경제",
+  "language": "ko",
+  "timestamp_quality": "EXACT",
+  "themes": [
+   "semiconductor"
+  ],
+  "theme_sentiment": {
+   "semiconductor": 25
+  },
+  "theme_direction": {
+   "semiconductor": "up"
+  },
+  "sentiment": 30,
+  "impact": 65,
+  "novelty": 40,
+  "horizon": "short",
+  "event_type": "flow",
+  "reason": "코스피가 1.22% 올라 5348.86 으로 마감(아시아경제 · 12/2 15:34)."
+ },
+ {
+  "title": "증안펀드 1차 출자금 1조760억 납입…증안펀드 시동에 코스피 5거래일 째 상승",
+  "url": "https://m.news.nate.com/view/20261202n26738",
+  "published_at": "2026-12-02T23:59:00+09:00",
+  "publisher": "네이트 뉴스",
+  "language": "ko",
+  "timestamp_quality": "DATE",
+  "themes": [
+   "korea_governance"
+  ],
+  "theme_sentiment": {
+   "korea_governance": 20
+  },
+  "theme_direction": {
+   "korea_governance": "up"
+  },
+  "sentiment": 20,
+  "impact": 50,
+  "novelty": 50,
+  "horizon": "short",
+  "event_type": "policy",
+  "reason": "증시안정펀드 1차 출자금 1조760억원 납입이 끝났고 코스피는 5거래일 연속 올랐다(제목)."
+ },
+ {
+  "title": "해고도 채용도 줄어든 美…11월 민간일자리 7.6만명 증가",
+  "url": "https://www.hankyung.com/article/202612025804i",
+  "published_at": "2026-12-02T23:59:00+09:00",
+  "publisher": "한국경제",
+  "language": "ko",
+  "timestamp_quality": "DATE",
+  "themes": [
+   "rates"
+  ],
+  "theme_sentiment": {
+   "rates": -5
+  },
+  "theme_direction": {
+   "rates": "down"
+  },
+  "sentiment": 0,
+  "impact": 50,
+  "novelty": 50,
+  "horizon": "short",
+  "event_type": "macro",
+  "reason": "미국 11월 ADP 민간 고용이 7만6000명 늘었다 — 해고와 채용이 함께 줄었다(제목)."
+ },
+ {
+  "title": "[속보]뉴욕증시 혼조 마감…S&P500·나스닥 ↓",
+  "url": "https://view.asiae.co.kr/article/2026120305312165373",
+  "published_at": "2026-12-03T05:31:21+09:00",
+  "publisher": "아시아경제",
+  "language": "ko",
+  "timestamp_quality": "EXACT",
+  "themes": [
+   "ai",
+   "semiconductor"
+  ],
+  "theme_sentiment": {
+   "ai": -15,
+   "semiconductor": -15
+  },
+  "theme_direction": {
+   "ai": "down",
+   "semiconductor": "down"
+  },
+  "sentiment": -15,
+  "impact": 60,
+  "novelty": 45,
+  "horizon": "short",
+  "event_type": "flow",
+  "reason": "12/2(현지) 뉴욕증시가 혼조로 마감 — S&P500 과 나스닥이 내렸다(속보 · 12/3 05:31)."
+ }
+]

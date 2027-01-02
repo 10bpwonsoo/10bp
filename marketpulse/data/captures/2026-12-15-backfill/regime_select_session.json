@@ -1,0 +1,14 @@
+{
+ "selected_regime": "NEUTRAL",
+ "regime_confidence": 40,
+ "selection_status": "NO_ELIGIBLE",
+ "primary_reason": "어느 regime 도 주요 Trigger 를 넘지 않았다. 월요일 미국 주식이 밀리며 위험선호 factor 가 다시 마이너스로 내려왔지만 가장 가까운 RISK-OFF 기준에는 못 미친다.",
+ "alternative_candidates": [],
+ "us_equity_confirmation": "CONTRADICTED",
+ "korea_equity_confirmation": "CONFIRMED",
+ "global_equity_confirmation": "MIXED",
+ "persistence_assessment": "직전 Daily Snapshot 의 공식 regime 도 Neutral / Mixed 라 오늘 NEUTRAL 을 고르면 공식 regime 은 그대로다. 위험선호가 더 밀리면 RISK-OFF 가 후보가 될 수 있다.",
+ "data_coverage": 76,
+ "selection_rationale": "가장 가까운 RISK-OFF 는 위험선호 -0.53 으로 기준 -0.8 에 못 미치고, Policy Driven 도 금리 factor 크기 0.76 으로 기준 1.2 에 닿지 않는다. 미국은 월요일 S&P 500 · Nasdaq · 반도체가 함께 내려 중립 기준과 반대이고, 한국은 금요일 미국 반등과 유가 급락을 월요일에 반영해 코스피 · 코스닥이 올라 확인으로 나온다. 두 시장이 하루 시차로 엇갈리고 미국채 · 신용 관측이 금요일에 멈춰 있어 NEUTRAL 로 두고, 확신은 정량값과 같게 둔다.",
+ "commentary": "월요일 미국 주식은 오라클 · 마이크론 실적을 앞둔 AI 불안에 반도체가 크게 밀리며 1%대 내렸다. 한국은 금요일 미국 기술주 반등과 유가 급락을 반영해 코스피 · 코스닥이 올랐지만 외국인 순유출은 이어졌다. 위험회피나 위험선호로 기울 근거가 기준에 닿지 않아 중립으로 본다."
+}

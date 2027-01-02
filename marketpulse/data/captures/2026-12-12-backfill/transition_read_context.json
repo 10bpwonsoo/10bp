@@ -1,0 +1,390 @@
+{
+ "snapshot_date": "2026-12-12",
+ "market_date": "2026-12-11",
+ "cutoff": "2026-12-12T07:30:00+09:00",
+ "transition": {
+  "kind": "exit",
+  "from": "Liquidity Stress / Risk-Off",
+  "to": "Neutral / Mixed",
+  "exit_streak": 1,
+  "exit_required": 1,
+  "entry_streak": 0,
+  "entry_required": 1,
+  "support_today": "NA",
+  "support_reasons": [
+   "그날 선택이 곧 공식 regime 이다 — 이탈 · 진입 확인 일수를 두지 않는다(2026-11-20 Daily Snapshot~)"
+  ]
+ },
+ "recent_daily_states": [
+  {
+   "date": "2026-12-07",
+   "candidate": "Policy Driven",
+   "official": "Policy Driven",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-08",
+   "candidate": "Neutral / Mixed",
+   "official": "Neutral / Mixed",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-09",
+   "candidate": "Neutral / Mixed",
+   "official": "Neutral / Mixed",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-10",
+   "candidate": "Liquidity Stress / Risk-Off",
+   "official": "Liquidity Stress / Risk-Off",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-11",
+   "candidate": "Neutral / Mixed",
+   "official": "Neutral / Mixed",
+   "support": "NA"
+  }
+ ],
+ "factors_prev_vs_today": {
+  "RiskAppetite": {
+   "prev": -1.43,
+   "today": 0.67
+  },
+  "Liquidity": {
+   "prev": -0.05,
+   "today": -0.85
+  },
+  "Rates": {
+   "prev": -1.26,
+   "today": 0.09
+  },
+  "Inflation": {
+   "prev": -0.21,
+   "today": -1.17
+  },
+  "Credit": {
+   "prev": 0.44,
+   "today": 1.16
+  }
+ },
+ "today_drivers": [
+  {
+   "label": "OIL",
+   "direction": "down",
+   "strength": -1.0,
+   "why": "유가 하락 — 항공·운송에 순풍, 에너지·정유에 역풍. 기대인플레이션 전이는 따로 본다.",
+   "evidence": [
+    {
+     "label": "브렌트 원유",
+     "z": -2.1,
+     "display": "-6.00%"
+    },
+    {
+     "label": "WTI 원유",
+     "z": -2.0,
+     "display": "-5.75%"
+    },
+    {
+     "label": "Energy",
+     "z": -3.2,
+     "display": "-4.81%"
+    }
+   ]
+  },
+  {
+   "label": "LONG-END RATES",
+   "direction": "down",
+   "strength": -0.58,
+   "why": "장기금리 하락이 듀레이션 자산을 지지한다.",
+   "evidence": [
+    {
+     "label": "US 10Y Yield",
+     "z": -1.1,
+     "display": "(5일)"
+    },
+    {
+     "label": "US 30Y Yield",
+     "z": -1.0,
+     "display": "(5일)"
+    },
+    {
+     "label": "US 10Y Real Yield (TIPS)",
+     "z": -1.4,
+     "display": "(5일)"
+    },
+    {
+     "label": "US 10Y Breakeven",
+     "z": 1.2,
+     "display": "+2.0bp"
+    }
+   ]
+  },
+  {
+   "label": "EQUITY DIRECTION",
+   "direction": "down",
+   "strength": -0.45,
+   "why": "미국·한국 지수가 같이 밀린다 — 개별 요인이 아니라 베타다.",
+   "evidence": [
+    {
+     "label": "S&P 500",
+     "z": -1.2,
+     "display": "(5일)"
+    },
+    {
+     "label": "Nasdaq 100",
+     "z": 0.7,
+     "display": ""
+    },
+    {
+     "label": "Russell 2000",
+     "z": -1.7,
+     "display": "(5일)"
+    },
+    {
+     "label": "KOSPI",
+     "z": -1.6,
+     "display": "-5.36%"
+    }
+   ]
+  },
+  {
+   "label": "ALUMINUM",
+   "direction": "down",
+   "strength": -0.95,
+   "why": "알루미늄 하락 — 자동차·산업재 원가 완화.",
+   "evidence": [
+    {
+     "label": "알루미늄",
+     "z": -1.9,
+     "display": "-2.9%"
+    }
+   ]
+  },
+  {
+   "label": "CREDIT STRESS",
+   "direction": "up",
+   "strength": 0.27,
+   "why": "주식 약세가 단순 차익실현이 아니라 금융여건 악화와 동반되고 있다.",
+   "evidence": [
+    {
+     "label": "US HY OAS",
+     "z": 1.2,
+     "display": "+11.0bp"
+    },
+    {
+     "label": "VIX",
+     "z": -1.1,
+     "display": ""
+    },
+    {
+     "label": "S&P 500",
+     "z": -1.2,
+     "display": "(5일)"
+    }
+   ]
+  }
+ ],
+ "key_variables": [
+  {
+   "label": "Energy",
+   "z": -3.2,
+   "change": "-4.81%"
+  },
+  {
+   "label": "Airlines",
+   "z": 3.1,
+   "change": "+7.23%"
+  },
+  {
+   "label": "Utilities",
+   "z": -2.7,
+   "change": "-2.50%"
+  },
+  {
+   "label": "경기민감/방어 (XLY/XLU)",
+   "z": 2.5,
+   "change": "+3.38%"
+  }
+ ],
+ "cross_asset_z": [
+  {
+   "asset": "Equity",
+   "instrument": "S&P 500",
+   "z": -1.2,
+   "arrow": "↓"
+  },
+  {
+   "asset": "Rates",
+   "instrument": "US 10Y Yield",
+   "z": -1.1,
+   "arrow": "↓"
+  },
+  {
+   "asset": "Credit",
+   "instrument": "US HY OAS",
+   "z": 1.2,
+   "arrow": "↑"
+  },
+  {
+   "asset": "Volatility",
+   "instrument": "VIX",
+   "z": -1.1,
+   "arrow": "↓"
+  },
+  {
+   "asset": "USD",
+   "instrument": "달러 인덱스",
+   "z": -0.8,
+   "arrow": "→"
+  },
+  {
+   "asset": "Oil",
+   "instrument": "브렌트 원유",
+   "z": -2.1,
+   "arrow": "↓↓"
+  },
+  {
+   "asset": "Gold",
+   "instrument": "금",
+   "z": 0.1,
+   "arrow": "→"
+  }
+ ],
+ "equity_broad_risk_on_basis": {
+  "us": {
+   "status": "PARTIAL",
+   "score": 0.12
+  },
+  "kr": {
+   "status": "CONTRADICTED",
+   "score": -0.27
+  }
+ },
+ "selection_today": {
+  "selected": "NEUTRAL",
+  "commentary": "금요일 미국 주식은 기술주와 반도체가 반등하고 VIX 가 내렸지만, 유가 급락에 에너지주가 크게 밀려 지수는 혼조로 끝났다. 한국은 전날 미국 급락을 반영해 코스피가 5% 넘게 내렸다. 위험회피를 이어갈 근거도 위험선호로 돌아설 근거도 기준에 닿지 않아 중립으로 본다.",
+  "primary_reason": "어느 regime 도 주요 Trigger 를 넘지 않았다. 금요일 미국 기술주가 반등하며 위험선호 factor 가 플러스로 돌아섰고, 가장 가까운 Liquidity Stress 도 기준에 못 미친다."
+ },
+ "events": [
+  {
+   "date": "2026-12-10",
+   "title": "CPI",
+   "result": "INLINE"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "FOMC",
+   "result": "HAWKISH HIKE"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "NFP",
+   "result": "MIXED"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "PCE",
+   "result": "HOT"
+  },
+  {
+   "date": "2026-12-09",
+   "bank": "FED",
+   "decision": "HIKE",
+   "tone": "HAWKISH"
+  },
+  {
+   "date": "2026-10-29",
+   "bank": "ECB",
+   "decision": "HOLD",
+   "tone": "NEUTRAL"
+  },
+  {
+   "date": "2026-10-30",
+   "bank": "BOJ",
+   "decision": "HOLD",
+   "tone": "NEUTRAL"
+  },
+  {
+   "date": "2026-11-26",
+   "bank": "BOK",
+   "decision": "HIKE",
+   "tone": "HAWKISH"
+  }
+ ],
+ "news": [
+  {
+   "title": "[속보] 또 '검은 금요일'…코스피, 5.36% 급락한 5064.32 마감",
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "sentiment": -55,
+   "summary": "코스피가 5.36% 급락한 5064.32 로 마감했다(제목)."
+  },
+  {
+   "title": "[속보] 뉴욕증시, 고물가·긴축 우려에 일제히 약 3% 급락",
+   "themes": [
+    "inflation",
+    "rates",
+    "ai"
+   ],
+   "sentiment": -50,
+   "summary": "고물가에 따른 추가 금리 인상 우려와 AI 인프라 투자 불안이 겹쳐 뉴욕 3대 지수가 약 3% 급락했다."
+  },
+  {
+   "title": "“내 주식 녹아내린 이유였네”…AI 데이터센터 곳곳서 공사중단",
+   "themes": [
+    "ai"
+   ],
+   "sentiment": -40,
+   "summary": "엔스케일이 자금난으로 앤트로픽용 미국 데이터센터 건설을 멈추는 등 AI 성장의 자금 조달 구조가 흔들린다."
+  },
+  {
+   "title": "[속보] 美 AI 자금난 공포에 코스피 4%대 급락…삼전 4%·하이닉스 6% ‘뚝’",
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "sentiment": -45,
+   "summary": "미국 AI 자금난 우려에 코스피가 4%대 급락했고 삼성전자 4% · SK하이닉스 6% 내렸다(제목)."
+  },
+  {
+   "title": "이젠 돈줄 말라 못 짓는다…AI 인프라 신용위기 확산",
+   "themes": [
+    "ai",
+    "rates"
+   ],
+   "sentiment": -40,
+   "summary": "자금 조달이 막혀 AI 인프라를 짓지 못하는 신용 경색이 퍼지고 있다는 분석이다(제목)."
+  },
+  {
+   "title": "[개장시황] 코스피, 4% 하락에 매도 사이드카…엔스케일 리스크에 '흔들'",
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "sentiment": -45,
+   "summary": "엔스케일 리스크에 코스피가 4% 내리며 프로그램 거래 제한 장치가 발동했다(제목)."
+  },
+  {
+   "title": "AI 위기에 짓눌린 K반도체株 … 외국인 5주만에 순매도 최대",
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "sentiment": -40,
+   "summary": "AI 순환금융 우려에 삼성전자가 5.89% 내렸고 외국인이 반도체를 5주 만에 가장 많이 내다 팔았다."
+  },
+  {
+   "title": "AI 투자 불안에 코스피 ‘와르르’…5%대 폭락에 5000선도 ‘위태’",
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "sentiment": -45,
+   "summary": "AI 투자 불안에 코스피가 5%대 폭락하며 5000선도 위태로워졌다(제목)."
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-25",
+ "removed": [],
+ "refetched": [],
+ "adopted": [
+  {
+   "from": "marketpulse/data/inputs/2026-12-26",
+   "fetched": "2026-12-26 00:02~01:51Z · 2026-12-28 02:00~02:20Z",
+   "series": "basket 38종(MU · ASML · MSFT · GOOGL · META 등) · universe IRON_ORE",
+   "reason": "12/25 00:02~01:34Z 첫 두 번 수집에서 Yahoo 429 로 basket 38종이 빠졌다(PARTIAL 저장). `collector adopt` 로 나중 날짜 폴더의 계열을 가져왔다. 12/25 07:30 KST 뒤의 봉은 PIT 컷이 자른다. 미국 12/25 휴장이라 12/24 뒤 미국 봉은 없다."
+  },
+  {
+   "from": "marketpulse/data/inputs/2026-12-29",
+   "fetched": "2026-12-29 00:02~00:29Z",
+   "series": [
+    "US2Y",
+    "TIPS5Y",
+    "TIPS10Y"
+   ],
+   "reason": "FRED(DGS2 · DFII5 · DFII10) 가 12/22 뒤 관측을 성탄 연휴로 늦게 올렸다(12/28 미국 시간 게시). PIT 컷은 공급처 규칙(관측일 다음 평일 22:00Z)을 쓰므로 12/23 관측(규칙상 12/24 22:00Z 공개)이 들어가고 그 뒤는 잘린다. 주의: 실제 FRED 게시는 규칙보다 늦었다 — 그날 07:30 에 실시간으로는 이 값을 받을 수 없었다. 값 자체는 시장 관측치(국채 수익률)이고 Yahoo US5Y · US10Y 도 같은 날 봉이 있었다."
+  }
+ ],
+ "kept_same_day_fetch": [
+  {
+   "series": [
+    "HSTECH",
+    "CHINEXT",
+    "CSI300_ETF"
+   ],
+   "reason": "공급처 응답에 12/21 일봉이 없다(12/24 와 같은 공급처 결측). 다시 받아도 메워지지 않아 그대로 두고 비워 둔다 — 보간하지 않는다."
+  }
+ ],
+ "futures_check": "선물은 CME 성탄 휴장 구간(12/24 18:15Z ~ 12/27 23:00Z)에 받아 컷오프 이후 실시간가가 섞이지 않았다.",
+ "post_check_2026-12-29": "저장 뒤 대조에서 문제를 찾았다(저장본은 고치지 않았다 — 정정은 사용자 승인 뒤 archive correct 로). 12/25 00:02Z 수집분의 선물 12/24 봉이 장중 값이었다: BRENT 88.22(보도 · 12/26 · 12/29 수집분 마감가 90.80), NATGAS 3.125(→3.444), ALUMINUM 2644.5(→2735.5), COPPER 5.5135(→5.455), SILVER 42.753(→42.424) 등. 컷오프 이후 정보가 섞인 것이 아니라 공급처가 마감 전 값을 준 것이다(마감가는 컷오프 전에 나와 있었다). regime(NEUTRAL · 공식 Neutral / Mixed)은 같지만 유가 탭 · Inflation factor(+0.05, 마감가로는 +0.27) 가 달라진다."
+}

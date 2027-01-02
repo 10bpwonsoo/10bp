@@ -1,0 +1,398 @@
+{
+ "snapshot_date": "2026-12-11",
+ "market_date": "2026-12-10",
+ "cutoff": "2026-12-11T07:30:00+09:00",
+ "transition": {
+  "kind": "entry",
+  "from": "Neutral / Mixed",
+  "to": "Policy Driven",
+  "exit_streak": 0,
+  "exit_required": 1,
+  "entry_streak": 1,
+  "entry_required": 1,
+  "support_today": "NA",
+  "support_reasons": [
+   "그날 선택이 곧 공식 regime 이다 — 이탈 · 진입 확인 일수를 두지 않는다(2026-11-20 Daily Snapshot~)"
+  ]
+ },
+ "recent_daily_states": [
+  {
+   "date": "2026-12-04",
+   "candidate": "Liquidity Stress / Risk-Off",
+   "official": "Liquidity Stress / Risk-Off",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-07",
+   "candidate": "Policy Driven",
+   "official": "Policy Driven",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-08",
+   "candidate": "Neutral / Mixed",
+   "official": "Neutral / Mixed",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-09",
+   "candidate": "Neutral / Mixed",
+   "official": "Neutral / Mixed",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-10",
+   "candidate": "Policy Driven",
+   "official": "Policy Driven",
+   "support": "NA"
+  }
+ ],
+ "factors_prev_vs_today": {
+  "RiskAppetite": {
+   "prev": 0.25,
+   "today": -1.43
+  },
+  "Liquidity": {
+   "prev": 0.75,
+   "today": -0.05
+  },
+  "Rates": {
+   "prev": 0.2,
+   "today": -1.26
+  },
+  "Inflation": {
+   "prev": 0.66,
+   "today": -0.86
+  },
+  "Credit": {
+   "prev": -0.56,
+   "today": 0.44
+  }
+ },
+ "today_drivers": [
+  {
+   "label": "LONG-END RATES",
+   "direction": "down",
+   "strength": -0.74,
+   "why": "장기금리 하락이 듀레이션 자산을 지지한다.",
+   "evidence": [
+    {
+     "label": "US 10Y Yield",
+     "z": -1.6,
+     "display": "-9.0bp"
+    },
+    {
+     "label": "US 30Y Yield",
+     "z": -1.4,
+     "display": ""
+    },
+    {
+     "label": "US 10Y Real Yield (TIPS)",
+     "z": -1.5,
+     "display": "-7.0bp"
+    },
+    {
+     "label": "US 10Y Breakeven",
+     "z": -0.7,
+     "display": ""
+    }
+   ]
+  },
+  {
+   "label": "CREDIT STRESS",
+   "direction": "up",
+   "strength": 0.68,
+   "why": "주식 약세가 단순 차익실현이 아니라 금융여건 악화와 동반되고 있다.",
+   "evidence": [
+    {
+     "label": "US HY OAS",
+     "z": 0.5,
+     "display": "(5일)"
+    },
+    {
+     "label": "VIX",
+     "z": 1.9,
+     "display": "+26.53%"
+    },
+    {
+     "label": "S&P 500",
+     "z": -2.2,
+     "display": "-2.91%"
+    }
+   ]
+  },
+  {
+   "label": "EQUITY DIRECTION",
+   "direction": "down",
+   "strength": -0.61,
+   "why": "미국·한국 지수가 같이 밀린다 — 개별 요인이 아니라 베타다.",
+   "evidence": [
+    {
+     "label": "S&P 500",
+     "z": -2.2,
+     "display": "-2.91%"
+    },
+    {
+     "label": "Nasdaq 100",
+     "z": -1.6,
+     "display": "-3.25%"
+    },
+    {
+     "label": "Russell 2000",
+     "z": -2.3,
+     "display": "-2.99%"
+    },
+    {
+     "label": "KOSPI",
+     "z": 0.7,
+     "display": ""
+    }
+   ]
+  },
+  {
+   "label": "US DOLLAR",
+   "direction": "up",
+   "strength": 0.63,
+   "why": "달러 강세 — 글로벌 위험자산과 원화 자산에 역풍.",
+   "evidence": [
+    {
+     "label": "달러 인덱스",
+     "z": 2.9,
+     "display": "+0.97%"
+    },
+    {
+     "label": "USD/KRW",
+     "z": 0.8,
+     "display": ""
+    },
+    {
+     "label": "USD/JPY",
+     "z": 0.6,
+     "display": ""
+    }
+   ]
+  },
+  {
+   "label": "VOLATILITY",
+   "direction": "up",
+   "strength": 0.37,
+   "why": "주식·채권 변동성이 같이 오른다 — 포지션 축소 압력이 자산군을 넘어 번진다.",
+   "evidence": [
+    {
+     "label": "VIX",
+     "z": 1.9,
+     "display": "+26.53%"
+    },
+    {
+     "label": "MOVE 채권변동성",
+     "z": -0.9,
+     "display": "(5일)"
+    },
+    {
+     "label": "VIX − S&P 실현변동성",
+     "z": 1.6,
+     "display": "(5일)"
+    }
+   ]
+  }
+ ],
+ "key_variables": [
+  {
+   "label": "달러 인덱스",
+   "z": 2.9,
+   "change": "+0.97%"
+  },
+  {
+   "label": "Financials",
+   "z": -2.5,
+   "change": "-2.72%"
+  },
+  {
+   "label": "Russell 2000",
+   "z": -2.3,
+   "change": "-2.99%"
+  },
+  {
+   "label": "S&P 500",
+   "z": -2.2,
+   "change": "-2.91%"
+  }
+ ],
+ "cross_asset_z": [
+  {
+   "asset": "Equity",
+   "instrument": "S&P 500",
+   "z": -2.2,
+   "arrow": "↓↓"
+  },
+  {
+   "asset": "Rates",
+   "instrument": "US 10Y Yield",
+   "z": -1.6,
+   "arrow": "↓"
+  },
+  {
+   "asset": "Credit",
+   "instrument": "US HY OAS",
+   "z": 0.5,
+   "arrow": "→"
+  },
+  {
+   "asset": "Volatility",
+   "instrument": "VIX",
+   "z": 1.9,
+   "arrow": "↑"
+  },
+  {
+   "asset": "USD",
+   "instrument": "달러 인덱스",
+   "z": 2.9,
+   "arrow": "↑↑"
+  },
+  {
+   "asset": "Oil",
+   "instrument": "브렌트 원유",
+   "z": null,
+   "arrow": "?"
+  },
+  {
+   "asset": "Gold",
+   "instrument": "금",
+   "z": -0.8,
+   "arrow": "→"
+  }
+ ],
+ "equity_broad_risk_on_basis": {
+  "us": {
+   "status": null,
+   "score": null
+  },
+  "kr": {
+   "status": null,
+   "score": null
+  }
+ },
+ "selection_today": {
+  "selected": null,
+  "commentary": null,
+  "primary_reason": null
+ },
+ "events": [
+  {
+   "date": "2026-12-10",
+   "title": "CPI",
+   "result": "INLINE"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "FOMC",
+   "result": "HAWKISH HIKE"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "NFP",
+   "result": "MIXED"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "PCE",
+   "result": "HOT"
+  },
+  {
+   "date": "2026-12-09",
+   "bank": "FED",
+   "decision": "HIKE",
+   "tone": "HAWKISH"
+  },
+  {
+   "date": "2026-10-29",
+   "bank": "ECB",
+   "decision": "HOLD",
+   "tone": "NEUTRAL"
+  },
+  {
+   "date": "2026-10-30",
+   "bank": "BOJ",
+   "decision": "HOLD",
+   "tone": "NEUTRAL"
+  },
+  {
+   "date": "2026-11-26",
+   "bank": "BOK",
+   "decision": "HIKE",
+   "tone": "HAWKISH"
+  }
+ ],
+ "news": [
+  {
+   "title": "[속보] 뉴욕증시, 고물가·긴축 우려에 일제히 약 3% 급락",
+   "themes": [
+    "inflation",
+    "rates"
+   ],
+   "sentiment": -50,
+   "summary": "높은 물가와 긴축 우려에 뉴욕 3대 지수가 일제히 약 3% 급락했다(제목)."
+  },
+  {
+   "title": "데이터센터 공사 중단 소식에…美반도체지수 4.69% 급락",
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "sentiment": -45,
+   "summary": "데이터센터 공사 중단 소식에 미국 반도체지수가 4.69% 급락했다(제목)."
+  },
+  {
+   "title": "AI 투자 불안·추가 긴축 우려에 급락…나스닥 3.03% 밀려 [뉴욕증시 브리핑]",
+   "themes": [
+    "ai",
+    "rates"
+   ],
+   "sentiment": -45,
+   "summary": "AI 투자 불안과 추가 긴축 우려에 나스닥이 3.03% 밀렸다(제목)."
+  },
+  {
+   "title": "엔스케일 AI 데이터센터 건설 중단 충격…엔비디아 연중 최저가 근접 [월가 업&다운]",
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "sentiment": -45,
+   "summary": "엔스케일의 AI 데이터센터 건설 중단 충격에 엔비디아가 연중 최저가에 가까워졌다(제목)."
+  },
+  {
+   "title": "AI 투자 제동에 고금리까지…다우 1400P 급락 전환 [월가 업&다운]",
+   "themes": [
+    "ai",
+    "rates"
+   ],
+   "sentiment": -35,
+   "summary": "AI 투자 제동과 고금리 우려가 겹치며 다우가 1400포인트 급락으로 돌아섰다(제목)."
+  },
+  {
+   "title": "브로드컴, 매출 전망 시장 예상 상회…AI 반도체 약진",
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "sentiment": 30,
+   "summary": "브로드컴의 매출 가이던스가 시장 예상을 웃돌아 AI 반도체의 강세가 확인됐다(제목)."
+  },
+  {
+   "title": "한숨 돌린 개미들…삼성전자 4%·SK하이닉스 6% 동반 급등",
+   "themes": [
+    "semiconductor"
+   ],
+   "sentiment": 35,
+   "summary": "삼성전자가 4%, SK하이닉스가 6% 함께 급등했다(제목)."
+  },
+  {
+   "title": "[속보] 코스피 3.10% 오른 5424.35 개장",
+   "themes": [
+    "semiconductor"
+   ],
+   "sentiment": 35,
+   "summary": "코스피가 3.10% 오른 5424.35에 개장했다(제목)."
+  }
+ ]
+}

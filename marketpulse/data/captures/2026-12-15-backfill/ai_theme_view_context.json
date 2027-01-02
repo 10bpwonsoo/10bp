@@ -1,0 +1,798 @@
+{
+ "as_of_utc": "2026-12-14T22:30:00Z",
+ "ai_trade_regime": {
+  "label": "AI TRADE MIXED",
+  "label_ko": "AI 혼조",
+  "subtitle": "AI TRADE MIXED / FUNDAMENTALS WEAK",
+  "implication": "절대·상대·breadth·뉴스 중 어느 것도 뚜렷하지 않다. 판정을 미루고 전환 조건을 본다.",
+  "signal_strength": "MODERATE",
+  "dominant_driver": "broad_risk_off",
+  "runner_up": "ai_fundamental_stress"
+ },
+ "status_strip": [
+  {
+   "label": "Narrative",
+   "value": "NEUTRAL−",
+   "detail": "AI 뉴스 톤 -9",
+   "meaning": "뉴스·AI 투자 스토리가 소폭 부정"
+  },
+  {
+   "label": "AI Relative Strength",
+   "value": "NEUTRAL",
+   "detail": "Nasdaq 대비 5일 상대 z +0.2σ",
+   "meaning": "AI 가 시장과 같은 걸음"
+  },
+  {
+   "label": "Price",
+   "value": "FLAT",
+   "detail": "바스켓 +0.1σ",
+   "meaning": "가격은 아직 방향을 찍지 않음"
+  },
+  {
+   "label": "Semiconductor Confirm.",
+   "value": "WEAK",
+   "detail": "반도체·인프라 데이터가 AI 내러티브를 확인하지 못한다.",
+   "meaning": "반도체 펀더멘털 확인 약함"
+  },
+  {
+   "label": "AI Infra",
+   "value": "WEAK",
+   "detail": "데이터센터 인프라·전력·네트워킹 세그먼트의 1주 상대 %p",
+   "meaning": "AI 인프라 관련 가격 confirmation 약함"
+  },
+  {
+   "label": "Software",
+   "value": "WEAK",
+   "detail": "소프트웨어 1주 상대 -1.0%p",
+   "meaning": "소프트웨어는 AI 랠리에서 뒤처짐"
+  },
+  {
+   "label": "Breadth",
+   "value": "STABLE",
+   "detail": "바스켓 32종목 중 20일선 위 34% · 5일선 위 16% · 오늘 상승 38% · 20일선 상회 비율 1주 +6%p (유지)",
+   "meaning": "참여 종목 수 유지"
+  },
+  {
+   "label": "Macro",
+   "value": "NEUTRAL",
+   "detail": "AI 가 약세가 아니다(보합) — 설명할 약세가 없다. 매크로 0/0 요인이 같은 방향.",
+   "meaning": "매크로가 AI 가격을 설명하지 않음"
+  },
+  {
+   "label": "Fundamental Confirmation",
+   "value": "WEAK",
+   "detail": "반도체·인프라 데이터가 AI 내러티브를 확인하지 못한다.",
+   "meaning": "펀더멘털이 약해지고 있음"
+  }
+ ],
+ "ai_vs_nasdaq": {
+  "basket_ret_1d": -0.1,
+  "basket_ret_5d": -2.2,
+  "basket_ret_21d": -13.1,
+  "ndx_ret_5d": -1.9,
+  "rel_5d_pp": -0.4,
+  "rel_z_5d": 0.2,
+  "verdict": "inline"
+ },
+ "drivers": [
+  {
+   "driver": "Macro / Rates",
+   "score": 12.0,
+   "strength": "WEAK",
+   "status": "UNCONFIRMED",
+   "why": "증거가 약하다(|+12| < 25)."
+  },
+  {
+   "driver": "Broad Risk-Off",
+   "score": -44.0,
+   "strength": "MODERATE",
+   "status": "UNCONFIRMED",
+   "why": "AI 바스켓이 평탄하다(+0.1σ) — 방향이 아직 가격에 안 찍혔다."
+  },
+  {
+   "driver": "Semiconductor Cycle",
+   "score": -5.0,
+   "strength": "WEAK",
+   "status": "UNCONFIRMED",
+   "why": "증거가 약하다(|-5| < 25)."
+  },
+  {
+   "driver": "AI Narrative",
+   "score": -30.0,
+   "strength": "MODERATE",
+   "status": "UNCONFIRMED",
+   "why": "AI 바스켓이 평탄하다(+0.1σ) — 방향이 아직 가격에 안 찍혔다."
+  },
+  {
+   "driver": "AI-specific Fundamental Stress",
+   "score": 43.0,
+   "strength": "MODERATE",
+   "status": "UNCONFIRMED",
+   "why": "AI 바스켓이 평탄하다(+0.1σ) — 방향이 아직 가격에 안 찍혔다."
+  }
+ ],
+ "driver_verdict": {
+  "gap": "AI IN LINE WITH MARKET",
+  "gap_value": "-0.4%p vs Nasdaq · 1W",
+  "primary": null,
+  "primary_status": null
+ },
+ "leadership_groups": [
+  {
+   "group": "Semiconductors / Compute",
+   "ret_5d": -0.7,
+   "rel_5d": 1.2,
+   "ret_21d": -19.0,
+   "role": "leader"
+  },
+  {
+   "group": "Memory",
+   "ret_5d": -0.9,
+   "rel_5d": 1.0,
+   "ret_21d": -12.0,
+   "role": "strong"
+  },
+  {
+   "group": "Hyperscalers",
+   "ret_5d": -1.9,
+   "rel_5d": -0.0,
+   "ret_21d": -10.3,
+   "role": "neutral"
+  },
+  {
+   "group": "Networking / Infrastructure",
+   "ret_5d": -6.8,
+   "rel_5d": -4.9,
+   "ret_21d": -20.6,
+   "role": "laggard"
+  },
+  {
+   "group": "Power / Data Center",
+   "ret_5d": -2.0,
+   "rel_5d": -0.1,
+   "ret_21d": -9.1,
+   "role": "neutral"
+  },
+  {
+   "group": "Software / Application",
+   "ret_5d": -1.0,
+   "rel_5d": 0.9,
+   "ret_21d": -8.0,
+   "role": "strong"
+  },
+  {
+   "group": "Korea AI Supply Chain",
+   "ret_5d": -4.5,
+   "rel_5d": -2.8,
+   "ret_21d": 3.5,
+   "role": "lagging"
+  }
+ ],
+ "leadership_read": "Semiconductors / Compute · Memory가 Nasdaq 을 실제로 outperform 해 AI 내부 leadership 은 Semiconductors / Compute · Memory에 있습니다. Semiconductors / Compute는 실제로 outperform 하지만 breadth 가 좁아 소수 종목이 끄는 상대강도입니다. Networking / Infrastructure는 단기·중기 상대성과와 breadth 가 함께 약해 가장 구조적인 laggard 입니다.",
+ "breadth": {
+  "above_ma20_pct": 34.0,
+  "change_1w_pts": 6.0,
+  "advancing_pct": 38.0,
+  "trend": "stable",
+  "narrowing_with_index_up": false,
+  "by_group": {
+   "semis_compute": 33.0,
+   "memory": 50.0,
+   "hyperscalers": 20.0,
+   "networking_infra": 17.0,
+   "power_datacenter": 40.0,
+   "software_app": 50.0,
+   "korea_ai": 62.0
+  },
+  "read": "단기 모멘텀은 과반의 AI 종목에서 약화됐지만, 20일선 기준으로도 과반이 추세를 잃어 단기 충격이 중기 추세 훼손으로 번지고 있습니다. Memory · Software / Application은 아직 중기 breadth 가 상대적으로 견조한 반면, Hyperscalers · Networking / Infrastructure는 내부 참여도가 크게 약해져 있습니다. 20DMA breadth 가 과반을 회복하는지가 다음 핵심 확인 포인트입니다."
+ },
+ "narrative": {
+  "news_tone": -9.0,
+  "news_count": 15,
+  "news_momentum": -41.0,
+  "quadrant": "UNCLEAR",
+  "sentence": "뉴스 톤 -9 / 가격 +0.1σ — 한쪽이 방향을 안 찍어 2×2 에 놓지 못한다.",
+  "topics": [
+   {
+    "topic": "AI Capex",
+    "count": 1,
+    "tone": 10.0
+   },
+   {
+    "topic": "GPU Demand",
+    "count": 0,
+    "tone": null
+   },
+   {
+    "topic": "Hyperscaler Spending",
+    "count": 5,
+    "tone": -18.0
+   },
+   {
+    "topic": "Monetization",
+    "count": 0,
+    "tone": null
+   },
+   {
+    "topic": "Competition",
+    "count": 0,
+    "tone": null
+   },
+   {
+    "topic": "Regulation / Safety",
+    "count": 0,
+    "tone": null
+   },
+   {
+    "topic": "Valuation / Funding",
+    "count": 1,
+    "tone": 20.0
+   }
+  ]
+ },
+ "macro": {
+  "verdict": "not_weak",
+  "sentence": "AI 가 약세가 아니다(보합) — 설명할 약세가 없다. 매크로 0/0 요인이 같은 방향.",
+  "rows": [
+   {
+    "factor": "Rates (US 10Y)",
+    "z": -0.9,
+    "status": "NEUTRAL"
+   },
+   {
+    "factor": "Real Yield (TIPS 10Y)",
+    "z": -1.1,
+    "status": "NEUTRAL"
+   },
+   {
+    "factor": "USD (DXY)",
+    "z": 1.4,
+    "status": "NEUTRAL"
+   },
+   {
+    "factor": "VIX",
+    "z": 0.4,
+    "status": "NEUTRAL"
+   },
+   {
+    "factor": "HY OAS",
+    "z": 0.9,
+    "status": "NEUTRAL"
+   },
+   {
+    "factor": "S&P 500",
+    "z": -1.2,
+    "status": "NEUTRAL"
+   }
+  ]
+ },
+ "ai_specific_stress": {
+  "level": "MODERATE",
+  "score": 3,
+  "max": 8,
+  "components": [
+   {
+    "c": "AI vs Nasdaq 상대 모멘텀(5일 z)",
+    "value": "+0.2σ",
+    "points": 0
+   },
+   {
+    "c": "반도체 상대 강도(5일 z)",
+    "value": "+0.5σ",
+    "points": 0
+   },
+   {
+    "c": "하이퍼스케일러 20일선 상회 비율",
+    "value": "20%",
+    "points": 2
+   },
+   {
+    "c": "AI 뉴스 톤",
+    "value": "-9",
+    "points": 1
+   }
+  ]
+ },
+ "fundamental_confirmation": {
+  "level": "WEAK",
+  "confirming": [],
+  "lagging": [
+   "Compute / Accelerator",
+   "Memory / HBM",
+   "Foundry",
+   "Advanced Packaging",
+   "Equipment"
+  ],
+  "sentence": "반도체·인프라 데이터가 AI 내러티브를 확인하지 못한다."
+ },
+ "semiconductor_confirmation": [
+  {
+   "area": "Compute / Accelerator",
+   "status": "MIXED",
+   "detail": "가격 → · 상대 ↑ · breadth ↓↓ · 뉴스 → · EPS ?"
+  },
+  {
+   "area": "Memory / HBM",
+   "status": "NEUTRAL",
+   "detail": "가격 → · 상대 → · breadth → · 뉴스 ↑ · EPS ?"
+  },
+  {
+   "area": "Commodity Memory",
+   "status": "UNCONFIRMED",
+   "detail": "잴 계열이 없다"
+  },
+  {
+   "area": "Foundry",
+   "status": "MIXED",
+   "detail": "가격 ↓↓ · 상대 ↓ · breadth ↓↓ · 뉴스 ↑ · EPS ?"
+  },
+  {
+   "area": "Advanced Packaging",
+   "status": "MIXED",
+   "detail": "가격 ↓↓ · 상대 ↓ · breadth ↓↓ · 뉴스 ↑ · EPS ?"
+  },
+  {
+   "area": "Equipment",
+   "status": "MIXED",
+   "detail": "가격 ↓↓ · 상대 ↓ · breadth ↓↓ · 뉴스 ↑ · EPS ?"
+  }
+ ],
+ "transmission_chain": [
+  {
+   "stage": "AI Narrative",
+   "status": "MIXED",
+   "score": -22.0,
+   "evidence": "AI 뉴스 톤 -9 (15건)"
+  },
+  {
+   "stage": "Hyperscaler Capex",
+   "status": "STABLE",
+   "score": -3.0,
+   "evidence": "driver 톤 -4 · Hyperscalers / Cloud 상대 z +0.1σ"
+  },
+  {
+   "stage": "GPU / Compute",
+   "status": "STABLE",
+   "score": 13.0,
+   "evidence": "Compute / GPU 상대 z +0.7σ · 펀더멘털 -6"
+  },
+  {
+   "stage": "HBM",
+   "status": "STRONG",
+   "score": 60.0,
+   "evidence": "메모리 데이터 HBM3E_CONTRACT STRONG, HBM4_CONTRACT STRONG · driver 톤 –"
+  },
+  {
+   "stage": "Commodity Memory",
+   "status": "UNCONFIRMED",
+   "score": null,
+   "evidence": "메모리 데이터 DRAM_SPOT N/A, DDR5_SPOT N/A, NAND_SPOT N/A, DXI N/A"
+  },
+  {
+   "stage": "Foundry / Packaging",
+   "status": "STABLE",
+   "score": 5.0,
+   "evidence": "Foundry 상대 z -0.2σ · 펀더멘털 +15 · Advanced Packaging 상대 z +0.0σ · 펀더멘털 +15"
+  },
+  {
+   "stage": "Semiconductor Equipment",
+   "status": "STABLE",
+   "score": 1.0,
+   "evidence": "Semiconductor Equipment 상대 z -0.3σ · 펀더멘털 +15"
+  },
+  {
+   "stage": "Data Center Infrastructure",
+   "status": "MIXED",
+   "score": -7.0,
+   "evidence": "Data Center Infrastructure 상대 z -0.6σ · 펀더멘털 -6 · Power / Cooling 상대 z -0.2σ · 펀더멘털 +15"
+  },
+  {
+   "stage": "EPS Revision",
+   "status": "UNCONFIRMED",
+   "score": null,
+   "evidence": "컨센서스 없음 — EPS revision 은 아직 못 잰다"
+  }
+ ],
+ "value_chain_snapshot": {
+  "fundamentals": "Weak",
+  "fundamentals_ko": "약화",
+  "price_leadership": "GPU / Compute / HBM",
+  "semi_confirmation": "확인 영역 없음",
+  "key_gap": "뚜렷한 괴리 없음",
+  "read": "AI 펀더멘털은 약화이고 현재 확인은 HBM에 가장 집중"
+ },
+ "expectation_gap": [
+  {
+   "segment": "Compute / GPU",
+   "market_pricing": 38.0,
+   "fundamental": 47.0,
+   "note": "비교적 확인된 움직임"
+  },
+  {
+   "segment": "Memory / HBM",
+   "market_pricing": 40.0,
+   "fundamental": 78.0,
+   "note": "펀더멘털 대비 가격 반영이 제한적이다"
+  },
+  {
+   "segment": "Foundry",
+   "market_pricing": 23.0,
+   "fundamental": 58.0,
+   "note": "펀더멘털 대비 가격 반영이 제한적이다"
+  },
+  {
+   "segment": "Semiconductor Equipment",
+   "market_pricing": 22.0,
+   "fundamental": 58.0,
+   "note": "펀더멘털 대비 가격 반영이 제한적이다"
+  },
+  {
+   "segment": "Advanced Packaging",
+   "market_pricing": 25.0,
+   "fundamental": 58.0,
+   "note": "펀더멘털 대비 가격 반영이 제한적이다"
+  },
+  {
+   "segment": "Networking",
+   "market_pricing": 40.0,
+   "fundamental": 47.0,
+   "note": "비교적 확인된 움직임"
+  },
+  {
+   "segment": "Hyperscalers / Cloud",
+   "market_pricing": 30.0,
+   "fundamental": 47.0,
+   "note": "펀더멘털 대비 가격 반영이 제한적이다"
+  },
+  {
+   "segment": "Data Center Infrastructure",
+   "market_pricing": 18.0,
+   "fundamental": 47.0,
+   "note": "펀더멘털 대비 가격 반영이 제한적이다"
+  },
+  {
+   "segment": "Power / Cooling",
+   "market_pricing": 57.0,
+   "fundamental": 58.0,
+   "note": "비교적 확인된 움직임"
+  },
+  {
+   "segment": "AI Software / Applications",
+   "market_pricing": 36.0,
+   "fundamental": 65.0,
+   "note": "펀더멘털 대비 가격 반영이 제한적이다"
+  }
+ ],
+ "what_matters": [
+  {
+   "item": "Hyperscaler Capex 증가율이 유지되는가",
+   "status": "WATCH",
+   "current": "-2.6"
+  },
+  {
+   "item": "AI rally 가 Software / Infra 까지 broaden 되는가",
+   "status": "WATCH",
+   "current": "-0.4"
+  },
+  {
+   "item": "장기금리 상승에도 AI relative strength 가 유지되는가",
+   "status": "CONFIRMING",
+   "current": "+0.2"
+  },
+  {
+   "item": "AI breadth(20일선 상회)가 회복되는가",
+   "status": "CONFIRMING",
+   "current": "+6.0"
+  },
+  {
+   "item": "하이퍼스케일러가 동반 약세에서 벗어나는가",
+   "status": "WATCH",
+   "current": "-3.0"
+  }
+ ],
+ "ai_sentiment_greed_fear": {
+  "index": 44.0,
+  "state": "NEUTRAL",
+  "components": [
+   {
+    "component": "NARRATIVE",
+    "score": 44.0,
+    "state": "NEUTRAL",
+    "read": "AI 뉴스 흐름은 중립적"
+   },
+   {
+    "component": "PRICE",
+    "score": 43.0,
+    "state": "NEUTRAL",
+    "read": "가격 확인은 아직 제한적"
+   },
+   {
+    "component": "BREADTH",
+    "score": 30.0,
+    "state": "FEAR",
+    "read": "참여 종목이 매우 좁음"
+   },
+   {
+    "component": "FUNDAMENTALS",
+    "score": 58.0,
+    "state": "NEUTRAL",
+    "read": "펀더멘털 확인은 부분적"
+   },
+   {
+    "component": "MACRO",
+    "score": 46.0,
+    "state": "NEUTRAL",
+    "read": "매크로 환경은 중립적"
+   }
+  ]
+ },
+ "ai_news": [
+  {
+   "event": "기술·금융株 부진에 주요지수↓…오라클, 장 마감 후 실적 '상회' [뉴욕증시 브리핑]",
+   "tone": -10.0,
+   "primary_segments": [
+    "Hyperscalers / Cloud",
+    "Compute / GPU"
+   ]
+  },
+  {
+   "event": "[속보] 필라델피아 칩지수 3% 하락…오라클·마이크론 실적 앞둔 AI불안",
+   "tone": -30.0,
+   "primary_segments": [
+    "Hyperscalers / Cloud",
+    "Compute / GPU"
+   ]
+  },
+  {
+   "event": "뉴욕증시 1%대 하락…오라클 장 마감 후 강세 [월가 업&다운]",
+   "tone": -15.0,
+   "primary_segments": [
+    "Hyperscalers / Cloud",
+    "Compute / GPU"
+   ]
+  },
+  {
+   "event": "나스닥, 지난주 급락 딛고 1% 가까이 상승…앤트로픽이 주도 [월가 업&다운]",
+   "tone": 25.0,
+   "primary_segments": []
+  },
+  {
+   "event": "월가 IB 8곳, 앤트로픽에 매수·비중확대…씨티 \"185달러 간다\" [월가 업&다운]",
+   "tone": 30.0,
+   "primary_segments": []
+  },
+  {
+   "event": "AI보안위협에 한 달새 2배 오른 보안주…신기루일까 신대륙일까",
+   "tone": 10.0,
+   "primary_segments": []
+  }
+ ],
+ "us_ai_stocks_largest_moves": [
+  {
+   "name": "Broadcom",
+   "segments": [
+    "compute",
+    "networking"
+   ],
+   "ret_5d": 12.2,
+   "rel_5d": 14.1,
+   "overall": "MIXED"
+  },
+  {
+   "name": "AppLovin",
+   "segments": [
+    "software"
+   ],
+   "ret_5d": 11.0,
+   "rel_5d": 12.9,
+   "overall": "STRONG"
+  },
+  {
+   "name": "Cloudflare",
+   "segments": [
+    "software"
+   ],
+   "ret_5d": -14.0,
+   "rel_5d": -12.1,
+   "overall": "UNCONFIRMED"
+  },
+  {
+   "name": "Micron",
+   "segments": [
+    "memory_hbm"
+   ],
+   "ret_5d": 9.1,
+   "rel_5d": 11.0,
+   "overall": "UNCONFIRMED"
+  },
+  {
+   "name": "Credo",
+   "segments": [
+    "networking"
+   ],
+   "ret_5d": -11.9,
+   "rel_5d": -10.0,
+   "overall": "MIXED"
+  },
+  {
+   "name": "Dell",
+   "segments": [
+    "dc_infra"
+   ],
+   "ret_5d": -10.6,
+   "rel_5d": -8.7,
+   "overall": "MIXED"
+  },
+  {
+   "name": "Salesforce",
+   "segments": [
+    "software"
+   ],
+   "ret_5d": -8.7,
+   "rel_5d": -6.8,
+   "overall": "UNCONFIRMED"
+  },
+  {
+   "name": "Lam Research",
+   "segments": [
+    "equipment"
+   ],
+   "ret_5d": -8.4,
+   "rel_5d": -6.5,
+   "overall": "UNCONFIRMED"
+  }
+ ],
+ "korea_ai_semis_stocks": [
+  {
+   "name": "SK하이닉스",
+   "segments": [
+    "memory_hbm"
+   ],
+   "ret_5d": -3.5,
+   "rel_5d": -1.7,
+   "ret_21d": -0.2,
+   "overall": "UNCONFIRMED"
+  },
+  {
+   "name": "삼성전자",
+   "segments": [
+    "memory_hbm"
+   ],
+   "ret_5d": -5.4,
+   "rel_5d": -3.6,
+   "ret_21d": -14.8,
+   "overall": "UNCONFIRMED"
+  },
+  {
+   "name": "한미반도체",
+   "segments": [
+    "equipment",
+    "packaging"
+   ],
+   "ret_5d": -1.6,
+   "rel_5d": 0.2,
+   "ret_21d": -9.2,
+   "overall": "UNCONFIRMED"
+  },
+  {
+   "name": "두산에너빌리티",
+   "segments": [
+    "power"
+   ],
+   "ret_5d": -1.9,
+   "rel_5d": -0.1,
+   "ret_21d": 3.7,
+   "overall": "UNCONFIRMED"
+  },
+  {
+   "name": "LS ELECTRIC",
+   "segments": [
+    "power"
+   ],
+   "ret_5d": -6.0,
+   "rel_5d": -4.2,
+   "ret_21d": 16.7,
+   "overall": "UNCONFIRMED"
+  },
+  {
+   "name": "효성중공업",
+   "segments": [
+    "power"
+   ],
+   "ret_5d": -6.5,
+   "rel_5d": -4.8,
+   "ret_21d": 13.7,
+   "overall": "UNCONFIRMED"
+  },
+  {
+   "name": "HD현대일렉트릭",
+   "segments": [
+    "power"
+   ],
+   "ret_5d": -8.1,
+   "rel_5d": -6.3,
+   "ret_21d": 22.8,
+   "overall": "UNCONFIRMED"
+  }
+ ],
+ "ai_regime_read": "AI 펀더멘털은 약해지고 있지만 가격·breadth 의 확인은 엇갈립니다. Compute / GPU · Memory / HBM은 상대적으로 견조하지만 매크로는 방향을 정하지 않고 있습니다.",
+ "global_market_context": {
+  "market_label": "NEUTRAL",
+  "market_confidence": 40.0,
+  "thermometer": -13.0,
+  "band": "neutral",
+  "note": "Global market regime 은 맥락 입력이다 — AI 판정에는 상대 z 로만 들어간다"
+ },
+ "semiconductor_cycle": {
+  "state": "EARLY RECOVERY",
+  "composite": 22.9,
+  "components": [
+   {
+    "c": "Memory Pricing",
+    "score": -64.0
+   },
+   {
+    "c": "Spot Premium",
+    "score": 58.0
+   },
+   {
+    "c": "Contract Price",
+    "score": 100.0
+   },
+   {
+    "c": "Breadth",
+    "score": -100.0
+   },
+   {
+    "c": "HBM",
+    "score": 100.0
+   },
+   {
+    "c": "Export Nowcast",
+    "score": 69.0
+   },
+   {
+    "c": "EPS Revision",
+    "score": null
+   },
+   {
+    "c": "Equity",
+    "score": -33.0
+   },
+   {
+    "c": "Supply / Inventory News",
+    "score": null
+   }
+  ],
+  "read": "범용 DRAM 현물은 DDR5 16Gb 가 한 주 새 5.5% 내리는 등 표준 제품 모두가 약세를 이어갔고, 현물 프리미엄도 1년 범위 하단까지 좁혀졌다. 계약가는 10월분 기준 오름세이고 HBM 계약가도 강하다. SK hynix 한 달 주가가 거의 제자리로 올라와 주가 확인은 부분 확인으로 바뀌었지만, 월요일 미국 반도체가 마이크론 실적을 앞두고 크게 밀려 한국 반영은 다음 장이다."
+ },
+ "market_regime": {
+  "official": "NEUTRAL / MIXED",
+  "candidate": "Neutral / Mixed",
+  "market_read": "공식 레짐은 Neutral / Mixed이고, 오늘도 뚜렷한 방향의 후보가 없습니다."
+ },
+ "missing": [
+  "EPS revision / 컨센서스 — 종목 전부 없음",
+  "EPS revision — Advanced Packaging",
+  "EPS revision — Commodity Memory",
+  "EPS revision — Compute / Accelerator",
+  "EPS revision — Equipment",
+  "EPS revision — Foundry",
+  "EPS revision — Memory / HBM"
+ ],
+ "displayed_elsewhere": {
+  "numbers": [
+   -0.4,
+   0.2,
+   3.0,
+   34.0,
+   43.5,
+   11.5,
+   -43.6,
+   -5.0,
+   -30.4,
+   43.4
+  ],
+  "note": "화면에 이미 보이는 숫자 — 다시 나열하지 않는다"
+ }
+}

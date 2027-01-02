@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-11",
+ "snapshot_date": "2026-12-12",
+ "logic_version": "same_day_v1",
+ "observation": {
+  "candidate": "neutral",
+  "candidate_state": "NEUTRAL",
+  "raw_signal": "NEUTRAL",
+  "factors": {
+   "Growth": -0.492,
+   "Inflation": -1.171,
+   "Rates": 0.086,
+   "USD": -0.417,
+   "Liquidity": -0.849,
+   "RiskAppetite": 0.672,
+   "Credit": 1.162,
+   "Volatility": -0.16,
+   "China": -0.229
+  },
+  "equity_broad": {
+   "us": 0.116,
+   "kr": -0.273
+  }
+ },
+ "state": {
+  "logic_version": "same_day_v1",
+  "snapshot_date": "2026-12-12",
+  "date": "2026-12-11",
+  "official": "neutral",
+  "previous_official": "liquidity_stress",
+  "candidate": "neutral",
+  "candidate_state": "NEUTRAL",
+  "raw_signal": "NEUTRAL",
+  "support": "NA",
+  "support_reasons": [
+   "그날 선택이 곧 공식 regime 이다 — 이탈 · 진입 확인 일수를 두지 않는다(2026-11-20 Daily Snapshot~)"
+  ],
+  "equity": null,
+  "exit_streak": 1,
+  "exit_required": 1,
+  "exit_confirmed": true,
+  "exited_regime": "liquidity_stress",
+  "entry_regime": null,
+  "entry_streak": 0,
+  "entry_required": 1,
+  "entry_confirmed": false,
+  "changed": true,
+  "change_kind": "exit",
+  "counted": true
+ },
+ "transition_comment": {
+  "text": "금요일 미국 기술주가 반등하면서 위험선호 factor 가 -1.43 에서 +0.67 로 올라 RISK-OFF Trigger 에서 벗어났습니다. 유동성 factor 는 -0.85 로 내려왔지만 Liquidity Stress 기준에는 못 미쳐 자격을 갖춘 후보가 없습니다. 그래서 공식 레짐은 Liquidity Stress / Risk-Off 에서 벗어나 Neutral / Mixed 로 돌아갔습니다.",
+  "source": "session",
+  "generated_at": "2026-12-13T23:43:40.750262+00:00",
+  "reason": "API 호출 실패(LLM 사용 불가) — 같은 컨텍스트·프롬프트·검증으로 세션 생성"
+ },
+ "written_at": "2026-12-13T23:43:40.750312+00:00"
+}

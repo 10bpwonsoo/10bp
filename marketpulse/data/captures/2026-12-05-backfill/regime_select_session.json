@@ -1,0 +1,14 @@
+{
+ "selected_regime": "RISK_OFF",
+ "regime_confidence": 46,
+ "selection_status": "TENTATIVE",
+ "primary_reason": "위험선호 factor 가 Risk-Off 기준을 근소하게 넘었고 변동성 조건이 통과했다. 오픈AI 매출 부진과 엔비디아 보고서 지연 보도에 미국 반도체와 한국 증시가 급락해 주식은 같은 방향이지만, 신용과 달러는 위험 회피 모습이 아니다.",
+ "alternative_candidates": [],
+ "us_equity_confirmation": "PARTIAL",
+ "korea_equity_confirmation": "STRONG",
+ "global_equity_confirmation": "CONFIRMED",
+ "persistence_assessment": "직전 Daily Snapshot 의 공식 regime 은 Neutral / Mixed 다. 확인 일수를 두지 않는 규칙이라 오늘 선택한 Risk-Off 가 곧 공식 regime 이 된다. Trigger 여유가 작아 다음 거래일에 바로 바뀔 수 있다.",
+ "data_coverage": 80,
+ "selection_rationale": "자격 후보는 Risk-Off 하나다(RiskAppetite -0.86, 기준 -0.8). 보조 조건 가운데 변동성만 통과했고, 신용은 스프레드가 낮은 수준을 유지했으며 달러는 오히려 약했다. 주식은 한국에서 코스피와 코스닥이 5% 넘게 급락하고 하락 쪽 사이드카가 걸려 강하게 같은 방향이고, 미국은 Nasdaq 과 반도체가 크게 내렸지만 소형주가 버텨 부분적이다. 하락의 원인이 AI 매출과 반도체에 집중돼 있고 신용 · 달러가 따라오지 않아, 시장 전반의 위험 회피라기보다 AI 충격에 가깝다. Trigger 를 근소하게 넘었을 뿐이라 확신은 정량값보다 낮게, 상태는 잠정으로 둔다.",
+ "commentary": "목요일 오픈AI 매출이 내부 목표에 못 미친다는 보도와 엔비디아 분기보고서 지연 보도가 겹치며 미국 반도체가 급락했고, 한국은 오전 상승분을 모두 잃고 코스피와 코스닥이 5% 넘게 빠졌다. 미국 11월 고용도 예상과 달리 줄었다. 위험 회피 환경으로 보지만, 신용과 달러는 안정적이어서 AI 에 집중된 충격으로 읽히며 잠정으로 본다."
+}

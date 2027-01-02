@@ -1,0 +1,149 @@
+[
+ {
+  "title": "[속보] 뉴욕증시, 상승⋯나스닥 1.45% ↑",
+  "url": "https://m.news.nate.com/view/20261201n02514",
+  "published_at": "2026-12-01T23:59:00+09:00",
+  "publisher": "네이트 뉴스",
+  "language": "ko",
+  "timestamp_quality": "DATE",
+  "themes": [
+   "ai",
+   "semiconductor"
+  ],
+  "theme_sentiment": {
+   "ai": 20,
+   "semiconductor": 15
+  },
+  "theme_direction": {
+   "ai": "up",
+   "semiconductor": "up"
+  },
+  "sentiment": 25,
+  "impact": 55,
+  "novelty": 45,
+  "horizon": "short",
+  "event_type": "flow",
+  "reason": "11/30(현지) 뉴욕증시가 오르고 나스닥이 1.45% 상승(속보, 제목)."
+ },
+ {
+  "title": "11월 수출 1216억달러 '역대 최대'…반도체 265% 늘어(상보)",
+  "url": "https://view.asiae.co.kr/article/2026120109213890192",
+  "published_at": "2026-12-01T09:21:38+09:00",
+  "publisher": "아시아경제",
+  "language": "ko",
+  "timestamp_quality": "EXACT",
+  "themes": [
+   "semiconductor",
+   "ai"
+  ],
+  "theme_sentiment": {
+   "semiconductor": 50,
+   "ai": 20
+  },
+  "theme_direction": {
+   "semiconductor": "up",
+   "ai": "up"
+  },
+  "sentiment": 50,
+  "impact": 85,
+  "novelty": 75,
+  "horizon": "medium",
+  "event_type": "macro",
+  "reason": "11월 수출이 1216억달러로 월간 최대 — 반도체 수출이 265% 늘어 전체의 절반을 넘었다(산업통상부 잠정치)."
+ },
+ {
+  "title": "[마감시황] 코스피, 외국인 1조원대 순매수에 1.2% 상승…코스닥은 하락",
+  "url": "https://www.newspim.com/news/view/20261201000999",
+  "published_at": "2026-12-01T23:59:00+09:00",
+  "publisher": "뉴스핌",
+  "language": "ko",
+  "timestamp_quality": "DATE",
+  "themes": [
+   "semiconductor"
+  ],
+  "theme_sentiment": {
+   "semiconductor": 25
+  },
+  "theme_direction": {
+   "semiconductor": "up"
+  },
+  "sentiment": 30,
+  "impact": 65,
+  "novelty": 45,
+  "horizon": "short",
+  "event_type": "flow",
+  "reason": "외국인 1조원대 유입에 코스피가 1.2% 오르고 코스닥은 내렸다(마감시황, 제목)."
+ },
+ {
+  "title": "美 국채금리 일제히 상승…10년물 4.98%로 5% 눈앞",
+  "url": "https://m.news.nate.com/view/20261201n30091",
+  "published_at": "2026-12-01T23:59:00+09:00",
+  "publisher": "네이트 뉴스",
+  "language": "ko",
+  "timestamp_quality": "DATE",
+  "themes": [
+   "rates"
+  ],
+  "theme_sentiment": {
+   "rates": 40
+  },
+  "theme_direction": {
+   "rates": "up"
+  },
+  "sentiment": -25,
+  "impact": 60,
+  "novelty": 55,
+  "horizon": "short",
+  "event_type": "macro",
+  "reason": "미국 국채금리가 일제히 올라 10년물이 4.98% 로 5% 에 다가섰다(제목)."
+ },
+ {
+  "title": "\"18년 만에 꺼낸 '증안펀드', 코스피 방파제 될까\"",
+  "url": "https://www.betanews.net/article/view/beta202612010169",
+  "published_at": "2026-12-01T23:59:00+09:00",
+  "publisher": "베타뉴스",
+  "language": "ko",
+  "timestamp_quality": "DATE",
+  "themes": [
+   "korea_governance"
+  ],
+  "theme_sentiment": {
+   "korea_governance": 15
+  },
+  "theme_direction": {
+   "korea_governance": "up"
+  },
+  "sentiment": 10,
+  "impact": 40,
+  "novelty": 40,
+  "horizon": "medium",
+  "event_type": "policy",
+  "reason": "18년 만에 가동되는 증시안정펀드가 코스피를 받칠 수 있을지 짚은 기사(제목)."
+ },
+ {
+  "title": "\"트럼프, 엔비디아 지분 정부 취득 진지하게 검토\"",
+  "url": "https://www.fnnews.com/news/202612020156459161",
+  "published_at": "2026-12-02T01:56:45+09:00",
+  "publisher": "파이낸셜뉴스",
+  "language": "ko",
+  "timestamp_quality": "EXACT",
+  "themes": [
+   "ai",
+   "semiconductor"
+  ],
+  "theme_sentiment": {
+   "ai": 25,
+   "semiconductor": 15
+  },
+  "theme_direction": {
+   "ai": "up",
+   "semiconductor": "up"
+  },
+  "sentiment": 20,
+  "impact": 65,
+  "novelty": 75,
+  "horizon": "medium",
+  "event_type": "policy",
+  "reason": "트럼프 행정부가 미국 정부의 엔비디아 지분 취득을 검토한다는 보도 — 아직 엔비디아에 제안하지는 않았다."
+ }
+]

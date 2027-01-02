@@ -1,0 +1,694 @@
+{
+ "note": "수기 태깅(extractor=manual) — 이 세션의 Claude 가 cutoff(12/24 07:30 KST) 이전 발행 기사만 태깅했다. API 호출 아님. 창: 12/23 07:30 ~ 12/24 07:30 KST. RSS(12/23 · 12/24 수집분 병합)를 썼다. 본문이 없는 기사는 제목만으로 태깅하고 이유 끝에 (제목) 을 붙였다.",
+ "tags": {
+  "9f5dd4da825131fe": {
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -30,
+    "ai": -20
+   },
+   "theme_direction": {
+    "semiconductor": "down",
+    "ai": "down"
+   },
+   "sentiment": -30,
+   "impact": 60,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "regulation",
+   "reason": "미국 반도체 수출통제 법안 여파로 엔비디아 신용등급이 강등되고 나스닥이 하락했다(제목)."
+  },
+  "8244179df775560a": {
+   "themes": [
+    "semiconductor",
+    "china"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 20,
+    "china": 10
+   },
+   "theme_direction": {
+    "semiconductor": "up",
+    "china": "up"
+   },
+   "sentiment": 15,
+   "impact": 60,
+   "novelty": 60,
+   "horizon": "short",
+   "event_type": "policy",
+   "reason": "트럼프가 WSJ 인터뷰에서 반도체 수출 법안에 회의적 입장을 보였다(제목)."
+  },
+  "db1d22947f89e908": {
+   "themes": [
+    "semiconductor",
+    "china"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -25,
+    "china": -15
+   },
+   "theme_direction": {
+    "semiconductor": "down",
+    "china": "down"
+   },
+   "sentiment": -25,
+   "impact": 50,
+   "novelty": 45,
+   "horizon": "medium",
+   "event_type": "regulation",
+   "reason": "미국의 대중 장비 규제 강화로 주요 반도체 장비사의 매출 위험을 정리했다(제목)."
+  },
+  "5adeee1574c24c41": {
+   "themes": [
+    "shareholder_return"
+   ],
+   "theme_sentiment": {
+    "shareholder_return": 15
+   },
+   "theme_direction": {
+    "shareholder_return": "up"
+   },
+   "sentiment": 10,
+   "impact": 30,
+   "novelty": 35,
+   "horizon": "medium",
+   "event_type": "flow",
+   "reason": "수급이 풀리면 상승 재개, 주주환원이 외국인 순유출을 이겨낼 것이라는 분석(제목)."
+  },
+  "f660cfd5091f2c33": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 10
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 5,
+   "impact": 40,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "regulation",
+   "reason": "월가는 반도체 규제가 실제 시행되기 어렵다고 보며 S&P 7400 앞에서 숨고르기(제목)."
+  },
+  "cf103095e409cbbb": {
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 5,
+    "ai": 5
+   },
+   "theme_direction": {
+    "semiconductor": "up",
+    "ai": "up"
+   },
+   "sentiment": 0,
+   "impact": 45,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "policy",
+   "reason": "트럼프가 AI 칩 수출통제 법안 서명 여부에 '두고 보자'고 답했다(제목)."
+  },
+  "2d0213fa08c9ef4d": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 5
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 5,
+   "impact": 20,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "고수익 투자자들이 LG전자·SK하이닉스를 담고 인버스는 차익 실현(제목)."
+  },
+  "0f2d41f27b71e6d8": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 15
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 15,
+   "impact": 40,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "미 반도체주 급락에도 코스피가 상승 출발하고 삼성전자·하이닉스가 강세(제목)."
+  },
+  "7051f8f07c669234": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 10
+   },
+   "theme_direction": {
+    "semiconductor": "up"
+   },
+   "sentiment": 10,
+   "impact": 35,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "악재 선반영 인식으로 코스피가 상승 출발(제목)."
+  },
+  "7c01e3e02236a838": {
+   "themes": [
+    "china",
+    "geopolitical_risk"
+   ],
+   "theme_sentiment": {
+    "china": -15,
+    "geopolitical_risk": -15
+   },
+   "theme_direction": {
+    "china": "down",
+    "geopolitical_risk": "down"
+   },
+   "sentiment": -10,
+   "impact": 40,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "geopolitical",
+   "reason": "대중 수출통제 강화에 희토류 관련주가 급등했다(제목)."
+  },
+  "ff1e0e639e850a4e": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -5
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": 0,
+   "impact": 30,
+   "novelty": 25,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "AI 칩 수출 규제로 하락한 뒤 미국 선물은 보합(제목)."
+  },
+  "b159bdaf03da91a9": {
+   "themes": [
+    "china",
+    "geopolitical_risk"
+   ],
+   "theme_sentiment": {
+    "china": -20,
+    "geopolitical_risk": -20
+   },
+   "theme_direction": {
+    "china": "down",
+    "geopolitical_risk": "down"
+   },
+   "sentiment": -15,
+   "impact": 40,
+   "novelty": 35,
+   "horizon": "medium",
+   "event_type": "geopolitical",
+   "reason": "미·중 갈등 격화로 공급망 경쟁이 부각된다는 분석(제목)."
+  },
+  "818cbaeb732d33ec": {
+   "themes": [
+    "semiconductor",
+    "china"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -25,
+    "china": -15
+   },
+   "theme_direction": {
+    "semiconductor": "down",
+    "china": "down"
+   },
+   "sentiment": -25,
+   "impact": 55,
+   "novelty": 45,
+   "horizon": "medium",
+   "event_type": "regulation",
+   "reason": "새 미국 칩 법안이 공급업체·동맹국까지 기술전쟁 부담을 넓힐 수 있다는 분석(제목)."
+  },
+  "5c173b3dabe6afad": {
+   "themes": [
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "semiconductor": -15
+   },
+   "theme_direction": {
+    "semiconductor": "down"
+   },
+   "sentiment": -15,
+   "impact": 30,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "하이닉스 약세가 삼성전자 주주 심리에도 부담이라는 기사."
+  },
+  "81689ac00292b8e0": {
+   "themes": [
+    "korea_governance"
+   ],
+   "theme_sentiment": {
+    "korea_governance": 10
+   },
+   "theme_direction": {
+    "korea_governance": "up"
+   },
+   "sentiment": 10,
+   "impact": 45,
+   "novelty": 40,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "기관 1조원 유입으로 코스피 5220선 회복, 외국인은 14일째 순유출(제목)."
+  },
+  "306d1d54df86d89e": {
+   "themes": [
+    "china"
+   ],
+   "theme_sentiment": {
+    "china": 5
+   },
+   "theme_direction": {
+    "china": "up"
+   },
+   "sentiment": 10,
+   "impact": 40,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "기관 유입에 코스피 5200 회복, 희토류·건설·보안주 강세(제목)."
+  },
+  "970f5ba6d437e8b1": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 5
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 5,
+   "impact": 30,
+   "novelty": 50,
+   "horizon": "short",
+   "event_type": "other",
+   "reason": "앤트로픽 연구로 양자컴퓨터 위협 우려가 줄며 비트코인이 8% 급등(제목)."
+  },
+  "63c015ec88863ebd": {
+   "themes": [
+    "china",
+    "geopolitical_risk"
+   ],
+   "theme_sentiment": {
+    "china": -20,
+    "geopolitical_risk": -20
+   },
+   "theme_direction": {
+    "china": "down",
+    "geopolitical_risk": "down"
+   },
+   "sentiment": -15,
+   "impact": 40,
+   "novelty": 40,
+   "horizon": "medium",
+   "event_type": "geopolitical",
+   "reason": "미국 반도체 봉쇄에 중국이 희토류로 맞대응할 수 있다는 기사(제목)."
+  },
+  "39ba0e5901761f94": {
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "ai": -15,
+    "semiconductor": -10
+   },
+   "theme_direction": {
+    "ai": "down",
+    "semiconductor": "down"
+   },
+   "sentiment": -15,
+   "impact": 40,
+   "novelty": 40,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "엔비디아 신용등급 강등의 배경과 딜레마를 다뤘다(제목)."
+  },
+  "bcdf2c95120f1cc9": {
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "ai": -10,
+    "semiconductor": -10
+   },
+   "theme_direction": {
+    "ai": "down",
+    "semiconductor": "down"
+   },
+   "sentiment": -10,
+   "impact": 35,
+   "novelty": 35,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "신용등급이 낮아진 엔비디아의 대응을 다룬 기사."
+  },
+  "66b51c7b3a2f39f2": {
+   "themes": [
+    "korea_governance"
+   ],
+   "theme_sentiment": {
+    "korea_governance": 10
+   },
+   "theme_direction": {
+    "korea_governance": "up"
+   },
+   "sentiment": 10,
+   "impact": 40,
+   "novelty": 35,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "미 증시 하락에도 선반영과 미래기금 자금으로 코스피 5200 회복(제목)."
+  },
+  "7cb92643ecddbe79": {
+   "themes": [
+    "korea_governance"
+   ],
+   "theme_sentiment": {
+    "korea_governance": 15
+   },
+   "theme_direction": {
+    "korea_governance": "up"
+   },
+   "sentiment": 15,
+   "impact": 45,
+   "novelty": 50,
+   "horizon": "short",
+   "event_type": "policy",
+   "reason": "미래기금이 주식 투자를 시작하며 코스피가 5200을 회복(제목)."
+  },
+  "a2bacfa34e2523d8": {
+   "themes": [
+    "china",
+    "geopolitical_risk"
+   ],
+   "theme_sentiment": {
+    "china": -15,
+    "geopolitical_risk": -15
+   },
+   "theme_direction": {
+    "china": "down",
+    "geopolitical_risk": "down"
+   },
+   "sentiment": -10,
+   "impact": 35,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "geopolitical",
+   "reason": "미·중 갈등 반사이익 기대로 한국 희토류주 강세(제목)."
+  },
+  "5dc90718e19989a8": {
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "ai": -15,
+    "semiconductor": -10
+   },
+   "theme_direction": {
+    "ai": "down",
+    "semiconductor": "down"
+   },
+   "sentiment": -15,
+   "impact": 45,
+   "novelty": 40,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "엔비디아 신용등급 강등 — 경영진 감독체계 결함 지적(제목)."
+  },
+  "d83666bcb02356e4": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 10
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 10,
+   "impact": 25,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "earnings",
+   "reason": "LG전자가 AI 데이터센터 냉각·로보틱스 모멘텀으로 12% 상승했다는 기사."
+  },
+  "7b2a2beaeaf4187f": {
+   "themes": [
+    "korea_governance"
+   ],
+   "theme_sentiment": {
+    "korea_governance": 10
+   },
+   "theme_direction": {
+    "korea_governance": "up"
+   },
+   "sentiment": 10,
+   "impact": 35,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "외국인·기관 동반 유입으로 코스피 5200선 회복."
+  },
+  "c3d29b6cb16ed454": {
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 10,
+    "ai": -5
+   },
+   "theme_direction": {
+    "semiconductor": "up",
+    "ai": "down"
+   },
+   "sentiment": 5,
+   "impact": 35,
+   "novelty": 30,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "AI 투자 1년 — 반도체주는 강했고 빅테크는 시험대라는 정리."
+  },
+  "4d57bf44da504f8a": {
+   "themes": [
+    "korea_governance"
+   ],
+   "theme_sentiment": {
+    "korea_governance": 15
+   },
+   "theme_direction": {
+    "korea_governance": "up"
+   },
+   "sentiment": 15,
+   "impact": 50,
+   "novelty": 55,
+   "horizon": "medium",
+   "event_type": "policy",
+   "reason": "미래기금이 39조원 투자를 개시했다는 속보."
+  },
+  "c1ff51874c4f32ad": {
+   "themes": [
+    "rates"
+   ],
+   "theme_sentiment": {
+    "rates": -25
+   },
+   "theme_direction": {
+    "rates": "down"
+   },
+   "sentiment": -20,
+   "impact": 50,
+   "novelty": 40,
+   "horizon": "medium",
+   "event_type": "macro",
+   "reason": "물가 둔화에도 월가는 연준이 1·3월 연속 금리 인상할 것으로 본다(제목)."
+  },
+  "7d668dcd77b65e3e": {
+   "themes": [
+    "china",
+    "geopolitical_risk"
+   ],
+   "theme_sentiment": {
+    "china": -15,
+    "geopolitical_risk": -15
+   },
+   "theme_direction": {
+    "china": "down",
+    "geopolitical_risk": "down"
+   },
+   "sentiment": -10,
+   "impact": 35,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "geopolitical",
+   "reason": "미·중이 다시 맞서며 희토류주가 치솟았다."
+  },
+  "1fdcd6f94102dc5c": {
+   "themes": [
+    "korea_governance",
+    "semiconductor"
+   ],
+   "theme_sentiment": {
+    "korea_governance": 10,
+    "semiconductor": -5
+   },
+   "theme_direction": {
+    "korea_governance": "up",
+    "semiconductor": "down"
+   },
+   "sentiment": 5,
+   "impact": 35,
+   "novelty": 30,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "미래대응기금 투입으로 반도체 악재를 버텨냈다."
+  },
+  "00668d706de5779b": {
+   "themes": [
+    "shareholder_return",
+    "korea_governance"
+   ],
+   "theme_sentiment": {
+    "shareholder_return": 15,
+    "korea_governance": 10
+   },
+   "theme_direction": {
+    "shareholder_return": "up",
+    "korea_governance": "up"
+   },
+   "sentiment": 10,
+   "impact": 30,
+   "novelty": 35,
+   "horizon": "medium",
+   "event_type": "regulation",
+   "reason": "저PBR 기업 주가 누르기 방지 제도 추진."
+  },
+  "e86809ac27507904": {
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 20,
+    "ai": 15
+   },
+   "theme_direction": {
+    "semiconductor": "up",
+    "ai": "up"
+   },
+   "sentiment": 20,
+   "impact": 55,
+   "novelty": 45,
+   "horizon": "short",
+   "event_type": "flow",
+   "reason": "뉴욕증시가 기술주 강세로 하루 만에 반등, 나스닥 1.14% 상승(제목)."
+  },
+  "62a55772564fe0b4": {
+   "themes": [
+    "china",
+    "geopolitical_risk"
+   ],
+   "theme_sentiment": {
+    "china": 25,
+    "geopolitical_risk": 20
+   },
+   "theme_direction": {
+    "china": "up",
+    "geopolitical_risk": "up"
+   },
+   "sentiment": 25,
+   "impact": 65,
+   "novelty": 65,
+   "horizon": "medium",
+   "event_type": "geopolitical",
+   "reason": "미·중 무역휴전이 6개월 연장되며 다우가 5만선을 탈환했다(제목)."
+  },
+  "49f83e6a791ae8d4": {
+   "themes": [
+    "semiconductor",
+    "china"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 25,
+    "china": 20
+   },
+   "theme_direction": {
+    "semiconductor": "up",
+    "china": "up"
+   },
+   "sentiment": 25,
+   "impact": 60,
+   "novelty": 50,
+   "horizon": "short",
+   "event_type": "geopolitical",
+   "reason": "미·중 무역 휴전 연장에 반도체주가 반등(제목)."
+  },
+  "50ddc9ad0df1af05": {
+   "themes": [
+    "semiconductor",
+    "ai"
+   ],
+   "theme_sentiment": {
+    "semiconductor": 15,
+    "ai": 10
+   },
+   "theme_direction": {
+    "semiconductor": "up",
+    "ai": "up"
+   },
+   "sentiment": 10,
+   "impact": 30,
+   "novelty": 40,
+   "horizon": "long",
+   "event_type": "other",
+   "reason": "로봇발 메모리 수요가 커진다는 분석(제목)."
+  },
+  "2acbfc644f3f91df": {
+   "themes": [
+    "ai"
+   ],
+   "theme_sentiment": {
+    "ai": 5
+   },
+   "theme_direction": {
+    "ai": "up"
+   },
+   "sentiment": 5,
+   "impact": 20,
+   "novelty": 30,
+   "horizon": "medium",
+   "event_type": "other",
+   "reason": "OpenAI가 토론토 사무실을 찾고 있다(제목)."
+  }
+ }
+}

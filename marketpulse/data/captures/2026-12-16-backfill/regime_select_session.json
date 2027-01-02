@@ -1,0 +1,14 @@
+{
+ "selected_regime": "NEUTRAL",
+ "regime_confidence": 40,
+ "selection_status": "NO_ELIGIBLE",
+ "primary_reason": "어느 regime 도 주요 Trigger 를 넘지 않았다. 미국 주식이 이틀째 밀려 위험선호와 성장 factor 가 마이너스지만, 가장 가까운 RISK-OFF 와 Growth Shock 기준에는 못 미친다.",
+ "alternative_candidates": [],
+ "us_equity_confirmation": "CONTRADICTED",
+ "korea_equity_confirmation": "PARTIAL",
+ "global_equity_confirmation": "PARTIAL",
+ "persistence_assessment": "직전 Daily Snapshot 의 공식 regime 도 Neutral / Mixed 라 오늘 NEUTRAL 을 고르면 공식 regime 은 그대로다. 위험선호나 성장 factor 가 더 밀리면 RISK-OFF 나 Growth Shock 이 후보가 될 수 있다.",
+ "data_coverage": 80,
+ "selection_rationale": "가장 가까운 RISK-OFF 는 위험선호 -0.48 로 기준 -0.8 에 못 미치고, Growth Shock 도 성장 factor -0.55 로 기준 -1.0 에 닿지 않는다. 미국은 화요일 S&P 500 · 소형주 · 금융이 함께 내려 중립 기준과 반대이고, 한국은 외국인 순유출에 코스피가 내렸지만 코스닥과 일부 업종이 버텨 부분 확인이다. 하락 압력은 넓지만 기준을 넘은 환경이 없어 NEUTRAL 로 두고, 확신은 정량값과 같게 둔다.",
+ "commentary": "화요일 미국 주식은 금융 · 에너지 · 방산이 크게 밀리며 S&P 500 이 1%대 내렸고, 다우와 나스닥은 올해 상승분을 모두 내줬다. 한국은 외국인 대규모 순유출에 코스피가 2%대 내렸다. 하락 압력은 넓어졌지만 위험회피 기준에는 닿지 않아 중립으로 본다."
+}

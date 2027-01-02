@@ -1,0 +1,146 @@
+[
+ {
+  "title": "코스피·코스닥 5% 넘게 급락…양 시장서 매도 사이드카도",
+  "url": "https://view.asiae.co.kr/article/2026120415483510017",
+  "published_at": "2026-12-04T15:48:35+09:00",
+  "publisher": "아시아경제",
+  "language": "ko",
+  "timestamp_quality": "EXACT",
+  "themes": [
+   "semiconductor",
+   "ai"
+  ],
+  "theme_sentiment": {
+   "semiconductor": -50,
+   "ai": -30
+  },
+  "theme_direction": {
+   "semiconductor": "down",
+   "ai": "down"
+  },
+  "sentiment": -55,
+  "impact": 90,
+  "novelty": 75,
+  "horizon": "short",
+  "event_type": "flow",
+  "reason": "코스피 · 코스닥이 5% 넘게 급락하고 두 시장 모두 하락 쪽 사이드카가 걸렸다(아시아경제 · 12/4 15:48)."
+ },
+ {
+  "title": "코스닥 이어 코스피도 매도 사이드카…5700선 문턱서 급락(상보)",
+  "url": "https://m.news.nate.com/view/20261204n20122",
+  "published_at": "2026-12-04T23:59:00+09:00",
+  "publisher": "네이트 뉴스",
+  "language": "ko",
+  "timestamp_quality": "DATE",
+  "themes": [
+   "semiconductor"
+  ],
+  "theme_sentiment": {
+   "semiconductor": -40
+  },
+  "theme_direction": {
+   "semiconductor": "down"
+  },
+  "sentiment": -45,
+  "impact": 70,
+  "novelty": 60,
+  "horizon": "short",
+  "event_type": "flow",
+  "reason": "코스피가 5700선 문턱에서 급락해 코스닥에 이어 하락 쪽 사이드카가 걸렸다(상보, 제목)."
+ },
+ {
+  "title": "‘잘 나가다 미끌’…오픈AI 악재에 반도체주 와르르",
+  "url": "https://www.kukinews.com/article/view/kuk202612040113",
+  "published_at": "2026-12-04T23:59:00+09:00",
+  "publisher": "쿠키뉴스",
+  "language": "ko",
+  "timestamp_quality": "DATE",
+  "themes": [
+   "ai",
+   "semiconductor"
+  ],
+  "theme_sentiment": {
+   "ai": -40,
+   "semiconductor": -40
+  },
+  "theme_direction": {
+   "ai": "down",
+   "semiconductor": "down"
+  },
+  "sentiment": -45,
+  "impact": 80,
+  "novelty": 80,
+  "horizon": "short",
+  "event_type": "earnings",
+  "reason": "오픈AI 의 매출이 내부 목표에 못 미친다는 보도에 반도체주가 일제히 무너졌다(제목)."
+ },
+ {
+  "title": "美 11월 고용 예상밖 급랭…금리인상 압력 누그러지나",
+  "url": "https://www.hankyung.com/article/2026120408851",
+  "published_at": "2026-12-04T23:59:00+09:00",
+  "publisher": "한국경제",
+  "language": "ko",
+  "timestamp_quality": "DATE",
+  "themes": [
+   "rates"
+  ],
+  "theme_sentiment": {
+   "rates": -35
+  },
+  "theme_direction": {
+   "rates": "down"
+  },
+  "sentiment": -10,
+  "impact": 75,
+  "novelty": 70,
+  "horizon": "short",
+  "event_type": "macro",
+  "reason": "미국 11월 고용이 예상과 달리 급랭해 금리 인상 압력이 누그러질 수 있다는 보도(제목)."
+ },
+ {
+  "title": "美 11월 비농업 고용 6000명 감소…'9만명 증가' 시장 예상 크게 하회",
+  "url": "https://m.news.nate.com/view/20261204n31528",
+  "published_at": "2026-12-04T23:59:00+09:00",
+  "publisher": "네이트 뉴스",
+  "language": "ko",
+  "timestamp_quality": "DATE",
+  "themes": [
+   "rates"
+  ],
+  "theme_sentiment": {
+   "rates": -30
+  },
+  "theme_direction": {
+   "rates": "down"
+  },
+  "sentiment": -20,
+  "impact": 75,
+  "novelty": 70,
+  "horizon": "short",
+  "event_type": "macro",
+  "reason": "미국 11월 비농업 고용이 6000명 줄어 9만명 증가 예상을 크게 밑돌았다(제목)."
+ },
+ {
+  "title": "美 11월 고용 6000명 감소에도…시장 \"12월 금리 인상 그대로\"(종합)",
+  "url": "https://m.news.nate.com/view/20261204n32128",
+  "published_at": "2026-12-04T23:59:00+09:00",
+  "publisher": "네이트 뉴스",
+  "language": "ko",
+  "timestamp_quality": "DATE",
+  "themes": [
+   "rates"
+  ],
+  "theme_sentiment": {
+   "rates": 15
+  },
+  "theme_direction": {
+   "rates": "up"
+  },
+  "sentiment": -10,
+  "impact": 55,
+  "novelty": 50,
+  "horizon": "short",
+  "event_type": "policy",
+  "reason": "고용 감소에도 시장은 12월 연준 인상 쪽 기대를 그대로 유지했다(종합, 제목)."
+ }
+]

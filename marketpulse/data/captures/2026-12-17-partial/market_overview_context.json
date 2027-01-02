@@ -1,0 +1,764 @@
+{
+ "snapshot_date": "2026-12-17",
+ "as_of_utc": "2026-12-16T22:30:00Z",
+ "market_regime": {
+  "official": "NEUTRAL / MIXED",
+  "candidate": "Neutral / Mixed",
+  "official_support": "NA",
+  "exit": null,
+  "entry": null,
+  "official_rule": "그날 선택이 곧 공식 regime 이다(확인 일수 없음)",
+  "changed_today": null,
+  "released_previous_official": "Liquidity Stress / Risk-Off",
+  "raw_signal": null,
+  "transition_status": "CONFIRMED",
+  "selection_confidence": null,
+  "equity_confirmation": {
+   "us": null,
+   "korea": null,
+   "global": null
+  },
+  "selection_commentary": null,
+  "market_read": "공식 레짐은 Neutral / Mixed이고, 오늘도 뚜렷한 방향의 후보가 없습니다.",
+  "factors_today": {
+   "RiskAppetite": 0.2,
+   "Liquidity": -0.49,
+   "Rates": -0.51,
+   "Inflation": -0.28,
+   "Credit": 0.49
+  },
+  "recent_official_vs_candidate": [
+   {
+    "date": "2026-12-07",
+    "official": "Policy Driven",
+    "candidate": "Policy Driven"
+   },
+   {
+    "date": "2026-12-08",
+    "official": "Neutral / Mixed",
+    "candidate": "Neutral / Mixed"
+   },
+   {
+    "date": "2026-12-09",
+    "official": "Neutral / Mixed",
+    "candidate": "Neutral / Mixed"
+   },
+   {
+    "date": "2026-12-10",
+    "official": "Liquidity Stress / Risk-Off",
+    "candidate": "Liquidity Stress / Risk-Off"
+   },
+   {
+    "date": "2026-12-11",
+    "official": "Neutral / Mixed",
+    "candidate": "Neutral / Mixed"
+   },
+   {
+    "date": "2026-12-14",
+    "official": "Neutral / Mixed",
+    "candidate": "Neutral / Mixed"
+   },
+   {
+    "date": "2026-12-15",
+    "official": "Neutral / Mixed",
+    "candidate": "Neutral / Mixed"
+   },
+   {
+    "date": "2026-12-16",
+    "official": "Neutral / Mixed",
+    "candidate": "Neutral / Mixed"
+   }
+  ]
+ },
+ "market_drivers": [
+  {
+   "driver": "LONG-END RATES",
+   "direction": "down",
+   "strength": -0.54,
+   "why": "장기금리 하락이 듀레이션 자산을 지지한다.",
+   "evidence": [
+    "US 10Y Yield (5일)",
+    "US 30Y Yield (5일)",
+    "US 10Y Real Yield (TIPS) (5일)"
+   ]
+  },
+  {
+   "driver": "FED PATH / FRONT END",
+   "direction": "down",
+   "strength": -0.55,
+   "why": "단기금리 하락 — 시장이 완화 경로를 당겨 잡는다. 장기물과 갈리면 커브 스티프닝이다.",
+   "evidence": [
+    "US 2Y Yield -5.0bp (5일)",
+    "US 2s10s Curve +3.0bp"
+   ]
+  },
+  {
+   "driver": "US DOLLAR",
+   "direction": "up",
+   "strength": 0.56,
+   "why": "달러 강세 — 글로벌 위험자산과 원화 자산에 역풍.",
+   "evidence": [
+    "USD/KRW (5일)",
+    "USD/JPY +0.22% (5일)"
+   ]
+  },
+  {
+   "driver": "GOLD / REAL RATES",
+   "direction": "down",
+   "strength": -0.49,
+   "why": "실질금리 하락과 금 강세 — 안전자산 수요.",
+   "evidence": [
+    "US 10Y Real Yield (TIPS) (5일)"
+   ]
+  }
+ ],
+ "market_tone": {
+  "state": "NEUTRAL",
+  "read": "성장·변동성은 지난주 대비 회복했지만, 신용이 아직 완전한 Risk-On 전환을 제한하고 있습니다. 현재는 방향이 정해지지 않은 중립 구간으로, 어느 쪽 신호가 먼저 굳어지는지가 관건입니다."
+ },
+ "us_equity_signals": [],
+ "korea_equity_signals": [],
+ "equity_terms": {
+  "us": {
+   "trend": "UNAVAILABLE",
+   "breadth": "UNAVAILABLE",
+   "breadth_basis": "상승종목 비율 데이터 없음",
+   "style": [],
+   "confirmation": null
+  },
+  "korea": {
+   "trend": "UNAVAILABLE",
+   "breadth": "UNAVAILABLE",
+   "breadth_basis": "상승종목 비율 데이터 없음",
+   "participation_pct": null,
+   "style": [],
+   "confirmation": null
+  }
+ },
+ "korea_sector_moves": [
+  {
+   "sector": "Chemicals",
+   "stocks": 3,
+   "avg_ret_5d_pct": 6.8,
+   "up_1d": 3,
+   "top": [
+    "롯데케미칼",
+    "금호석유"
+   ]
+  },
+  {
+   "sector": "Battery",
+   "stocks": 2,
+   "avg_ret_5d_pct": 6.5,
+   "up_1d": 2,
+   "top": [
+    "LG에너지솔루션",
+    "삼성SDI"
+   ]
+  },
+  {
+   "sector": "Utilities",
+   "stocks": 1,
+   "avg_ret_5d_pct": 2.1,
+   "up_1d": 0,
+   "top": [
+    "한국전력"
+   ]
+  },
+  {
+   "sector": "Shipbuilding",
+   "stocks": 2,
+   "avg_ret_5d_pct": 0.5,
+   "up_1d": 1,
+   "top": [
+    "한화오션",
+    "HD현대중공업"
+   ]
+  },
+  {
+   "sector": "Electrical",
+   "stocks": 3,
+   "avg_ret_5d_pct": -0.0,
+   "up_1d": 3,
+   "top": [
+    "HD현대일렉트릭",
+    "효성중공업"
+   ]
+  },
+  {
+   "sector": "Auto",
+   "stocks": 3,
+   "avg_ret_5d_pct": -1.2,
+   "up_1d": 0,
+   "top": [
+    "현대모비스",
+    "기아"
+   ]
+  },
+  {
+   "sector": "Semiconductor",
+   "stocks": 4,
+   "avg_ret_5d_pct": -2.3,
+   "up_1d": 4,
+   "top": [
+    "삼성전기",
+    "한미반도체"
+   ]
+  },
+  {
+   "sector": "Metals",
+   "stocks": 1,
+   "avg_ret_5d_pct": -2.6,
+   "up_1d": 0,
+   "top": [
+    "고려아연"
+   ]
+  },
+  {
+   "sector": "Healthcare",
+   "stocks": 2,
+   "avg_ret_5d_pct": -3.2,
+   "up_1d": 0,
+   "top": [
+    "삼성바이오로직스",
+    "셀트리온"
+   ]
+  },
+  {
+   "sector": "Consumer",
+   "stocks": 1,
+   "avg_ret_5d_pct": -4.8,
+   "up_1d": 0,
+   "top": [
+    "CJ제일제당"
+   ]
+  },
+  {
+   "sector": "Steel",
+   "stocks": 2,
+   "avg_ret_5d_pct": -5.7,
+   "up_1d": 0,
+   "top": [
+    "POSCO홀딩스",
+    "현대제철"
+   ]
+  },
+  {
+   "sector": "Defense",
+   "stocks": 2,
+   "avg_ret_5d_pct": -5.8,
+   "up_1d": 0,
+   "top": [
+    "LIG넥스원",
+    "한화에어로스페이스"
+   ]
+  },
+  {
+   "sector": "Internet",
+   "stocks": 2,
+   "avg_ret_5d_pct": -7.6,
+   "up_1d": 0,
+   "top": [
+    "카카오",
+    "NAVER"
+   ]
+  },
+  {
+   "sector": "Energy",
+   "stocks": 3,
+   "avg_ret_5d_pct": -8.3,
+   "up_1d": 1,
+   "top": [
+    "두산에너빌리티",
+    "SK이노베이션"
+   ]
+  },
+  {
+   "sector": "Transport",
+   "stocks": 3,
+   "avg_ret_5d_pct": -8.5,
+   "up_1d": 2,
+   "top": [
+    "대한항공",
+    "HMM"
+   ]
+  },
+  {
+   "sector": "Financials",
+   "stocks": 2,
+   "avg_ret_5d_pct": -12.3,
+   "up_1d": 2,
+   "top": [
+    "KB금융",
+    "신한지주"
+   ]
+  }
+ ],
+ "key_variables": [
+  {
+   "label": "US 5Y Breakeven",
+   "z": -1.2,
+   "change": "-4.0bp"
+  },
+  {
+   "label": "US 2s10s Curve",
+   "z": 0.9,
+   "change": "+3.0bp"
+  },
+  {
+   "label": "EUR/USD",
+   "z": -0.8,
+   "change": "-0.39%"
+  },
+  {
+   "label": "US 2Y Yield",
+   "z": -0.8,
+   "change": "-5.0bp"
+  }
+ ],
+ "cross_asset": [
+  {
+   "asset": "Equity",
+   "instrument": "S&P 500",
+   "z": null,
+   "arrow": "?",
+   "state": "UNAVAILABLE"
+  },
+  {
+   "asset": "Rates",
+   "instrument": "US 10Y Yield",
+   "z": -1.2,
+   "arrow": "↓",
+   "state": "FALLING"
+  },
+  {
+   "asset": "Credit",
+   "instrument": "US HY OAS",
+   "z": 1.2,
+   "arrow": "↑",
+   "state": "WIDENING"
+  },
+  {
+   "asset": "Volatility",
+   "instrument": "VIX",
+   "z": -0.6,
+   "arrow": "→",
+   "state": "CALMING"
+  },
+  {
+   "asset": "USD",
+   "instrument": "달러 인덱스",
+   "z": null,
+   "arrow": "?",
+   "state": "UNAVAILABLE"
+  },
+  {
+   "asset": "Oil",
+   "instrument": "브렌트 원유",
+   "z": null,
+   "arrow": "?",
+   "state": "UNAVAILABLE"
+  },
+  {
+   "asset": "Gold",
+   "instrument": "금",
+   "z": null,
+   "arrow": "?",
+   "state": "UNAVAILABLE"
+  }
+ ],
+ "divergences": [],
+ "leadership_themes": [
+  {
+   "theme": "Consumer",
+   "role": "leader",
+   "arrow": "→",
+   "z_1d": -0.3,
+   "rel_1w": 0.3,
+   "breadth": 100.0,
+   "why": "S&P 500 대비 1주 상대수익 +0.3σ — 시장보다 강하다",
+   "quality": "breadth 또는 confirmation 부족",
+   "risk": "시장 베타 반전",
+   "key_stocks": []
+  }
+ ],
+ "rates": {
+  "regime": "FED POLICY REPRICING — Inflation Repricing Not Confirmed",
+  "headline": "금리를 움직이는 증거는 연준 정책 경로 쪽이 가장 크다(-59, STRONG) — 물가 리프라이싱 -56 보다 3 앞선다. 물가 리프라이싱은 미확인(-56). 상태: driver 방향(하락)과 10년 금리(-1.2σ)가 같다.",
+  "direction": "FALLING",
+  "primary_driver": "Fed Policy",
+  "us10y_level": 4.84,
+  "us10y_5d_bp": -17.0,
+  "curve_shape": "MILD BULL FLATTENING",
+  "us10y_5d_real_bp": -11.0,
+  "us10y_5d_breakeven_bp": -6.0,
+  "real_yield_direction": "FALLING",
+  "breakeven_direction": "FALLING",
+  "decomposition_read": "금리 하락은 실질금리 하락이 주도하고 기대인플레이션도 같은 방향.",
+  "inflation_pressure": "압력이 엇갈림",
+  "inflation_read": "시장 기대인플레이션은 물가를 낮추는 방향이고 실제 물가, 임금·서비스(대체 추정), 환율 전가는 상승 압력으로 물가 압력의 방향이 엇갈립니다. 다만 에너지·원자재 데이터가 빠져 있어 물가 방향을 확정하기에는 근거가 불완전합니다.",
+  "market_read": "금리 하락은 연준 정책 경로 쪽 신호와 맞고, 물가·Fed 쪽 신호도 같은 방향입니다.",
+  "equity_implication": "정책 경로 상향은 단기물·달러를 올리고 커브를 누른다 — 성장주·신흥국 통화에 역풍."
+ },
+ "recent_releases_and_policy": [
+  {
+   "date": "2026-12-10",
+   "release": "CPI",
+   "result": "INLINE"
+  },
+  {
+   "date": "2026-12-09",
+   "release": "FOMC",
+   "result": "HAWKISH HIKE"
+  },
+  {
+   "date": "2026-12-04",
+   "release": "NFP",
+   "result": "MIXED"
+  },
+  {
+   "date": "2026-11-25",
+   "release": "PCE",
+   "result": "HOT"
+  },
+  {
+   "date": "2026-12-09",
+   "bank": "FED",
+   "decision": "HIKE",
+   "tone": "HAWKISH"
+  },
+  {
+   "date": "2026-10-29",
+   "bank": "ECB",
+   "decision": "HOLD",
+   "tone": "NEUTRAL"
+  },
+  {
+   "date": "2026-10-30",
+   "bank": "BOJ",
+   "decision": "HOLD",
+   "tone": "NEUTRAL"
+  },
+  {
+   "date": "2026-11-26",
+   "bank": "BOK",
+   "decision": "HIKE",
+   "tone": "HAWKISH"
+  }
+ ],
+ "upcoming_events": [
+  {
+   "date": "2026-12-17",
+   "event": "ECB 통화정책회의",
+   "importance": "MED",
+   "note": "스태프 전망 발표",
+   "days_ahead": 1
+  },
+  {
+   "date": "2026-12-18",
+   "event": "BOJ 금융정책결정회의",
+   "importance": "MED",
+   "note": "",
+   "days_ahead": 2
+  },
+  {
+   "date": "2026-12-23",
+   "event": "US PCE (11월) · GDP 3분기 확정치",
+   "importance": "HIGH",
+   "note": "",
+   "days_ahead": 7
+  },
+  {
+   "date": "2027-01-14",
+   "event": "BOK 금통위",
+   "importance": "MED",
+   "note": "2027년 첫 회의",
+   "days_ahead": 29
+  },
+  {
+   "date": "2027-01-27",
+   "event": "FOMC",
+   "importance": "HIGH",
+   "note": "2027년 첫 회의",
+   "days_ahead": 42
+  }
+ ],
+ "oil": {
+  "regime": "Supply — UNCONFIRMED",
+  "headline": "지금 유가는 공급 (물리적 타이트) 쪽 증거가 가장 크다(-55, STRONG) — 지정학 프리미엄 -31 보다 24 앞선다. 상태 미확인: 유가가 평탄하다(–) — 이 driver 의 방향이 가격에 아직 안 찍혔다.",
+  "implication": "정제품·에너지 주식·공급 뉴스가 함께 오르는 물리적 공급 충격 — 재고·수출 재개 뉴스가 풀리기 전까지 유지된다.",
+  "brent_z": null,
+  "wti_z": null
+ },
+ "ai_theme": {
+  "regime": "UNKNOWN",
+  "subtitle": "UNKNOWN / FUNDAMENTALS RESILIENT",
+  "status": [
+   "Narrative: NEUTRAL+",
+   "AI Relative Strength: –",
+   "Price: –",
+   "Semiconductor Confirm.: PARTIAL",
+   "AI Infra: –",
+   "Software: –",
+   "Breadth: NARROWING",
+   "Macro: –",
+   "Fundamental Confirmation: PARTIAL"
+  ],
+  "rel_vs_nasdaq_5d_pp": null,
+  "fundamental_confirmation": "PARTIAL",
+  "theme_view_headline": "",
+  "theme_view_summary": "",
+  "groups": [
+   {
+    "group": "Semiconductors / Compute",
+    "rel_5d": null,
+    "ret_21d": null
+   },
+   {
+    "group": "Memory",
+    "rel_5d": null,
+    "ret_21d": null
+   },
+   {
+    "group": "Hyperscalers",
+    "rel_5d": null,
+    "ret_21d": null
+   },
+   {
+    "group": "Networking / Infrastructure",
+    "rel_5d": null,
+    "ret_21d": null
+   },
+   {
+    "group": "Power / Data Center",
+    "rel_5d": null,
+    "ret_21d": null
+   },
+   {
+    "group": "Software / Application",
+    "rel_5d": null,
+    "ret_21d": null
+   },
+   {
+    "group": "Korea AI Supply Chain",
+    "rel_5d": 1.8,
+    "ret_21d": 13.5
+   }
+  ]
+ },
+ "semiconductor_cycle": {
+  "regime": "EARLY RECOVERY",
+  "composite": 16.6,
+  "components": [
+   {
+    "component": "Memory Pricing",
+    "score": -67.0
+   },
+   {
+    "component": "Spot Premium",
+    "score": 54.0
+   },
+   {
+    "component": "Contract Price",
+    "score": 50.0
+   },
+   {
+    "component": "Breadth",
+    "score": -100.0
+   },
+   {
+    "component": "HBM",
+    "score": 100.0
+   },
+   {
+    "component": "Export Nowcast",
+    "score": 69.0
+   },
+   {
+    "component": "EPS Revision",
+    "score": null
+   },
+   {
+    "component": "Equity",
+    "score": -11.0
+   },
+   {
+    "component": "Supply / Inventory News",
+    "score": null
+   }
+  ],
+  "axes": [
+   {
+    "axis": "PRICING",
+    "state": "MIXED",
+    "evidence": [
+     {
+      "component": "Memory Pricing",
+      "score": -67.0
+     },
+     {
+      "component": "Spot Premium",
+      "score": 54.0
+     },
+     {
+      "component": "Contract Price",
+      "score": 50.0
+     },
+     {
+      "component": "Breadth",
+      "score": -100.0
+     }
+    ],
+    "unavailable": []
+   },
+   {
+    "axis": "AI MEMORY",
+    "state": "STRONG",
+    "evidence": [
+     {
+      "component": "HBM",
+      "score": 100.0
+     }
+    ],
+    "unavailable": []
+   },
+   {
+    "axis": "FUNDAMENTAL",
+    "state": "STRONG",
+    "evidence": [
+     {
+      "component": "Export Nowcast",
+      "score": 69.0
+     }
+    ],
+    "unavailable": [
+     "EPS Revision",
+     "Supply / Inventory News"
+    ]
+   },
+   {
+    "axis": "EQUITY",
+    "state": "MIXED",
+    "evidence": [
+     {
+      "component": "Equity",
+      "score": -11.0
+     }
+    ],
+    "unavailable": []
+   }
+  ],
+  "read": "범용 DRAM 현물이 계약가(Oct-2026 기준)보다 높은 STRONG PREMIUM 구간이고, 프리미엄 방향은 COMPRESSING 이다. 수출은 10월 1~20일 기준 전년 대비 증가가 이어지고 있어 가격 강세가 달러 매출로 넘어가는 신호와 맞는다. 다만 공개 계약가가 오래돼 현물 강세가 계약가로 전이됐는지는 아직 확인 전 단계다."
+ },
+ "news": [
+  {
+   "headline": "반도체주 랠리에 3대 지수 상승…나스닥 1.48%↑ [뉴욕증시 브리핑]",
+   "tag": "Semiconductor / AI",
+   "impact": "Semiconductor ↑ · AI ↑",
+   "why": "반도체주 랠리에 미국 3대 지수가 올랐고 나스닥이 1.48% 상승했다(제목)."
+  },
+  {
+   "headline": "코스피, 추가 긴축 우려에 장 초반 2.6%↓…코스닥도 1% 하락",
+   "tag": "Rates",
+   "impact": "Rates ↓",
+   "why": "추가 긴축 우려에 코스피가 장 초반 2.6% 내렸고 코스닥도 1% 내렸다(제목)."
+  },
+  {
+   "headline": "[개장시황] 금리 인상 우려에 코스피 4800대로 … SK하이닉스 3%↓",
+   "tag": "Rates / Semiconductor",
+   "impact": "Rates ↓ · Semiconductor ↓ · SK하이닉스 ↓",
+   "why": "금리 인상 우려에 코스피가 4800대로 밀리고 SK하이닉스가 3% 내렸다(제목)."
+  },
+  {
+   "headline": "Exclusive-Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+   "tag": "China / Semiconductor",
+   "impact": "China ↓ · Semiconductor ↓ · Nvidia ↓",
+   "why": "엔비디아가 기준을 충족한 여러 AI 칩의 중국 출하를 멈췄다는 단독 보도다(제목)."
+  },
+  {
+   "headline": "애플과 85억달러 계약에 마이크론 6% 급등…엔비디아도 반등 [월가 업&다운]",
+   "tag": "Semiconductor / AI",
+   "impact": "Semiconductor ↑ · AI ↑",
+   "why": "애플과의 85억 달러 계약에 마이크론이 6% 급등했고 엔비디아도 반등했다(제목)."
+  },
+  {
+   "headline": "코스피, AI반도체 저가매수 유입에 5000선 회복 마감",
+   "tag": "Semiconductor / AI",
+   "impact": "Semiconductor ↑ · AI ↑",
+   "why": "AI 반도체로 저가 자금이 들어와 코스피가 5000선을 회복하며 마감했다(제목)."
+  },
+  {
+   "headline": "오라클 10% 폭등에도 꺾어진 반등…나스닥·다우 올해 마이너스 전환 [김현석의 월스트리트나우]",
+   "tag": "AI",
+   "impact": "AI ↓",
+   "why": "오라클이 10% 올랐지만 반등이 꺾였고 나스닥과 다우가 올해 마이너스로 돌아섰다(제목)."
+  },
+  {
+   "headline": "[마감시황] '삼전닉스' 반등에 코스피 5030선 마감…보안·로봇주는 급락",
+   "tag": "Semiconductor",
+   "impact": "Semiconductor ↑ · 삼성전자 ↑ · SK하이닉스 ↑",
+   "why": "삼성전자 · SK하이닉스 반등에 코스피가 5030선에서 마감했고 보안 · 로봇주는 급락했다(제목)."
+  }
+ ],
+ "sector_names": [
+  "Banks",
+  "Consumer",
+  "Duration (장기채)",
+  "Energy",
+  "Gold",
+  "Growth / Tech",
+  "Hyperscalers",
+  "KOSPI",
+  "KRW",
+  "Korea AI Supply Chain",
+  "Memory",
+  "Networking / Infrastructure",
+  "Power / Data Center",
+  "Semiconductors / Compute",
+  "Software / Application",
+  "USD"
+ ],
+ "leadership_names": [
+  "Auto",
+  "Banks",
+  "Battery",
+  "Chemicals",
+  "Consumer",
+  "Defense",
+  "Duration (장기채)",
+  "Electrical",
+  "Energy",
+  "Financials",
+  "Gold",
+  "Growth / Tech",
+  "Healthcare",
+  "Hyperscalers",
+  "Internet",
+  "KOSPI",
+  "KRW",
+  "Korea AI Supply Chain",
+  "Memory",
+  "Metals",
+  "Networking / Infrastructure",
+  "Power / Data Center",
+  "Semiconductor",
+  "Semiconductors / Compute",
+  "Shipbuilding",
+  "Software / Application",
+  "Steel",
+  "Transport",
+  "USD",
+  "Utilities"
+ ],
+ "missing": [
+  "반도체 사이클 EPS Revision 데이터 없음",
+  "반도체 사이클 Supply / Inventory News 데이터 없음"
+ ],
+ "displayed_elsewhere": {
+  "numbers": [
+   4.84,
+   16.6
+  ],
+  "note": "다른 칸에 이미 보이는 숫자 — 다시 나열하지 않는다"
+ }
+}

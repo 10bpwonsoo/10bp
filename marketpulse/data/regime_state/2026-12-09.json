@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-09",
+ "snapshot_date": "2026-12-10",
+ "logic_version": "same_day_v1",
+ "observation": {
+  "candidate": "neutral",
+  "candidate_state": "NEUTRAL",
+  "raw_signal": "NEUTRAL",
+  "factors": {
+   "Growth": -0.178,
+   "Inflation": 0.657,
+   "Rates": 0.195,
+   "USD": -0.644,
+   "Liquidity": 0.749,
+   "RiskAppetite": 0.247,
+   "Credit": -0.557,
+   "Volatility": -0.521,
+   "China": -0.025
+  },
+  "equity_broad": {
+   "us": 0.067,
+   "kr": 0.027
+  }
+ },
+ "state": {
+  "logic_version": "same_day_v1",
+  "snapshot_date": "2026-12-10",
+  "date": "2026-12-09",
+  "official": "neutral",
+  "previous_official": "neutral",
+  "candidate": "neutral",
+  "candidate_state": "NEUTRAL",
+  "raw_signal": "NEUTRAL",
+  "support": "NA",
+  "support_reasons": [
+   "그날 선택이 곧 공식 regime 이다 — 이탈 · 진입 확인 일수를 두지 않는다(2026-11-20 Daily Snapshot~)"
+  ],
+  "equity": null,
+  "exit_streak": 0,
+  "exit_required": 1,
+  "exit_confirmed": false,
+  "exited_regime": null,
+  "entry_regime": null,
+  "entry_streak": 0,
+  "entry_required": 1,
+  "entry_confirmed": false,
+  "changed": false,
+  "change_kind": null,
+  "counted": true
+ },
+ "transition_comment": null,
+ "written_at": "2026-12-10T01:05:48.559515+00:00"
+}

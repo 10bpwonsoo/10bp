@@ -1,0 +1,220 @@
+{
+ "_note": "API 호출 실패(인증 401) — 같은 컨텍스트(market_overview_context.json, 12/10 07:30 KST 기준) · 같은 프롬프트 · 같은 검증으로 세션에서 생성. 그 시점 이후 정보는 쓰지 않았다. EXCLUDED 데이터는 근거로 쓰지 않았다. 원유 · 구리 · 금 · 닛케이는 12/9 봉이 없어(STALE) 계산에서 빠졌다.",
+ "headline": "연준 인상 뒤 반도체 반등, 한국은 경계",
+ "market_view": "연준이 기준금리를 올리고 내년 추가 인상을 시사했습니다. 수요일 미국 주식은 결정 직후 내렸다가 워시 의장 발언 뒤 낙폭을 만회했고, 반도체가 크게 올랐지만 S&P 500 은 제자리였습니다. 한국은 결정을 앞둔 경계와 메모리 약세로 코스피가 내렸고, 철강 · 자동차 · 바이오 등 일부 업종만 강했습니다. 미국채 관측이 결정 전 날짜라 금리 반응은 아직 반영되지 않았고, 어느 환경도 기준에 닿지 않아 공식 레짐은 Neutral / Mixed 로 유지됩니다.",
+ "labels": {
+  "regime": "Neutral / Mixed",
+  "equity": "Mixed",
+  "macro": "Headwind",
+  "risk": "Elevated"
+ },
+ "state_summary": "연준 인상 소화, 방향 없는 중립",
+ "regime_read": "자격을 갖춘 후보가 없어 공식 레짐은 Neutral / Mixed 로 유지됩니다. 가장 가까운 후보는 Inflation Shock 이고, 연준 결정에 대한 채권 반응이 관측에 들어오면 정책 주도 환경이 다시 후보가 될 수 있습니다.",
+ "key_drivers": [
+  {
+   "name": "연준 인상과 추가 인상 시사",
+   "direction": "NEGATIVE",
+   "strength": "STRONG",
+   "read": "고용 둔화에도 금리를 올리고 내년 추가 인상을 시사해 긴축 경계가 커졌다"
+  },
+  {
+   "name": "워시 의장 발언",
+   "direction": "POSITIVE",
+   "strength": "MODERATE",
+   "read": "발언 뒤 미국 주식이 결정 직후 낙폭을 만회했다"
+  },
+  {
+   "name": "반도체 반등",
+   "direction": "POSITIVE",
+   "strength": "MODERATE",
+   "read": "미국 반도체가 결정 뒤 크게 올라 기술주를 받쳤다"
+  },
+  {
+   "name": "한국 메모리 약세",
+   "direction": "NEGATIVE",
+   "strength": "MODERATE",
+   "read": "결정을 앞두고 삼성전자 · SK하이닉스가 약해 코스피를 눌렀다"
+  },
+  {
+   "name": "달러 약세",
+   "direction": "POSITIVE",
+   "strength": "MODERATE",
+   "read": "달러가 내려 원화 자산에 우호적이었다"
+  }
+ ],
+ "equity_view": {
+  "global_read": "미국은 연준 결정 뒤 반도체가 반등을 이끌었지만 지수 전체는 제자리였고, 한국은 결정 전 경계로 메모리가 약해 지수가 내렸습니다. 두 시장 모두 업종 간 엇갈림이 커 확인은 부분적이고, 한국은 미국 반도체 반등을 다음 장에서 반영할 수 있습니다.",
+  "us": {
+   "headline": "반도체 반등, 지수는 제자리",
+   "why": "반도체와 소형주는 올랐지만 S&P 500 은 제자리여서 확인은 부분적입니다.",
+   "leadership": [
+    "Semiconductor",
+    "Information Technology"
+   ]
+  },
+  "korea": {
+   "headline": "결정 앞둔 경계로 지수 하락",
+   "why": "지수는 내렸지만 경기민감 업종 일부가 올라 확인은 부분적입니다.",
+   "leadership": [
+    "Auto",
+    "Healthcare"
+   ]
+  },
+  "divergence_label": "US > KOREA",
+  "divergence": "미국은 결정 뒤 반도체가 반등했고, 한국은 결정 전에 장이 끝나 메모리 약세로 내렸습니다."
+ },
+ "rates_view": {
+  "headline": "결정 전 단기물만 인상 경계 반영",
+  "summary": "미국채는 화요일에 2년물만 오르고 10년물은 제자리여서, 연준 결정에 대한 반응은 아직 관측에 없습니다.",
+  "equity_impact": "MIXED",
+  "equity_impact_read": "인상과 추가 인상 시사는 주식에 부담이지만, 장기 금리가 크게 오르지 않아 영향은 엇갈렸습니다."
+ },
+ "cross_asset_view": {
+  "headline": "달러 약세, 신용 개선",
+  "summary": "달러가 내리고 하이일드 스프레드가 좁혀졌지만, 한 주 기준 변동성은 아직 높은 편입니다.",
+  "support": [
+   "USD",
+   "Credit"
+  ],
+  "risk": [
+   "Volatility",
+   "Equity"
+  ],
+  "read": "달러 약세와 신용 스프레드 축소는 위험자산에 우호적이지만, 변동성이 한 주 사이 높아진 상태라 경계가 남아 있습니다."
+ },
+ "ai_semiconductor_view": {
+  "headline": "AI 반등, 반도체 사이클은 상승 국면 유지",
+  "summary": "AI 바스켓은 연준 결정 뒤 반도체 중심으로 반등했고, 반도체 사이클은 계약가·HBM 지지로 UPSWING 을 지켰지만 현물 약세는 계속됐습니다.",
+  "ai": {
+   "headline": "메모리 강세, 컴퓨트 약세",
+   "why": "메모리만 Nasdaq 을 앞서고 반도체·컴퓨트와 네트워킹은 한 주 기준으로 뒤처졌습니다.",
+   "leadership": [
+    "Memory"
+   ]
+  },
+  "semiconductor": {
+   "headline": "계약가·HBM 강세, 범용 현물 약세"
+  },
+  "confirmation": {
+   "status": "DIVERGING",
+   "relation": "FUNDAMENTALS > PRICE",
+   "read": "계약가와 HBM·수출은 사이클을 지지하지만, 범용 현물 가격이 계속 내리고 한국 메모리 주가도 약해 신호가 갈립니다."
+  },
+  "equity_implication": {
+   "stance": "CAUTIOUS",
+   "read": "미국 반도체 반등이 한국 메모리로 이어지는지와 현물 가격 안정 여부를 확인할 때까지 변동성이 클 수 있습니다."
+  }
+ },
+ "leadership_view": "1주 상대강도 리더는 지정학 위험·방산·정보기술·중국이고 경기소비재가 가장 뒤처져, 방어 · 정책 성격과 기술 일부가 함께 앞선다",
+ "style_view": [
+  {
+   "style": "Growth",
+   "view": "MIXED",
+   "read": "반도체는 반등했지만 하이퍼스케일러와 네트워킹은 한 주 기준으로 약했다"
+  },
+  {
+   "style": "High Beta",
+   "view": "POSITIVE",
+   "read": "반도체와 소형주가 결정 뒤 함께 올랐다"
+  },
+  {
+   "style": "Cyclical",
+   "view": "NEGATIVE",
+   "read": "경기소비재가 한 주 상대강도에서 가장 뒤처졌다"
+  },
+  {
+   "style": "Defensive",
+   "view": "POSITIVE",
+   "read": "방산과 지정학 수혜 업종이 한 주 기준으로 앞섰다"
+  }
+ ],
+ "sector_view": {
+  "positive": [
+   "Defense",
+   "Information Technology",
+   "Memory"
+  ],
+  "watch": [
+   "Semiconductor",
+   "Power / Data Center",
+   "Financials"
+  ],
+  "negative": [
+   "Consumer Discretionary",
+   "Networking / Infrastructure",
+   "Hyperscalers"
+  ],
+  "read": "방산과 정보기술, 메모리가 앞섰고, 반도체와 전력 · 데이터센터, 금융은 반등이 이어지는지 지켜볼 구간이며, 경기소비재와 네트워킹, 하이퍼스케일러는 뒤처졌다"
+ },
+ "top_risks": [
+  {
+   "risk": "연준 추가 긴축",
+   "level": "HIGH",
+   "read": "내년 추가 인상 시사가 채권 금리에 반영되면 주식 할인율 부담이 커질 수 있다"
+  },
+  {
+   "risk": "메모리 현물 약세",
+   "level": "HIGH",
+   "read": "범용 DRAM 현물이 모든 표준 제품에서 내리고 있다"
+  },
+  {
+   "risk": "좁은 AI 참여",
+   "level": "ELEVATED",
+   "read": "중기 추세를 지킨 AI 종목이 소수라 반등이 쉽게 꺾일 수 있다"
+  },
+  {
+   "risk": "원자재 데이터 공백",
+   "level": "ELEVATED",
+   "read": "원유 · 구리 · 금 관측이 빠져 물가 · 경기 판단의 근거가 줄었다"
+  }
+ ],
+ "catalysts": [
+  {
+   "date": "2026-12-17",
+   "event": "ECB 통화정책회의",
+   "why": "연준 인상 뒤 유럽의 정책 경로가 금리와 달러에 영향을 준다",
+   "sensitivity": "MEDIUM"
+  },
+  {
+   "date": "2026-12-18",
+   "event": "BOJ 금융정책결정회의",
+   "why": "엔화와 글로벌 금리 흐름에 영향을 준다",
+   "sensitivity": "MEDIUM"
+  },
+  {
+   "date": "2026-12-23",
+   "event": "US PCE (11월) · GDP 3분기 확정치",
+   "why": "연준이 높다고 본 물가가 지표로 확인되는지 본다",
+   "sensitivity": "HIGH"
+  }
+ ],
+ "what_matters_next": [
+  {
+   "title": "채권 반응",
+   "condition": "연준 결정 뒤 미국채 금리가 크게 움직이는지",
+   "implication": "크게 움직이면 정책 주도 환경이 다시 공식 레짐 후보가 된다"
+  },
+  {
+   "title": "한국 반도체",
+   "condition": "미국 반도체 반등이 한국 메모리로 이어지는지",
+   "implication": "이어지면 코스피의 부분 확인이 확인 쪽으로 바뀐다"
+  },
+  {
+   "title": "메모리 현물 가격",
+   "condition": "범용 DRAM 현물의 낙폭이 멈추는지",
+   "implication": "멈추면 반도체 사이클의 상승 국면이 가격으로 뒷받침된다"
+  },
+  {
+   "title": "AI 참여 확산",
+   "condition": "중기 이동평균선 위 AI 종목이 다시 늘어나는지",
+   "implication": "늘어나면 리더십 축소 국면에서 벗어난다"
+  }
+ ],
+ "portfolio_implication": {
+  "equity_stance": "Neutral, 연준 결정의 채권 반응을 확인해야 하는 구간",
+  "style": "Growth 는 Mixed, High Beta · Defensive 는 Positive, Cyclical 은 Negative",
+  "sector": "방산 · 정보기술 · 메모리 Overweight bias, 반도체 · 전력 인프라 Watch, 경기소비재 · 네트워킹 Underweight bias",
+  "risk_control": "연준 추가 긴축에 대비해 금리 민감 성장주 비중과 레버리지 노출 점검",
+  "hedge_watch": "미국 2년물 · 10년물 금리 · VIX · 달러 · 하이일드 스프레드"
+ }
+}

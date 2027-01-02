@@ -1,0 +1,390 @@
+{
+ "snapshot_date": "2026-12-04",
+ "market_date": "2026-12-03",
+ "cutoff": "2026-12-04T07:30:00+09:00",
+ "transition": {
+  "kind": "exit",
+  "from": "Policy Driven",
+  "to": "Neutral / Mixed",
+  "exit_streak": 1,
+  "exit_required": 1,
+  "entry_streak": 0,
+  "entry_required": 1,
+  "support_today": "NA",
+  "support_reasons": [
+   "그날 선택이 곧 공식 regime 이다 — 이탈 · 진입 확인 일수를 두지 않는다(2026-11-20 Daily Snapshot~)"
+  ]
+ },
+ "recent_daily_states": [
+  {
+   "date": "2026-11-27",
+   "candidate": "Risk-On",
+   "official": "Risk-On",
+   "support": "NA"
+  },
+  {
+   "date": "2026-11-30",
+   "candidate": "Policy Driven",
+   "official": "Policy Driven",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-01",
+   "candidate": "Risk-On",
+   "official": "Risk-On",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-02",
+   "candidate": "Policy Driven",
+   "official": "Policy Driven",
+   "support": "NA"
+  },
+  {
+   "date": "2026-12-03",
+   "candidate": "Neutral / Mixed",
+   "official": "Neutral / Mixed",
+   "support": "NA"
+  }
+ ],
+ "factors_prev_vs_today": {
+  "RiskAppetite": {
+   "prev": 0.1,
+   "today": 0.1
+  },
+  "Liquidity": {
+   "prev": 0.93,
+   "today": 0.1
+  },
+  "Rates": {
+   "prev": 1.9,
+   "today": 0.14
+  },
+  "Inflation": {
+   "prev": 0.66,
+   "today": -0.96
+  },
+  "Credit": {
+   "prev": -1.31,
+   "today": -0.54
+  }
+ },
+ "today_drivers": [
+  {
+   "label": "CREDIT STRESS",
+   "direction": "down",
+   "strength": -0.93,
+   "why": "신용여건 완화가 위험자산을 지지한다.",
+   "evidence": [
+    {
+     "label": "US HY OAS",
+     "z": -2.2,
+     "display": "(5일)"
+    },
+    {
+     "label": "VIX",
+     "z": -2.0,
+     "display": "(5일)"
+    },
+    {
+     "label": "S&P 500",
+     "z": 1.5,
+     "display": "(5일)"
+    }
+   ]
+  },
+  {
+   "label": "EQUITY DIRECTION",
+   "direction": "up",
+   "strength": 0.84,
+   "why": "지수가 넓게 오른다 — 위험선호가 주식으로 들어온다.",
+   "evidence": [
+    {
+     "label": "S&P 500",
+     "z": 1.5,
+     "display": "(5일)"
+    },
+    {
+     "label": "Nasdaq 100",
+     "z": 1.8,
+     "display": "(5일)"
+    },
+    {
+     "label": "Russell 2000",
+     "z": 1.4,
+     "display": "(5일)"
+    },
+    {
+     "label": "KOSPI",
+     "z": 2.6,
+     "display": "+3.17% (5일)"
+    }
+   ]
+  },
+  {
+   "label": "AI / SEMI RELATIVE",
+   "direction": "up",
+   "strength": 0.9,
+   "why": "시장 Risk-Off 에도 AI infrastructure 일부(장비·패키징)는 상대강도를 유지한다.",
+   "evidence": [
+    {
+     "label": "AI 바스켓 / Nasdaq 상대",
+     "z": 2.0,
+     "display": "(5일)"
+    },
+    {
+     "label": "Semiconductors",
+     "z": 1.9,
+     "display": "+4.35% (5일)"
+    },
+    {
+     "label": "Semiconductor Equipment / Nasdaq 상대",
+     "z": 1.4,
+     "display": "(5일)"
+    }
+   ]
+  },
+  {
+   "label": "VOLATILITY",
+   "direction": "down",
+   "strength": -0.67,
+   "why": "변동성이 가라앉으며 위험 감수 여력이 회복된다.",
+   "evidence": [
+    {
+     "label": "VIX",
+     "z": -2.0,
+     "display": "(5일)"
+    },
+    {
+     "label": "MOVE 채권변동성",
+     "z": -0.7,
+     "display": "(5일)"
+    },
+    {
+     "label": "VIX − S&P 실현변동성",
+     "z": -1.3,
+     "display": "(5일)"
+    }
+   ]
+  },
+  {
+   "label": "KOREA",
+   "direction": "up",
+   "strength": 0.84,
+   "why": "국내 지수·원화가 같이 강하다.",
+   "evidence": [
+    {
+     "label": "KOSPI",
+     "z": 2.6,
+     "display": "+3.17% (5일)"
+    },
+    {
+     "label": "KOSDAQ",
+     "z": 2.4,
+     "display": "+3.27% (5일)"
+    },
+    {
+     "label": "USD/KRW",
+     "z": -0.8,
+     "display": "(5일)"
+    }
+   ]
+  }
+ ],
+ "key_variables": [
+  {
+   "label": "USD/JPY",
+   "z": 1.8,
+   "change": "+0.69%"
+  },
+  {
+   "label": "브렌트 원유",
+   "z": -1.8,
+   "change": "-5.36%"
+  },
+  {
+   "label": "금",
+   "z": 1.8,
+   "change": "+2.48%"
+  },
+  {
+   "label": "Copper/Gold Ratio",
+   "z": -1.3,
+   "change": "-1.92%"
+  }
+ ],
+ "cross_asset_z": [
+  {
+   "asset": "Equity",
+   "instrument": "S&P 500",
+   "z": 1.5,
+   "arrow": "↑"
+  },
+  {
+   "asset": "Rates",
+   "instrument": "US 10Y Yield",
+   "z": 1.0,
+   "arrow": "↑"
+  },
+  {
+   "asset": "Credit",
+   "instrument": "US HY OAS",
+   "z": -2.2,
+   "arrow": "↓↓"
+  },
+  {
+   "asset": "Volatility",
+   "instrument": "VIX",
+   "z": -2.0,
+   "arrow": "↓↓"
+  },
+  {
+   "asset": "USD",
+   "instrument": "달러 인덱스",
+   "z": 1.5,
+   "arrow": "↑"
+  },
+  {
+   "asset": "Oil",
+   "instrument": "브렌트 원유",
+   "z": -1.8,
+   "arrow": "↓"
+  },
+  {
+   "asset": "Gold",
+   "instrument": "금",
+   "z": 2.8,
+   "arrow": "↑↑"
+  }
+ ],
+ "equity_broad_risk_on_basis": {
+  "us": {
+   "status": "CONFIRMED",
+   "score": 0.28
+  },
+  "kr": {
+   "status": "STRONG",
+   "score": 0.63
+  }
+ },
+ "selection_today": {
+  "selected": "NEUTRAL",
+  "commentary": "수요일 미국 주식은 반도체와 마이크론이 크게 올랐지만 AI 를 이용한 암호 해독 우려에 은행주와 비트코인이 내려 S&P 500 은 제자리였다. 한국은 외국인과 기관이 함께 사들여 코스피가 3% 넘게 올라 5500선을 되찾았다. 금리 상승이 멈추고 다른 환경도 기준에 닿지 않아 오늘은 중립으로 본다.",
+  "primary_reason": "어느 regime 도 주요 Trigger 를 넘지 않았다. 전날 Policy-Driven 을 만든 금리 상승은 수요일에 멈췄고, 반도체가 크게 올랐지만 위험선호 factor 는 기준에 한참 못 미쳤다."
+ },
+ "events": [
+  {
+   "date": "2026-11-25",
+   "title": "PCE",
+   "result": "HOT"
+  },
+  {
+   "date": "2026-11-10",
+   "title": "CPI",
+   "result": "HOT"
+  },
+  {
+   "date": "2026-11-06",
+   "title": "NFP",
+   "result": "STRONG"
+  },
+  {
+   "date": "2026-10-29",
+   "title": "PCE",
+   "result": "COOL"
+  },
+  {
+   "date": "2026-10-28",
+   "bank": "FED",
+   "decision": "HOLD",
+   "tone": "NEUTRAL"
+  },
+  {
+   "date": "2026-10-29",
+   "bank": "ECB",
+   "decision": "HOLD",
+   "tone": "NEUTRAL"
+  },
+  {
+   "date": "2026-10-30",
+   "bank": "BOJ",
+   "decision": "HOLD",
+   "tone": "NEUTRAL"
+  },
+  {
+   "date": "2026-11-26",
+   "bank": "BOK",
+   "decision": "HIKE",
+   "tone": "HAWKISH"
+  }
+ ],
+ "news": [
+  {
+   "title": "[마감시황] 코스피, 한달만에 5500…20만전자·130만닉스 복귀",
+   "themes": [
+    "semiconductor"
+   ],
+   "sentiment": 45,
+   "summary": "코스피가 한 달 만에 5500 을 회복하고 삼성전자 20만원 · SK하이닉스 130만원대로 복귀(마감시황, 제목)."
+  },
+  {
+   "title": "코스피, 3% 급등해 5500선 돌파…'20만 전자·130만 닉스'",
+   "themes": [
+    "semiconductor"
+   ],
+   "sentiment": 45,
+   "summary": "코스피가 3% 급등해 5500선을 돌파 — 삼성전자 · SK하이닉스 강세(제목)."
+  },
+  {
+   "title": "AI 암호 해독 우려 속 혼조 마감…SK하닉 ADR 6.88%↑ [뉴욕증시 브리핑]",
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "sentiment": 10,
+   "summary": "AI 암호 해독 우려 속 뉴욕증시는 혼조 마감, SK하이닉스 ADR 은 6.88% 상승(뉴욕증시 브리핑, 제목)."
+  },
+  {
+   "title": "‘20만 전자’ 고지 일단 탈환…코스피, 3%대 급등해 5500선 회복",
+   "themes": [
+    "semiconductor"
+   ],
+   "sentiment": 40,
+   "summary": "코스피가 3% 넘게 올라 5500선을 회복 — 외국인과 기관이 1조9000억원 넘게 순유입."
+  },
+  {
+   "title": "AI 보안 충격에도 나스닥 소폭 상승…마이크론·AMD 급등[월가 업&다운]",
+   "themes": [
+    "ai",
+    "semiconductor"
+   ],
+   "sentiment": 20,
+   "summary": "AI 보안 충격에도 나스닥이 소폭 오르고 마이크론 · AMD 가 급등(월가 업&다운, 제목)."
+  },
+  {
+   "title": "AI發 암호화 보안 충격…기술주·은행주·비트코인 급락 [월가 업&다운]",
+   "themes": [
+    "ai"
+   ],
+   "sentiment": -30,
+   "summary": "AI 를 이용한 암호화 해독 우려에 기술주 · 은행주 · 비트코인이 급락(월가 업&다운, 제목)."
+  },
+  {
+   "title": "“반등 왔을때 탈출해야지”…외국인 6조 살 때 개미는 7.9조 팔았다",
+   "themes": [
+    "semiconductor"
+   ],
+   "sentiment": 20,
+   "summary": "코스피가 5거래일 만에 13.9% 반등하는 동안 외국인은 6조원 순유입, 개인은 7.9조원 순유출 — 외국인은 삼성전자 · SK하이닉스에 4.67조원."
+  },
+  {
+   "title": "“대주주·일반주주 1주 가치 같다”…자본시장 대전환위 출범",
+   "themes": [
+    "korea_governance",
+    "shareholder_return"
+   ],
+   "sentiment": 30,
+   "summary": "민간 전문가 9명이 참여한 자본시장 대전환위원회가 출범 — 대주주와 일반주주의 1주 가치를 같게 하는 주주 중심 경영 확산이 목표."
+  }
+ ]
+}

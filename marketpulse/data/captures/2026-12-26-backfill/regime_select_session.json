@@ -1,0 +1,14 @@
+{
+ "selected_regime": "NEUTRAL",
+ "regime_confidence": 57,
+ "selection_status": "NO_ELIGIBLE",
+ "primary_reason": "어느 regime 도 주요 Trigger 를 넘지 않았다. 가장 가까운 Risk-On 도 위험선호 factor 가 기준의 절반에 못 미친다.",
+ "alternative_candidates": [],
+ "us_equity_confirmation": "PARTIAL",
+ "korea_equity_confirmation": "PARTIAL",
+ "global_equity_confirmation": "PARTIAL",
+ "persistence_assessment": "직전 Daily Snapshot 의 공식 regime 도 Neutral / Mixed 라 오늘 NEUTRAL 을 고르면 공식 regime 은 그대로다. 위험선호 factor 가 더 오르면 Risk-On 이 후보가 될 수 있다.",
+ "data_coverage": 81,
+ "selection_rationale": "가장 가까운 Risk-On 은 위험선호 factor +0.35 로 기준 0.8 에 못 미치고, 물가 factor 는 +0.27 로 Inflation Shock 기준 1.0 과 멀다. 미국은 S&P 500 이 한 주 3% 넘게 올랐지만 반도체와 소형주 상대강도가 약해 부분 확인이고, 한국은 코스피가 올랐지만 코스닥이 약하고 대표 종목 상승 비율이 낮아 부분 확인이다. 기준을 넘은 환경이 없어 NEUTRAL 로 두고, 확신은 정량값과 같게 둔다.",
+ "commentary": "성탄절에 미국과 한국 증시가 모두 쉬어 새 가격은 없다. 트럼프가 대중 AI 칩 법안에 서명하겠다고 하고 중국이 보복을 경고해 반도체 부담이 커졌다. 신용 · 변동성은 안정적이지만 위험선호가 기준에 닿지 않아 중립으로 본다."
+}
